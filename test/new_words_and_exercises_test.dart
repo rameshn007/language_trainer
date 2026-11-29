@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:language_trainer/models/flashcard_item.dart';
 import 'package:language_trainer/models/language_item.dart';
 import 'package:language_trainer/models/question.dart';
 import 'package:language_trainer/ui/exercise/exercise_list_screen.dart';
@@ -101,6 +102,30 @@ void main() {
       validateExerciseFile('assets/data/exercises/unit_traditions_and_neighborhoods.json');
     });
 
+    test('unit_imperative_requests.json adheres to exercise invariants and covers d-k transformations', () {
+      validateExerciseFile('assets/data/exercises/unit_imperative_requests.json');
+      final List<dynamic> items = jsonDecode(
+        File('assets/data/exercises/unit_imperative_requests.json').readAsStringSync(),
+      );
+      final answersById = {for (final q in items) q['id']: q['correctAnswer']};
+      expect(answersById['impreq_q1'], equals('Vê'));
+      expect(answersById['impreq_q2'], equals('Diz-me'));
+      expect(answersById['impreq_q3'], equals('Traga-me'));
+      expect(answersById['impreq_q4'], equals('Senta-te'));
+      expect(answersById['impreq_q5'], equals('Ponha'));
+      expect(answersById['impreq_q6'], equals('Vai'));
+      expect(answersById['impreq_q7'], equals('Pede'));
+      expect(answersById['impreq_q8'], equals('Liga'));
+      expect(answersById['impreq_q9'], equals('diz-lhe'));
+
+      final quizVmSource = File('lib/ui/quiz/quiz_view_model.dart').readAsStringSync();
+      expect(
+        quizVmSource.contains('assets/data/exercises/unit_imperative_requests.json'),
+        isTrue,
+        reason: 'Lucky quiz pool in QuizViewModel must load unit_imperative_requests.json',
+      );
+    });
+
     test('grammar_rules.json adheres to exercise invariants and every category has a GrammarQuizScreen tile', () {
       validateExerciseFile('assets/data/grammar_rules.json');
       final List<dynamic> rules = jsonDecode(File('assets/data/grammar_rules.json').readAsStringSync());
@@ -123,10 +148,10 @@ void main() {
       }
     });
 
-    test('grammar_flashcards.json includes G1 through G17 with concise emoji-free explanations', () {
+    test('grammar_flashcards.json includes G1 through G18 with concise emoji-free explanations', () {
       final List<dynamic> cards = jsonDecode(File('assets/data/grammar_flashcards.json').readAsStringSync());
       final ids = cards.map((c) => c['id']).toSet();
-      for (int i = 1; i <= 17; i++) {
+      for (int i = 1; i <= 18; i++) {
         expect(ids.contains('G$i'), isTrue, reason: 'grammar_flashcards.json must contain G$i');
       }
       final emojiRegex = RegExp(r'[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]', unicode: true);
@@ -138,7 +163,7 @@ void main() {
         expect(emojiRegex.hasMatch(explanation), isFalse,
             reason: 'Card ${card['id']} explanation must not contain emoji');
       }
-      for (int i = 13; i <= 17; i++) {
+      for (int i = 13; i <= 18; i++) {
         final card = cards.firstWhere((c) => c['id'] == 'G$i');
         expect((card['explanation'] as String).length, lessThanOrEqualTo(360),
             reason: 'G$i explanation should remain concise for spoken auto-advance');
@@ -396,6 +421,7 @@ void main() {
       expect(unitPaths.contains('assets/data/exercises/unit_past_tense_and_holidays.json'), isTrue);
       expect(unitPaths.contains('assets/data/exercises/unit_wishes_indefinites_connectors.json'), isTrue);
       expect(unitPaths.contains('assets/data/exercises/unit_traditions_and_neighborhoods.json'), isTrue);
+      expect(unitPaths.contains('assets/data/exercises/unit_imperative_requests.json'), isTrue);
     });
 
     test('CategorySelectionScreen covers all categories present in questions.json', () {
@@ -462,6 +488,18 @@ void main() {
           expect(canonicalTopicCategories.contains(tc), isTrue,
               reason: 'Entry $id topic_category "$tc" should match an existing canonical category');
         }
+      }
+
+      for (int targetId = 1036; targetId <= 1043; targetId++) {
+        final entry = vocabList.firstWhere(
+          (e) => e['id'] == targetId,
+          orElse: () => null,
+        );
+        expect(entry, isNotNull, reason: 'vocabulary.json must contain imperative flashcard #$targetId');
+        final card = FlashcardItem.fromVocabJson(Map<String, dynamic>.from(entry as Map));
+        expect(card.category, equals('GRAMMAR'));
+        expect(card.examplePt, isNotEmpty);
+        expect(card.exampleEn, isNotEmpty);
       }
     });
   });
