@@ -258,6 +258,132 @@ void main() {
       }
     });
 
+    test('unit_quantifiers_and_intensifiers.json adheres to exercise invariants, has spoiler-free unique sentences, and feeds Lucky quiz', () async {
+      TestWidgetsFlutterBinding.ensureInitialized();
+      const unitPath = 'assets/data/exercises/unit_quantifiers_and_intensifiers.json';
+      validateExerciseFile(unitPath);
+
+      final List<dynamic> items = jsonDecode(File(unitPath).readAsStringSync());
+      expect(items, hasLength(22));
+
+      final answersById = {for (final q in items) q['id'] as String: q['correctAnswer'] as String};
+      expect(answersById['quant_q1'], equals('tão'));
+      expect(answersById['quant_q2'], equals('tão'));
+      expect(answersById['quant_q3'], equals('tantas'));
+      expect(answersById['quant_q4'], equals('tantos'));
+      expect(answersById['quant_q5'], equals('tanto'));
+      expect(answersById['quant_q6'], equals('tanta'));
+
+      final seenPortuguese = <String>{};
+      for (final q in items) {
+        final id = q['id'] as String;
+        final source = q['sourceItem'] as Map<String, dynamic>;
+        final pt = (source['portuguese'] as String).trim();
+        final en = (source['english'] as String).trim();
+        final answer = (q['correctAnswer'] as String).trim();
+        expect(seenPortuguese.add(pt), isTrue,
+            reason: '$id reuses target sentence "$pt" — keep one item per sentence');
+        expect(en.contains('('), isFalse,
+            reason: '$id sourceItem.english "$en" must be a plain translation without grammar rule parentheticals');
+        expect(en.contains('->'), isFalse,
+            reason: '$id sourceItem.english "$en" must not contain rule arrows');
+        expect(en.toLowerCase().contains(answer.toLowerCase()), isFalse,
+            reason: '$id sourceItem.english "$en" must not leak Portuguese answer "$answer"');
+        for (final opt in List<String>.from(q['options'])) {
+          expect(opt.length, lessThanOrEqualTo(50),
+              reason: '$id option "$opt" should stay compact for 55px buttons on 320x568');
+        }
+      }
+
+      final expectedIds = items.map((q) => q['id'] as String).toSet();
+      final otherSeenIds = <String>{};
+      for (final path in [
+        'assets/data/questions.json',
+        'assets/data/combined_questions.json',
+        'assets/data/interrogatives.json',
+        'assets/data/prepositions.json',
+      ]) {
+        final decoded = jsonDecode(File(path).readAsStringSync()) as List<dynamic>;
+        for (final entry in decoded) {
+          if (entry is Map && entry['id'] != null) {
+            otherSeenIds.add(entry['id'].toString());
+            otherSeenIds.add('interrog_${entry['id']}');
+            otherSeenIds.add('prep_${entry['id']}');
+          }
+        }
+      }
+      for (final entity in Directory('assets/data/exercises').listSync()) {
+        if (entity is File && entity.path.endsWith('.json') && !entity.path.endsWith('unit_quantifiers_and_intensifiers.json')) {
+          final decoded = jsonDecode(entity.readAsStringSync()) as List<dynamic>;
+          for (final entry in decoded) {
+            if (entry is Map && entry['id'] != null) {
+              otherSeenIds.add(entry['id'].toString());
+            }
+          }
+        }
+      }
+      for (int i = 0; i < 500; i++) {
+        otherSeenIds.add('interrog_$i');
+        otherSeenIds.add('prep_$i');
+      }
+
+      final container = ProviderContainer(
+        overrides: [
+          storageServiceProvider.overrideWithValue(_PinnedSeenStorageService(otherSeenIds)),
+          verbServiceProvider.overrideWithValue(_EmptyVerbService()),
+        ],
+      );
+      addTearDown(container.dispose);
+
+      await container.read(quizViewModelProvider.notifier).startLuckyQuiz();
+      final luckyIds = container.read(quizViewModelProvider).questions.map((q) => q.id).toSet();
+      expect(
+        luckyIds.containsAll(expectedIds),
+        isTrue,
+        reason: 'startLuckyQuiz() must load all 22 questions from unit_quantifiers_and_intensifiers.json (missing: ${expectedIds.difference(luckyIds)})',
+      );
+    });
+
+    testWidgets('unit_quantifiers_and_intensifiers.json cards render cleanly at 320x568 with large text without overflow', (tester) async {
+      tester.view.physicalSize = const Size(320 * 2.0, 568 * 2.0);
+      tester.view.devicePixelRatio = 2.0;
+      addTearDown(() {
+        tester.view.resetPhysicalSize();
+        tester.view.resetDevicePixelRatio();
+      });
+
+      final rawJson = File('assets/data/exercises/unit_quantifiers_and_intensifiers.json').readAsStringSync();
+      final questions = QuestionLoaderService().parseQuestionsJson(rawJson, const []);
+      expect(questions, hasLength(22));
+
+      final mockTts = MockTtsService();
+      for (final q in questions) {
+        await tester.pumpWidget(
+          ProviderScope(
+            child: MaterialApp(
+              home: MediaQuery(
+                data: const MediaQueryData(
+                  size: Size(320, 568),
+                  textScaler: TextScaler.linear(1.2),
+                ),
+                child: Scaffold(
+                  body: QuestionCard(
+                    question: q,
+                    onAnswer: (_) {},
+                    onNext: () {},
+                    ttsService: mockTts,
+                    isCorrect: false,
+                    wrongAnswers: const {},
+                  ),
+                ),
+              ),
+            ),
+          ),
+        );
+        expect(tester.takeException(), isNull, reason: 'Question ${q.id} overflowed on 320x568');
+      }
+    });
+
     test('grammar_rules.json adheres to exercise invariants and every category has a GrammarQuizScreen tile', () {
       validateExerciseFile('assets/data/grammar_rules.json');
       final List<dynamic> rules = jsonDecode(File('assets/data/grammar_rules.json').readAsStringSync());
@@ -267,8 +393,12 @@ void main() {
         'gram_wishes_005',
         'gram_intensifiers_001',
         'gram_intensifiers_005',
+        'gram_intensifiers_006',
+        'gram_intensifiers_008',
         'gram_indefinites_001',
         'gram_indefinites_005',
+        'gram_indefinites_006',
+        'gram_indefinites_008',
         'gram_irregular_plurals_001',
       ]));
 
@@ -280,10 +410,10 @@ void main() {
       }
     });
 
-    test('grammar_flashcards.json includes G1 through G18 with concise emoji-free explanations', () {
+    test('grammar_flashcards.json includes G1 through G20 with concise emoji-free explanations', () {
       final List<dynamic> cards = jsonDecode(File('assets/data/grammar_flashcards.json').readAsStringSync());
       final ids = cards.map((c) => c['id']).toSet();
-      for (int i = 1; i <= 18; i++) {
+      for (int i = 1; i <= 20; i++) {
         expect(ids.contains('G$i'), isTrue, reason: 'grammar_flashcards.json must contain G$i');
       }
       final emojiRegex = RegExp(r'[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]', unicode: true);
@@ -295,10 +425,15 @@ void main() {
         expect(emojiRegex.hasMatch(explanation), isFalse,
             reason: 'Card ${card['id']} explanation must not contain emoji');
       }
-      for (int i = 13; i <= 18; i++) {
+      for (int i = 13; i <= 20; i++) {
         final card = cards.firstWhere((c) => c['id'] == 'G$i');
         expect((card['explanation'] as String).length, lessThanOrEqualTo(360),
             reason: 'G$i explanation should remain concise for spoken auto-advance');
+      }
+      for (int i = 19; i <= 20; i++) {
+        final card = cards.firstWhere((c) => c['id'] == 'G$i');
+        expect((card['explanation'] as String).contains('/'), isFalse,
+            reason: 'G$i explanation must spell forms out instead of slash-notation read aloud by TTS');
       }
     });
 
@@ -462,7 +597,24 @@ void main() {
         final answer = q['answer'] ?? q['correctAnswer'];
         expect(options.contains(answer), isTrue,
             reason: 'Question $id: answer "$answer" must be in options');
+
+        final numPart = int.tryParse(id.replaceFirst('q_', '')) ?? 0;
+        if (numPart >= 6288) {
+          final qText = (q['question'] ?? q['questionText'] ?? '').toString();
+          expect(qText.contains('+ nome'), isFalse,
+              reason: 'Question $id ("$qText") must test Portuguese language rather than grammar rule notation');
+          expect((answer ?? '').toString().contains('+ nome'), isFalse,
+              reason: 'Question $id answer "$answer" must not be a grammar rule fragment');
+        }
       }
+
+      final inboxLines = File('assets/data/inbox.md')
+          .readAsLinesSync()
+          .map((l) => l.trim())
+          .where((l) => l.isNotEmpty && !l.startsWith('#'))
+          .toList();
+      expect(inboxLines, isEmpty,
+          reason: 'assets/data/inbox.md must remain empty after ingestion so future runs do not duplicate source.md');
     });
 
     test('combined_questions.json and questions.json have zero question text overlap with any exercise unit file', () {
@@ -554,6 +706,7 @@ void main() {
       expect(unitPaths.contains('assets/data/exercises/unit_wishes_indefinites_connectors.json'), isTrue);
       expect(unitPaths.contains('assets/data/exercises/unit_traditions_and_neighborhoods.json'), isTrue);
       expect(unitPaths.contains('assets/data/exercises/unit_imperative_requests.json'), isTrue);
+      expect(unitPaths.contains('assets/data/exercises/unit_quantifiers_and_intensifiers.json'), isTrue);
     });
 
     test('CategorySelectionScreen covers all categories present in questions.json', () {
@@ -622,18 +775,30 @@ void main() {
         }
       }
 
-      for (int targetId = 1036; targetId <= 1043; targetId++) {
+      for (int targetId = 1036; targetId <= 1067; targetId++) {
         final entry = vocabList.firstWhere(
           (e) => e['id'] == targetId,
           orElse: () => null,
         );
-        expect(entry, isNotNull, reason: 'vocabulary.json must contain imperative flashcard #$targetId');
+        expect(entry, isNotNull, reason: 'vocabulary.json must contain flashcard #$targetId');
         final card = FlashcardItem.fromVocabJson(Map<String, dynamic>.from(entry as Map));
-        expect(card.category, equals('GRAMMAR'));
+        if (targetId <= 1043) {
+          expect(card.category, equals('GRAMMAR'));
+        }
         expect(card.english.contains('('), isFalse,
             reason: 'Flashcard #$targetId english "${card.english}" should be spoken-friendly without grammar parentheticals');
         expect(card.examplePt, isNotEmpty);
         expect(card.exampleEn, isNotEmpty);
+        if (targetId >= 1044) {
+          expect(card.portuguese.contains('/'), isFalse,
+              reason: 'Flashcard #$targetId portuguese "${card.portuguese}" must not contain "/" spoken aloud by TTS');
+          expect(
+            card.examplePt!.toLowerCase().endsWith(card.portuguese.toLowerCase()) &&
+                card.portuguese.split(' ').length > 4,
+            isFalse,
+            reason: 'Flashcard #$targetId must not repeat an identical full clause in both portuguese and examplePt',
+          );
+        }
       }
     });
   });

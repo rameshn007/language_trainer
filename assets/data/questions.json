@@ -88016,5 +88016,1979 @@
     "answer": "desfilam",
     "sourceItem": "As marchas populares desfilam ao longo da avenida",
     "cat": "Hobbies & Leisure"
+  },
+  {
+    "id": "q_6288",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'no ano passado'?",
+    "options": [
+      "I have so many things to tidy up in the kitchen before dinner!",
+      "All mean “to be” Ser \\- Permanent (A ópera é um estilo de música) Estar \\- Temporary  Ficar \\- Geographical location (or stay),",
+      "last year",
+      "Potato"
+    ],
+    "answer": "last year",
+    "sourceItem": "no ano passado",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6289",
+    "type": "multipleChoice",
+    "question": "How do you say 'last year' in Portuguese?",
+    "options": [
+      "os pés",
+      "Cozinho o jantar",
+      "Velho",
+      "no ano passado"
+    ],
+    "answer": "no ano passado",
+    "sourceItem": "no ano passado",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6290",
+    "type": "cloze",
+    "question": "Fill in the blank: 'no ano ______' (last year)",
+    "options": [
+      "Isto",
+      "passado",
+      "Comer",
+      "próxima"
+    ],
+    "answer": "passado",
+    "sourceItem": "no ano passado",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6291",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'uma festa tão gira'?",
+    "options": [
+      "I am here to help you",
+      "The mobile phone has a warranty for one year",
+      "such a cool party",
+      "the ankle"
+    ],
+    "answer": "such a cool party",
+    "sourceItem": "uma festa tão gira",
+    "cat": "General"
+  },
+  {
+    "id": "q_6292",
+    "type": "multipleChoice",
+    "question": "How do you say 'such a cool party' in Portuguese?",
+    "options": [
+      "uma festa tão gira",
+      "Da Holanda",
+      "A minha",
+      "junta novamente"
+    ],
+    "answer": "uma festa tão gira",
+    "sourceItem": "uma festa tão gira",
+    "cat": "General"
+  },
+  {
+    "id": "q_6293",
+    "type": "cloze",
+    "question": "Fill in the blank: 'uma festa tão ______' (such a cool party)",
+    "options": [
+      "fresco",
+      "lagoa",
+      "gira",
+      "macaco"
+    ],
+    "answer": "gira",
+    "sourceItem": "uma festa tão gira",
+    "cat": "General"
+  },
+  {
+    "id": "q_6294",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'falar tão depressa'?",
+    "options": [
+      "to speak so fast",
+      "after",
+      "j",
+      "Green"
+    ],
+    "answer": "to speak so fast",
+    "sourceItem": "falar tão depressa",
+    "cat": "Grammar & Verbs"
+  },
+  {
+    "id": "q_6295",
+    "type": "multipleChoice",
+    "question": "How do you say 'to speak so fast' in Portuguese?",
+    "options": [
+      "Ele pede um café",
+      "o espelho",
+      "sem",
+      "falar tão depressa"
+    ],
+    "answer": "falar tão depressa",
+    "sourceItem": "falar tão depressa",
+    "cat": "Grammar & Verbs"
+  },
+  {
+    "id": "q_6296",
+    "type": "cloze",
+    "question": "Fill in the blank: 'falar tão ______' (to speak so fast)",
+    "options": [
+      "Posso",
+      "depressa",
+      "Eles",
+      "moram"
+    ],
+    "answer": "depressa",
+    "sourceItem": "falar tão depressa",
+    "cat": "Grammar & Verbs"
+  },
+  {
+    "id": "q_6297",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'beber tantos cafés'?",
+    "options": [
+      "At the weekend (every) watch football",
+      "Signed",
+      "He knows",
+      "to drink so many coffees"
+    ],
+    "answer": "to drink so many coffees",
+    "sourceItem": "beber tantos cafés",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6298",
+    "type": "multipleChoice",
+    "question": "How do you say 'to drink so many coffees' in Portuguese?",
+    "options": [
+      "O Diretor",
+      "depois",
+      "beber tantos cafés",
+      "O meu"
+    ],
+    "answer": "beber tantos cafés",
+    "sourceItem": "beber tantos cafés",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6299",
+    "type": "cloze",
+    "question": "Fill in the blank: 'beber ______ cafés' (to drink so many coffees)",
+    "options": [
+      "experimentar",
+      "tantos",
+      "cozinha",
+      "forno"
+    ],
+    "answer": "tantos",
+    "sourceItem": "beber tantos cafés",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6300",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'beber tanto chá'?",
+    "options": [
+      "I lost my suitcase",
+      "to drink so much tea",
+      "Call me before you leave.",
+      "Olívia has been camping since childhood"
+    ],
+    "answer": "to drink so much tea",
+    "sourceItem": "beber tanto chá",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6301",
+    "type": "multipleChoice",
+    "question": "How do you say 'to drink so much tea' in Portuguese?",
+    "options": [
+      "A fatura",
+      "O que…? \\+ verbo O que fazes no fim de semana? O que fazes ao fim de semana?",
+      "da manhã",
+      "beber tanto chá"
+    ],
+    "answer": "beber tanto chá",
+    "sourceItem": "beber tanto chá",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6302",
+    "type": "cloze",
+    "question": "Fill in the blank: 'beber ______ chá' (to drink so much tea)",
+    "options": [
+      "está",
+      "trabalho",
+      "tanto",
+      "balde"
+    ],
+    "answer": "tanto",
+    "sourceItem": "beber tanto chá",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6303",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Tens algum plano para este sábado à noite?'?",
+    "options": [
+      "I have many family recipes",
+      "The food is delicious",
+      "Do you have any plan for this Saturday night?",
+      "Write in your notebook"
+    ],
+    "answer": "Do you have any plan for this Saturday night?",
+    "sourceItem": "Tens algum plano para este sábado à noite?",
+    "cat": "General"
+  },
+  {
+    "id": "q_6304",
+    "type": "multipleChoice",
+    "question": "How do you say 'Do you have any plan for this Saturday night?' in Portuguese?",
+    "options": [
+      "Tens algum plano para este sábado à noite?",
+      "penúltima",
+      "a torneira",
+      "A chave"
+    ],
+    "answer": "Tens algum plano para este sábado à noite?",
+    "sourceItem": "Tens algum plano para este sábado à noite?",
+    "cat": "General"
+  },
+  {
+    "id": "q_6305",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Tens algum ______ para este sábado à noite?' (Do you have any plan for this Saturday night?)",
+    "options": [
+      "Aquela",
+      "mentira",
+      "plano",
+      "caminhada"
+    ],
+    "answer": "plano",
+    "sourceItem": "Tens algum plano para este sábado à noite?",
+    "cat": "General"
+  },
+  {
+    "id": "q_6306",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Há alguma padaria aberta neste bairro ao domingo?'?",
+    "options": [
+      "Is there any bakery open in this neighborhood on Sunday?",
+      "Get off at the second stop after the roundabout",
+      "The sky is clear",
+      "Singer"
+    ],
+    "answer": "Is there any bakery open in this neighborhood on Sunday?",
+    "sourceItem": "Há alguma padaria aberta neste bairro ao domingo?",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6307",
+    "type": "multipleChoice",
+    "question": "How do you say 'Is there any bakery open in this neighborhood on Sunday?' in Portuguese?",
+    "options": [
+      "Há alguma padaria aberta neste bairro ao domingo?",
+      "Onde vais passar o Natal?",
+      "acaba",
+      "Onde fica a paragem de barco?"
+    ],
+    "answer": "Há alguma padaria aberta neste bairro ao domingo?",
+    "sourceItem": "Há alguma padaria aberta neste bairro ao domingo?",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6308",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Há alguma padaria aberta neste ______ ao domingo?' (Is there any bakery open in this neighborhood on Sunday?)",
+    "options": [
+      "obrigado",
+      "onde",
+      "Missa",
+      "bairro"
+    ],
+    "answer": "bairro",
+    "sourceItem": "Há alguma padaria aberta neste bairro ao domingo?",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6309",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Comprei alguns livros de português na feira do livro'?",
+    "options": [
+      "Potato",
+      "Why are you crying?",
+      "I bought some Portuguese books at the book fair",
+      "therefore"
+    ],
+    "answer": "I bought some Portuguese books at the book fair",
+    "sourceItem": "Comprei alguns livros de português na feira do livro",
+    "cat": "General"
+  },
+  {
+    "id": "q_6310",
+    "type": "multipleChoice",
+    "question": "How do you say 'I bought some Portuguese books at the book fair' in Portuguese?",
+    "options": [
+      "arrumam a sala",
+      "Comprei alguns livros de português na feira do livro",
+      "A campainha",
+      "vivo na Malveira"
+    ],
+    "answer": "Comprei alguns livros de português na feira do livro",
+    "sourceItem": "Comprei alguns livros de português na feira do livro",
+    "cat": "General"
+  },
+  {
+    "id": "q_6311",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Comprei alguns livros de português na feira do ______' (I bought some Portuguese books at the book fair)",
+    "options": [
+      "compras",
+      "mochila",
+      "livro",
+      "antes"
+    ],
+    "answer": "livro",
+    "sourceItem": "Comprei alguns livros de português na feira do livro",
+    "cat": "General"
+  },
+  {
+    "id": "q_6312",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Fizemos algumas fotografias muito giras na praia'?",
+    "options": [
+      "the floor / storey",
+      "Double or single room?",
+      "the eyes",
+      "We took some very cool photos at the beach"
+    ],
+    "answer": "We took some very cool photos at the beach",
+    "sourceItem": "Fizemos algumas fotografias muito giras na praia",
+    "cat": "General"
+  },
+  {
+    "id": "q_6313",
+    "type": "multipleChoice",
+    "question": "How do you say 'We took some very cool photos at the beach' in Portuguese?",
+    "options": [
+      "Cebola",
+      "Fizemos algumas fotografias muito giras na praia",
+      "relatório",
+      "Concordo"
+    ],
+    "answer": "Fizemos algumas fotografias muito giras na praia",
+    "sourceItem": "Fizemos algumas fotografias muito giras na praia",
+    "cat": "General"
+  },
+  {
+    "id": "q_6314",
+    "type": "cloze",
+    "question": "Fill in the blank: '______ algumas fotografias muito giras na praia' (We took some very cool photos at the beach)",
+    "options": [
+      "Impermeável",
+      "todas",
+      "fria",
+      "Fizemos"
+    ],
+    "answer": "Fizemos",
+    "sourceItem": "Fizemos algumas fotografias muito giras na praia",
+    "cat": "General"
+  },
+  {
+    "id": "q_6315",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Felizmente não tivemos nenhum problema na viagem'?",
+    "options": [
+      "Fortunately we did not have any problem on the trip",
+      "To love",
+      "the oven",
+      "Turn right"
+    ],
+    "answer": "Fortunately we did not have any problem on the trip",
+    "sourceItem": "Felizmente não tivemos nenhum problema na viagem",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6316",
+    "type": "multipleChoice",
+    "question": "How do you say 'Fortunately we did not have any problem on the trip' in Portuguese?",
+    "options": [
+      "a caneta",
+      "Gosto desta música",
+      "Felizmente não tivemos nenhum problema na viagem",
+      "A passadeira"
+    ],
+    "answer": "Felizmente não tivemos nenhum problema na viagem",
+    "sourceItem": "Felizmente não tivemos nenhum problema na viagem",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6317",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Felizmente não tivemos ______ problema na viagem' (Fortunately we did not have any problem on the trip)",
+    "options": [
+      "autocarro",
+      "também",
+      "nenhum",
+      "cedo"
+    ],
+    "answer": "nenhum",
+    "sourceItem": "Felizmente não tivemos nenhum problema na viagem",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6318",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Não recebi nenhuma mensagem tua hoje de manhã'?",
+    "options": [
+      "Kisses",
+      "At this moment",
+      "The grandfather",
+      "I did not receive any message from you this morning"
+    ],
+    "answer": "I did not receive any message from you this morning",
+    "sourceItem": "Não recebi nenhuma mensagem tua hoje de manhã",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6319",
+    "type": "multipleChoice",
+    "question": "How do you say 'I did not receive any message from you this morning' in Portuguese?",
+    "options": [
+      "Depois do jantar",
+      "Eu gosto ler",
+      "Vai pentear macacos",
+      "Não recebi nenhuma mensagem tua hoje de manhã"
+    ],
+    "answer": "Não recebi nenhuma mensagem tua hoje de manhã",
+    "sourceItem": "Não recebi nenhuma mensagem tua hoje de manhã",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6320",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Não recebi ______ mensagem tua hoje de manhã' (I did not receive any message from you this morning)",
+    "options": [
+      "para",
+      "meia",
+      "vejo",
+      "nenhuma"
+    ],
+    "answer": "nenhuma",
+    "sourceItem": "Não recebi nenhuma mensagem tua hoje de manhã",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6321",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Não encontrei nenhuns óculos de sol na gaveta'?",
+    "options": [
+      "I did not find any sunglasses in the drawer",
+      "The Daily News",
+      "to hope that",
+      "Your (m)"
+    ],
+    "answer": "I did not find any sunglasses in the drawer",
+    "sourceItem": "Não encontrei nenhuns óculos de sol na gaveta",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6322",
+    "type": "multipleChoice",
+    "question": "How do you say 'I did not find any sunglasses in the drawer' in Portuguese?",
+    "options": [
+      "à tarde",
+      "Há quanto tempo estás em Portugal?",
+      "Não encontrei nenhuns óculos de sol na gaveta",
+      "Ganhar"
+    ],
+    "answer": "Não encontrei nenhuns óculos de sol na gaveta",
+    "sourceItem": "Não encontrei nenhuns óculos de sol na gaveta",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6323",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Não encontrei nenhuns óculos de sol na ______' (I did not find any sunglasses in the drawer)",
+    "options": [
+      "casal",
+      "gaveta",
+      "costumas",
+      "casou-se"
+    ],
+    "answer": "gaveta",
+    "sourceItem": "Não encontrei nenhuns óculos de sol na gaveta",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6324",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Eles ainda não marcaram nenhumas férias para agosto'?",
+    "options": [
+      "Pink",
+      "we see",
+      "I am never late (I never late myself)",
+      "They still haven't booked any holidays for August"
+    ],
+    "answer": "They still haven't booked any holidays for August",
+    "sourceItem": "Eles ainda não marcaram nenhumas férias para agosto",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6325",
+    "type": "multipleChoice",
+    "question": "How do you say 'They still haven't booked any holidays for August' in Portuguese?",
+    "options": [
+      "o espelho",
+      "Eles ainda não marcaram nenhumas férias para agosto",
+      "Eu gostava de ir convosco ao concerto",
+      "A vida é bela"
+    ],
+    "answer": "Eles ainda não marcaram nenhumas férias para agosto",
+    "sourceItem": "Eles ainda não marcaram nenhumas férias para agosto",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6326",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Eles ainda não ______ nenhumas férias para agosto' (They still haven't booked any holidays for August)",
+    "options": [
+      "alunos",
+      "marcaram",
+      "correr",
+      "alergia"
+    ],
+    "answer": "marcaram",
+    "sourceItem": "Eles ainda não marcaram nenhumas férias para agosto",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6327",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Nenhum comboio partiu atrasado esta manhã'?",
+    "options": [
+      "This is seat is reserved for you/These seats are reserved for you",
+      "the tongue",
+      "informal)",
+      "No train departed late this morning"
+    ],
+    "answer": "No train departed late this morning",
+    "sourceItem": "Nenhum comboio partiu atrasado esta manhã",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6328",
+    "type": "multipleChoice",
+    "question": "How do you say 'No train departed late this morning' in Portuguese?",
+    "options": [
+      "o teu marido",
+      "Nenhum comboio partiu atrasado esta manhã",
+      "Esta cidade tem tanta história como Lisboa",
+      "ao meio-dia"
+    ],
+    "answer": "Nenhum comboio partiu atrasado esta manhã",
+    "sourceItem": "Nenhum comboio partiu atrasado esta manhã",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6329",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Nenhum ______ partiu atrasado esta manhã' (No train departed late this morning)",
+    "options": [
+      "comboio",
+      "como",
+      "sobrinha",
+      "tenho"
+    ],
+    "answer": "comboio",
+    "sourceItem": "Nenhum comboio partiu atrasado esta manhã",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6330",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Hoje há muito vento perto do mar'?",
+    "options": [
+      "Switch off this light, please. It is very strong!",
+      "a business proposal",
+      "Today there is a lot of wind near the sea",
+      "basement"
+    ],
+    "answer": "Today there is a lot of wind near the sea",
+    "sourceItem": "Hoje há muito vento perto do mar",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6331",
+    "type": "multipleChoice",
+    "question": "How do you say 'Today there is a lot of wind near the sea' in Portuguese?",
+    "options": [
+      "verbo + tanto",
+      "Estou farto disto",
+      "Há quanto tempo…?",
+      "Hoje há muito vento perto do mar"
+    ],
+    "answer": "Hoje há muito vento perto do mar",
+    "sourceItem": "Hoje há muito vento perto do mar",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6332",
+    "type": "cloze",
+    "question": "Fill in the blank: '______ há muito vento perto do mar' (Today there is a lot of wind near the sea)",
+    "options": [
+      "Eles",
+      "rapaz",
+      "Hoje",
+      "fica"
+    ],
+    "answer": "Hoje",
+    "sourceItem": "Hoje há muito vento perto do mar",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6333",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Precisamos de muita paciência no trânsito da manhã'?",
+    "options": [
+      "To have nerve",
+      "to give you",
+      "Cheese",
+      "We need a lot of patience in the morning traffic"
+    ],
+    "answer": "We need a lot of patience in the morning traffic",
+    "sourceItem": "Precisamos de muita paciência no trânsito da manhã",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6334",
+    "type": "multipleChoice",
+    "question": "How do you say 'We need a lot of patience in the morning traffic' in Portuguese?",
+    "options": [
+      "Para vocês, qual é o melhor filme do Tom Cruise?",
+      "Precisamos de muita paciência no trânsito da manhã",
+      "Sempre",
+      "gravar"
+    ],
+    "answer": "Precisamos de muita paciência no trânsito da manhã",
+    "sourceItem": "Precisamos de muita paciência no trânsito da manhã",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6335",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Precisamos de muita paciência no trânsito da ______' (We need a lot of patience in the morning traffic)",
+    "options": [
+      "castanhas",
+      "manhã",
+      "Azul",
+      "online"
+    ],
+    "answer": "manhã",
+    "sourceItem": "Precisamos de muita paciência no trânsito da manhã",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6336",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Vimos muitos monumentos históricos no Porto'?",
+    "options": [
+      "The eraser",
+      "terrace",
+      "We saw many historic monuments in Porto",
+      "The sign"
+    ],
+    "answer": "We saw many historic monuments in Porto",
+    "sourceItem": "Vimos muitos monumentos históricos no Porto",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6337",
+    "type": "multipleChoice",
+    "question": "How do you say 'We saw many historic monuments in Porto' in Portuguese?",
+    "options": [
+      "gelo",
+      "Eu visto-me",
+      "um mito",
+      "Vimos muitos monumentos históricos no Porto"
+    ],
+    "answer": "Vimos muitos monumentos históricos no Porto",
+    "sourceItem": "Vimos muitos monumentos históricos no Porto",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6338",
+    "type": "cloze",
+    "question": "Fill in the blank: '______ muitos monumentos históricos no Porto' (We saw many historic monuments in Porto)",
+    "options": [
+      "rápido",
+      "Ainda",
+      "Vimos",
+      "campainha"
+    ],
+    "answer": "Vimos",
+    "sourceItem": "Vimos muitos monumentos históricos no Porto",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6339",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Ela conhece muitas receitas tradicionais portuguesas'?",
+    "options": [
+      "eat out",
+      "Where is the bathroom?",
+      "She knows many traditional Portuguese recipes",
+      "To run"
+    ],
+    "answer": "She knows many traditional Portuguese recipes",
+    "sourceItem": "Ela conhece muitas receitas tradicionais portuguesas",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6340",
+    "type": "multipleChoice",
+    "question": "How do you say 'She knows many traditional Portuguese recipes' in Portuguese?",
+    "options": [
+      "Vem buscar-me a casa",
+      "as mãos",
+      "sonhar",
+      "Ela conhece muitas receitas tradicionais portuguesas"
+    ],
+    "answer": "Ela conhece muitas receitas tradicionais portuguesas",
+    "sourceItem": "Ela conhece muitas receitas tradicionais portuguesas",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6341",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Ela ______ muitas receitas tradicionais portuguesas' (She knows many traditional Portuguese recipes)",
+    "options": [
+      "Estou",
+      "ajudar-me",
+      "barata",
+      "conhece"
+    ],
+    "answer": "conhece",
+    "sourceItem": "Ela conhece muitas receitas tradicionais portuguesas",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6342",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Eu ponho sempre pouco sal na sopa'?",
+    "options": [
+      "I always put little salt in the soup",
+      "Do you think that...?",
+      "You are (temp)",
+      "West"
+    ],
+    "answer": "I always put little salt in the soup",
+    "sourceItem": "Eu ponho sempre pouco sal na sopa",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6343",
+    "type": "multipleChoice",
+    "question": "How do you say 'I always put little salt in the soup' in Portuguese?",
+    "options": [
+      "Todo o edifício foi renovado no ano passado",
+      "Eu ponho sempre pouco sal na sopa",
+      "Férias de verão",
+      "A rua"
+    ],
+    "answer": "Eu ponho sempre pouco sal na sopa",
+    "sourceItem": "Eu ponho sempre pouco sal na sopa",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6344",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Eu ______ sempre pouco sal na sopa' (I always put little salt in the soup)",
+    "options": [
+      "costumas",
+      "avenida",
+      "máquina",
+      "ponho"
+    ],
+    "answer": "ponho",
+    "sourceItem": "Eu ponho sempre pouco sal na sopa",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6345",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Há pouca luz nesta sala de estudo'?",
+    "options": [
+      "There is little light in this study room",
+      "The floor",
+      "Don't speak so fast, please; I am learning!",
+      "To lose"
+    ],
+    "answer": "There is little light in this study room",
+    "sourceItem": "Há pouca luz nesta sala de estudo",
+    "cat": "House & Rooms"
+  },
+  {
+    "id": "q_6346",
+    "type": "multipleChoice",
+    "question": "How do you say 'There is little light in this study room' in Portuguese?",
+    "options": [
+      "caminhada",
+      "a sanita",
+      "por mim",
+      "Há pouca luz nesta sala de estudo"
+    ],
+    "answer": "Há pouca luz nesta sala de estudo",
+    "sourceItem": "Há pouca luz nesta sala de estudo",
+    "cat": "House & Rooms"
+  },
+  {
+    "id": "q_6347",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Há pouca luz ______ sala de estudo' (There is little light in this study room)",
+    "options": [
+      "16h45",
+      "nesta",
+      "jardim",
+      "tempo"
+    ],
+    "answer": "nesta",
+    "sourceItem": "Há pouca luz nesta sala de estudo",
+    "cat": "House & Rooms"
+  },
+  {
+    "id": "q_6348",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Faltam poucos minutos para começar o filme'?",
+    "options": [
+      "in the afternoon",
+      "Midday",
+      "There are few minutes left before the film starts",
+      "Summer is my favorite season."
+    ],
+    "answer": "There are few minutes left before the film starts",
+    "sourceItem": "Faltam poucos minutos para começar o filme",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6349",
+    "type": "multipleChoice",
+    "question": "How do you say 'There are few minutes left before the film starts' in Portuguese?",
+    "options": [
+      "Feio",
+      "Faltam poucos minutos para começar o filme",
+      "curto dos lados e atrás",
+      "O Manuel telefona aos pais para saber se eles estão bem"
+    ],
+    "answer": "Faltam poucos minutos para começar o filme",
+    "sourceItem": "Faltam poucos minutos para começar o filme",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6350",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Faltam ______ minutos para começar o filme' (There are few minutes left before the film starts)",
+    "options": [
+      "todos",
+      "vida",
+      "divórcio",
+      "poucos"
+    ],
+    "answer": "poucos",
+    "sourceItem": "Faltam poucos minutos para começar o filme",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6351",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Estavam poucas pessoas na fila dos bilhetes'?",
+    "options": [
+      "The toll",
+      "There were few people in the ticket queue",
+      "To do blood tests",
+      "What time is it?"
+    ],
+    "answer": "There were few people in the ticket queue",
+    "sourceItem": "Estavam poucas pessoas na fila dos bilhetes",
+    "cat": "General"
+  },
+  {
+    "id": "q_6352",
+    "type": "multipleChoice",
+    "question": "How do you say 'There were few people in the ticket queue' in Portuguese?",
+    "options": [
+      "dezembro",
+      "Este carro é tão rápido como o outro",
+      "Estavam poucas pessoas na fila dos bilhetes",
+      "Apanhei o comboio errado hoje."
+    ],
+    "answer": "Estavam poucas pessoas na fila dos bilhetes",
+    "sourceItem": "Estavam poucas pessoas na fila dos bilhetes",
+    "cat": "General"
+  },
+  {
+    "id": "q_6353",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Estavam poucas ______ na fila dos bilhetes' (There were few people in the ticket queue)",
+    "options": [
+      "Onde",
+      "queremos",
+      "minhas",
+      "pessoas"
+    ],
+    "answer": "pessoas",
+    "sourceItem": "Estavam poucas pessoas na fila dos bilhetes",
+    "cat": "General"
+  },
+  {
+    "id": "q_6354",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Estudámos português durante toda a tarde'?",
+    "options": [
+      "Your (f)",
+      "I’m used to wake up early",
+      "The plane is going to take off now",
+      "We studied Portuguese during the whole afternoon"
+    ],
+    "answer": "We studied Portuguese during the whole afternoon",
+    "sourceItem": "Estudámos português durante toda a tarde",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6355",
+    "type": "multipleChoice",
+    "question": "How do you say 'We studied Portuguese during the whole afternoon' in Portuguese?",
+    "options": [
+      "pronomes pessoais",
+      "o espelho",
+      "Estudámos português durante toda a tarde",
+      "neblina"
+    ],
+    "answer": "Estudámos português durante toda a tarde",
+    "sourceItem": "Estudámos português durante toda a tarde",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6356",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Estudámos português ______ toda a tarde' (We studied Portuguese during the whole afternoon)",
+    "options": [
+      "furioso",
+      "Chumbei",
+      "baratas",
+      "durante"
+    ],
+    "answer": "durante",
+    "sourceItem": "Estudámos português durante toda a tarde",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6357",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Todo o edifício foi renovado no ano passado'?",
+    "options": [
+      "much cheap",
+      "100,000",
+      "Cockroaches come out at night.",
+      "The whole building was renovated last year"
+    ],
+    "answer": "The whole building was renovated last year",
+    "sourceItem": "Todo o edifício foi renovado no ano passado",
+    "cat": "House & Rooms"
+  },
+  {
+    "id": "q_6358",
+    "type": "multipleChoice",
+    "question": "How do you say 'The whole building was renovated last year' in Portuguese?",
+    "options": [
+      "O sofá",
+      "mil duzentos e trinta",
+      "sobre",
+      "Todo o edifício foi renovado no ano passado"
+    ],
+    "answer": "Todo o edifício foi renovado no ano passado",
+    "sourceItem": "Todo o edifício foi renovado no ano passado",
+    "cat": "House & Rooms"
+  },
+  {
+    "id": "q_6359",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Todo o edifício foi ______ no ano passado' (The whole building was renovated last year)",
+    "options": [
+      "estações",
+      "renovado",
+      "hora",
+      "loja"
+    ],
+    "answer": "renovado",
+    "sourceItem": "Todo o edifício foi renovado no ano passado",
+    "cat": "House & Rooms"
+  },
+  {
+    "id": "q_6360",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Toda a família adorou o jantar de aniversário'?",
+    "options": [
+      "The whole family loved the birthday dinner",
+      "I only go to the beach when the weather is good",
+      "to wish",
+      "complete"
+    ],
+    "answer": "The whole family loved the birthday dinner",
+    "sourceItem": "Toda a família adorou o jantar de aniversário",
+    "cat": "Family"
+  },
+  {
+    "id": "q_6361",
+    "type": "multipleChoice",
+    "question": "How do you say 'The whole family loved the birthday dinner' in Portuguese?",
+    "options": [
+      "Toda a família adorou o jantar de aniversário",
+      "Imprima este relatório, por favor",
+      "Conhecer",
+      "e assim"
+    ],
+    "answer": "Toda a família adorou o jantar de aniversário",
+    "sourceItem": "Toda a família adorou o jantar de aniversário",
+    "cat": "Family"
+  },
+  {
+    "id": "q_6362",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Toda a ______ adorou o jantar de aniversário' (The whole family loved the birthday dinner)",
+    "options": [
+      "livros",
+      "família",
+      "recusou",
+      "estudas"
+    ],
+    "answer": "família",
+    "sourceItem": "Toda a família adorou o jantar de aniversário",
+    "cat": "Family"
+  },
+  {
+    "id": "q_6363",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Lavamos a roupa todas as sextas-feiras'?",
+    "options": [
+      "We wash the laundry every Friday",
+      "I remember",
+      "He wants",
+      "The university is old"
+    ],
+    "answer": "We wash the laundry every Friday",
+    "sourceItem": "Lavamos a roupa todas as sextas-feiras",
+    "cat": "Household Items"
+  },
+  {
+    "id": "q_6364",
+    "type": "multipleChoice",
+    "question": "How do you say 'We wash the laundry every Friday' in Portuguese?",
+    "options": [
+      "Lavamos a roupa todas as sextas-feiras",
+      "comigo",
+      "eles sabem tocar guitarra",
+      "este, esse, aquele"
+    ],
+    "answer": "Lavamos a roupa todas as sextas-feiras",
+    "sourceItem": "Lavamos a roupa todas as sextas-feiras",
+    "cat": "Household Items"
+  },
+  {
+    "id": "q_6365",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Lavamos a ______ todas as sextas-feiras' (We wash the laundry every Friday)",
+    "options": [
+      "Jovem",
+      "este",
+      "roupa",
+      "gosto"
+    ],
+    "answer": "roupa",
+    "sourceItem": "Lavamos a roupa todas as sextas-feiras",
+    "cat": "Household Items"
+  },
+  {
+    "id": "q_6366",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Podes trazer-me outro guardanapo limpo, por favor?'?",
+    "options": [
+      "Let's go out tonight",
+      "Kisses",
+      "Can you bring me another clean napkin, please?",
+      "there is/there are more"
+    ],
+    "answer": "Can you bring me another clean napkin, please?",
+    "sourceItem": "Podes trazer-me outro guardanapo limpo, por favor?",
+    "cat": "Household Items"
+  },
+  {
+    "id": "q_6367",
+    "type": "multipleChoice",
+    "question": "How do you say 'Can you bring me another clean napkin, please?' in Portuguese?",
+    "options": [
+      "Tenha!",
+      "Este casaco é tão confortável como elegante",
+      "Nadar",
+      "Podes trazer-me outro guardanapo limpo, por favor?"
+    ],
+    "answer": "Podes trazer-me outro guardanapo limpo, por favor?",
+    "sourceItem": "Podes trazer-me outro guardanapo limpo, por favor?",
+    "cat": "Household Items"
+  },
+  {
+    "id": "q_6368",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Podes trazer-me outro guardanapo limpo, por ______' (Can you bring me another clean napkin, please?)",
+    "options": [
+      "demissão",
+      "favor",
+      "badaladas",
+      "natação"
+    ],
+    "answer": "favor",
+    "sourceItem": "Podes trazer-me outro guardanapo limpo, por favor?",
+    "cat": "Household Items"
+  },
+  {
+    "id": "q_6369",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Queres experimentar outra camisa ou preferes esta?'?",
+    "options": [
+      "I don't speak Portuguese well",
+      "Brazil",
+      "Do you want to try on another shirt or do you prefer this one?",
+      "Doctor"
+    ],
+    "answer": "Do you want to try on another shirt or do you prefer this one?",
+    "sourceItem": "Queres experimentar outra camisa ou preferes esta?",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6370",
+    "type": "multipleChoice",
+    "question": "How do you say 'Do you want to try on another shirt or do you prefer this one?' in Portuguese?",
+    "options": [
+      "lá",
+      "Vou para Lisboa",
+      "Queres experimentar outra camisa ou preferes esta?",
+      "O jogador fez um serviço muito forte."
+    ],
+    "answer": "Queres experimentar outra camisa ou preferes esta?",
+    "sourceItem": "Queres experimentar outra camisa ou preferes esta?",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6371",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Queres ______ outra camisa ou preferes esta?' (Do you want to try on another shirt or do you prefer this one?)",
+    "options": [
+      "experimentar",
+      "Onde",
+      "matéria",
+      "manhã"
+    ],
+    "answer": "experimentar",
+    "sourceItem": "Queres experimentar outra camisa ou preferes esta?",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6372",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Alguns alunos moram em Lisboa e outros moram em Sintra'?",
+    "options": [
+      "Some students live in Lisbon and others live in Sintra",
+      "Can you come talk with me, please?",
+      "the transit pass",
+      "I am from Portugal"
+    ],
+    "answer": "Some students live in Lisbon and others live in Sintra",
+    "sourceItem": "Alguns alunos moram em Lisboa e outros moram em Sintra",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6373",
+    "type": "multipleChoice",
+    "question": "How do you say 'Some students live in Lisbon and others live in Sintra' in Portuguese?",
+    "options": [
+      "Comer fruta",
+      "Alguns alunos moram em Lisboa e outros moram em Sintra",
+      "Nunca vi tanto trânsito nesta avenida como hoje",
+      "Aquele"
+    ],
+    "answer": "Alguns alunos moram em Lisboa e outros moram em Sintra",
+    "sourceItem": "Alguns alunos moram em Lisboa e outros moram em Sintra",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6374",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Alguns alunos ______ em Lisboa e outros moram em Sintra' (Some students live in Lisbon and others live in Sintra)",
+    "options": [
+      "moram",
+      "neve",
+      "escalfado",
+      "dupla"
+    ],
+    "answer": "moram",
+    "sourceItem": "Alguns alunos moram em Lisboa e outros moram em Sintra",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6375",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Já visitámos outras cidades no norte de Portugal'?",
+    "options": [
+      "Where is the market?",
+      "the lips",
+      "We have already visited other cities in northern Portugal",
+      "each time"
+    ],
+    "answer": "We have already visited other cities in northern Portugal",
+    "sourceItem": "Já visitámos outras cidades no norte de Portugal",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6376",
+    "type": "multipleChoice",
+    "question": "How do you say 'We have already visited other cities in northern Portugal' in Portuguese?",
+    "options": [
+      "O Público",
+      "Vai nevar amanhã",
+      "metro",
+      "Já visitámos outras cidades no norte de Portugal"
+    ],
+    "answer": "Já visitámos outras cidades no norte de Portugal",
+    "sourceItem": "Já visitámos outras cidades no norte de Portugal",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6377",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Já visitámos outras ______ no norte de Portugal' (We have already visited other cities in northern Portugal)",
+    "options": [
+      "estás",
+      "Cabo",
+      "quarto",
+      "cidades"
+    ],
+    "answer": "cidades",
+    "sourceItem": "Já visitámos outras cidades no norte de Portugal",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6378",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Se hoje não der, falamos noutro dia com calma'?",
+    "options": [
+      "turkey",
+      "If today doesn't work, we'll talk on another day calmly",
+      "fog",
+      "It has been (is) raining since November"
+    ],
+    "answer": "If today doesn't work, we'll talk on another day calmly",
+    "sourceItem": "Se hoje não der, falamos noutro dia com calma",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6379",
+    "type": "multipleChoice",
+    "question": "How do you say 'If today doesn't work, we'll talk on another day calmly' in Portuguese?",
+    "options": [
+      "chinelos",
+      "Se hoje não der, falamos noutro dia com calma",
+      "ponho",
+      "O nevoeiro está muito cerrado"
+    ],
+    "answer": "Se hoje não der, falamos noutro dia com calma",
+    "sourceItem": "Se hoje não der, falamos noutro dia com calma",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6380",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Se hoje não der, falamos noutro dia com ______' (If today doesn't work, we'll talk on another day calmly)",
+    "options": [
+      "Visto",
+      "Aquilo",
+      "calma",
+      "maio"
+    ],
+    "answer": "calma",
+    "sourceItem": "Se hoje não der, falamos noutro dia com calma",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6381",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Comprei este casaco noutra loja do centro comercial'?",
+    "options": [
+      "In the afternoon I work",
+      "sunset",
+      "I bought this coat in another shop at the shopping center",
+      "I like this song"
+    ],
+    "answer": "I bought this coat in another shop at the shopping center",
+    "sourceItem": "Comprei este casaco noutra loja do centro comercial",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6382",
+    "type": "multipleChoice",
+    "question": "How do you say 'I bought this coat in another shop at the shopping center' in Portuguese?",
+    "options": [
+      "eles decidiram",
+      "pôr do sol",
+      "tomar um comprimido",
+      "Comprei este casaco noutra loja do centro comercial"
+    ],
+    "answer": "Comprei este casaco noutra loja do centro comercial",
+    "sourceItem": "Comprei este casaco noutra loja do centro comercial",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6383",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Comprei ______ casaco noutra loja do centro comercial' (I bought this coat in another shop at the shopping center)",
+    "options": [
+      "este",
+      "restaurante",
+      "gosta",
+      "jornais"
+    ],
+    "answer": "este",
+    "sourceItem": "Comprei este casaco noutra loja do centro comercial",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6384",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'A nova casa da Ana é tão luminosa e tão gira!'?",
+    "options": [
+      "Ana's new house is so bright and so nice!",
+      "this \\- far from both",
+      "I failed the exam",
+      "Duarte tells the story to the his children"
+    ],
+    "answer": "Ana's new house is so bright and so nice!",
+    "sourceItem": "A nova casa da Ana é tão luminosa e tão gira!",
+    "cat": "House & Rooms"
+  },
+  {
+    "id": "q_6385",
+    "type": "multipleChoice",
+    "question": "How do you say 'Ana's new house is so bright and so nice!' in Portuguese?",
+    "options": [
+      "sala de estar",
+      "O rímel",
+      "A nova casa da Ana é tão luminosa e tão gira!",
+      "Tenho febre"
+    ],
+    "answer": "A nova casa da Ana é tão luminosa e tão gira!",
+    "sourceItem": "A nova casa da Ana é tão luminosa e tão gira!",
+    "cat": "House & Rooms"
+  },
+  {
+    "id": "q_6386",
+    "type": "cloze",
+    "question": "Fill in the blank: 'A nova casa da Ana é tão ______ e tão gira!' (Ana's new house is so bright and so nice!)",
+    "options": [
+      "sabe",
+      "isto",
+      "em+o=no",
+      "luminosa"
+    ],
+    "answer": "luminosa",
+    "sourceItem": "A nova casa da Ana é tão luminosa e tão gira!",
+    "cat": "House & Rooms"
+  },
+  {
+    "id": "q_6387",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Porque é que o autocarro anda tão devagar hoje?'?",
+    "options": [
+      "Today it's not going to work out to go to the gym",
+      "It is cold today",
+      "Why is the bus going so slowly today?",
+      "Students"
+    ],
+    "answer": "Why is the bus going so slowly today?",
+    "sourceItem": "Porque é que o autocarro anda tão devagar hoje?",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6388",
+    "type": "multipleChoice",
+    "question": "How do you say 'Why is the bus going so slowly today?' in Portuguese?",
+    "options": [
+      "Porque é que o autocarro anda tão devagar hoje?",
+      "Sumo",
+      "Vocês vêm para casa de carro ou a pé?",
+      "Não aguento mais"
+    ],
+    "answer": "Porque é que o autocarro anda tão devagar hoje?",
+    "sourceItem": "Porque é que o autocarro anda tão devagar hoje?",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6389",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Porque é que o autocarro ______ tão devagar hoje?' (Why is the bus going so slowly today?)",
+    "options": [
+      "muito",
+      "Feliz",
+      "falar",
+      "anda"
+    ],
+    "answer": "anda",
+    "sourceItem": "Porque é que o autocarro anda tão devagar hoje?",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6390",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Os meus primos do Porto são tão simpáticos!'?",
+    "options": [
+      "My cousins from Porto are so friendly!",
+      "Cook/Chef",
+      "To be \\- permanent I am \\- permanent You are \\- informal He",
+      "inevitable"
+    ],
+    "answer": "My cousins from Porto are so friendly!",
+    "sourceItem": "Os meus primos do Porto são tão simpáticos!",
+    "cat": "Family"
+  },
+  {
+    "id": "q_6391",
+    "type": "multipleChoice",
+    "question": "How do you say 'My cousins from Porto are so friendly!' in Portuguese?",
+    "options": [
+      "Confio em ti",
+      "Eu limpo a casa",
+      "Os meus primos do Porto são tão simpáticos!",
+      "por volta"
+    ],
+    "answer": "Os meus primos do Porto são tão simpáticos!",
+    "sourceItem": "Os meus primos do Porto são tão simpáticos!",
+    "cat": "Family"
+  },
+  {
+    "id": "q_6392",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Os ______ primos do Porto são tão simpáticos!' (My cousins from Porto are so friendly!)",
+    "options": [
+      "meus",
+      "sair",
+      "Este",
+      "adjetivo"
+    ],
+    "answer": "meus",
+    "sourceItem": "Os meus primos do Porto são tão simpáticos!",
+    "cat": "Family"
+  },
+  {
+    "id": "q_6393",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Não fales tão depressa, por favor; estou a aprender!'?",
+    "options": [
+      "We saw several monkeys at the zoo.",
+      "to clear the table",
+      "Turn left",
+      "Don't speak so fast, please; I am learning!"
+    ],
+    "answer": "Don't speak so fast, please; I am learning!",
+    "sourceItem": "Não fales tão depressa, por favor; estou a aprender!",
+    "cat": "Basics"
+  },
+  {
+    "id": "q_6394",
+    "type": "multipleChoice",
+    "question": "How do you say 'Don't speak so fast, please; I am learning!' in Portuguese?",
+    "options": [
+      "O rio",
+      "Não fales tão depressa, por favor; estou a aprender!",
+      "arredores",
+      "é"
+    ],
+    "answer": "Não fales tão depressa, por favor; estou a aprender!",
+    "sourceItem": "Não fales tão depressa, por favor; estou a aprender!",
+    "cat": "Basics"
+  },
+  {
+    "id": "q_6395",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Não fales tão depressa, por favor; ______ a aprender!' (Don't speak so fast, please; I am learning!)",
+    "options": [
+      "estou",
+      "devemos",
+      "visto",
+      "topo"
+    ],
+    "answer": "estou",
+    "sourceItem": "Não fales tão depressa, por favor; estou a aprender!",
+    "cat": "Basics"
+  },
+  {
+    "id": "q_6396",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'A festa de sábado passado foi tão divertida!'?",
+    "options": [
+      "The beach",
+      "oven",
+      "Last Saturday's party was so much fun!",
+      "lid / cap"
+    ],
+    "answer": "Last Saturday's party was so much fun!",
+    "sourceItem": "A festa de sábado passado foi tão divertida!",
+    "cat": "General"
+  },
+  {
+    "id": "q_6397",
+    "type": "multipleChoice",
+    "question": "How do you say 'Last Saturday's party was so much fun!' in Portuguese?",
+    "options": [
+      "Marcar",
+      "A festa de sábado passado foi tão divertida!",
+      "Ela está a falar com elas no jardim",
+      "esta, essa, aquela"
+    ],
+    "answer": "A festa de sábado passado foi tão divertida!",
+    "sourceItem": "A festa de sábado passado foi tão divertida!",
+    "cat": "General"
+  },
+  {
+    "id": "q_6398",
+    "type": "cloze",
+    "question": "Fill in the blank: 'A festa de sábado passado foi tão ______' (Last Saturday's party was so much fun!)",
+    "options": [
+      "divertida",
+      "portugueses",
+      "isso",
+      "estamos"
+    ],
+    "answer": "divertida",
+    "sourceItem": "A festa de sábado passado foi tão divertida!",
+    "cat": "General"
+  },
+  {
+    "id": "q_6399",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Nunca vi tanto trânsito nesta avenida como hoje'?",
+    "options": [
+      "Monkey",
+      "I have never seen so much traffic on this avenue as today",
+      "How are you going to celebrate?",
+      "Our (f)"
+    ],
+    "answer": "I have never seen so much traffic on this avenue as today",
+    "sourceItem": "Nunca vi tanto trânsito nesta avenida como hoje",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6400",
+    "type": "multipleChoice",
+    "question": "How do you say 'I have never seen so much traffic on this avenue as today' in Portuguese?",
+    "options": [
+      "Nunca vi tanto trânsito nesta avenida como hoje",
+      "É uma emergência",
+      "Não desista",
+      "Ela tirou fotografias muito bonitas em Sintra."
+    ],
+    "answer": "Nunca vi tanto trânsito nesta avenida como hoje",
+    "sourceItem": "Nunca vi tanto trânsito nesta avenida como hoje",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6401",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Nunca vi tanto trânsito ______ avenida como hoje' (I have never seen so much traffic on this avenue as today)",
+    "options": [
+      "cada",
+      "nesta",
+      "palhinha",
+      "rede"
+    ],
+    "answer": "nesta",
+    "sourceItem": "Nunca vi tanto trânsito nesta avenida como hoje",
+    "cat": "Travel & Directions"
+  },
+  {
+    "id": "q_6402",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Como é que consegues fazer tanto trabalho num só dia?'?",
+    "options": [
+      "Delayed",
+      "How do you manage to do so much work in a single day?",
+      "even if",
+      "He is a thug/chav"
+    ],
+    "answer": "How do you manage to do so much work in a single day?",
+    "sourceItem": "Como é que consegues fazer tanto trabalho num só dia?",
+    "cat": "Office & Work"
+  },
+  {
+    "id": "q_6403",
+    "type": "multipleChoice",
+    "question": "How do you say 'How do you manage to do so much work in a single day?' in Portuguese?",
+    "options": [
+      "Como é que consegues fazer tanto trabalho num só dia?",
+      "galāo",
+      "não conduzas tão depressa",
+      "galo"
+    ],
+    "answer": "Como é que consegues fazer tanto trabalho num só dia?",
+    "sourceItem": "Como é que consegues fazer tanto trabalho num só dia?",
+    "cat": "Office & Work"
+  },
+  {
+    "id": "q_6404",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Como é que consegues fazer ______ trabalho num só dia?' (How do you manage to do so much work in a single day?)",
+    "options": [
+      "tanto",
+      "deitam-se",
+      "dou-lhe",
+      "Paulo"
+    ],
+    "answer": "tanto",
+    "sourceItem": "Como é que consegues fazer tanto trabalho num só dia?",
+    "cat": "Office & Work"
+  },
+  {
+    "id": "q_6405",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Está tanta gente na esplanada hoje à tarde!'?",
+    "options": [
+      "VAT",
+      "There are so many people on the terrace this afternoon!",
+      "Frequently",
+      "Deodorant"
+    ],
+    "answer": "There are so many people on the terrace this afternoon!",
+    "sourceItem": "Está tanta gente na esplanada hoje à tarde!",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6406",
+    "type": "multipleChoice",
+    "question": "How do you say 'There are so many people on the terrace this afternoon!' in Portuguese?",
+    "options": [
+      "Está tanta gente na esplanada hoje à tarde!",
+      "Boa sorte",
+      "Meter água",
+      "as cortinas"
+    ],
+    "answer": "Está tanta gente na esplanada hoje à tarde!",
+    "sourceItem": "Está tanta gente na esplanada hoje à tarde!",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6407",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Está tanta ______ na esplanada hoje à tarde!' (There are so many people on the terrace this afternoon!)",
+    "options": [
+      "noite",
+      "branca",
+      "gente",
+      "peço"
+    ],
+    "answer": "gente",
+    "sourceItem": "Está tanta gente na esplanada hoje à tarde!",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6408",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Não é preciso comprar tanta fruta para o fim de semana'?",
+    "options": [
+      "Cordially",
+      "There is no need to buy so much fruit for the weekend",
+      "p",
+      "bedroom"
+    ],
+    "answer": "There is no need to buy so much fruit for the weekend",
+    "sourceItem": "Não é preciso comprar tanta fruta para o fim de semana",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6409",
+    "type": "multipleChoice",
+    "question": "How do you say 'There is no need to buy so much fruit for the weekend' in Portuguese?",
+    "options": [
+      "Poder",
+      "a tábua de engomar",
+      "Fora",
+      "Não é preciso comprar tanta fruta para o fim de semana"
+    ],
+    "answer": "Não é preciso comprar tanta fruta para o fim de semana",
+    "sourceItem": "Não é preciso comprar tanta fruta para o fim de semana",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6410",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Não é preciso comprar tanta fruta para o fim de ______' (There is no need to buy so much fruit for the weekend)",
+    "options": [
+      "cafés",
+      "anos",
+      "Eles",
+      "semana"
+    ],
+    "answer": "semana",
+    "sourceItem": "Não é preciso comprar tanta fruta para o fim de semana",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6411",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Tenho tanta sede depois de jogar ténis ao sol!'?",
+    "options": [
+      "She has lived in Porto since 2010",
+      "we can go to the party next weekend",
+      "I am so thirsty after playing tennis in the sun!",
+      "The divorce was settled amicably"
+    ],
+    "answer": "I am so thirsty after playing tennis in the sun!",
+    "sourceItem": "Tenho tanta sede depois de jogar ténis ao sol!",
+    "cat": "Body & Health"
+  },
+  {
+    "id": "q_6412",
+    "type": "multipleChoice",
+    "question": "How do you say 'I am so thirsty after playing tennis in the sun!' in Portuguese?",
+    "options": [
+      "Leite",
+      "Eles vão casar-se na próxima primavera",
+      "O espelho",
+      "Tenho tanta sede depois de jogar ténis ao sol!"
+    ],
+    "answer": "Tenho tanta sede depois de jogar ténis ao sol!",
+    "sourceItem": "Tenho tanta sede depois de jogar ténis ao sol!",
+    "cat": "Body & Health"
+  },
+  {
+    "id": "q_6413",
+    "type": "cloze",
+    "question": "Fill in the blank: '______ tanta sede depois de jogar ténis ao sol!' (I am so thirsty after playing tennis in the sun!)",
+    "options": [
+      "cidades",
+      "custa",
+      "Tenho",
+      "casa"
+    ],
+    "answer": "Tenho",
+    "sourceItem": "Tenho tanta sede depois de jogar ténis ao sol!",
+    "cat": "Body & Health"
+  },
+  {
+    "id": "q_6414",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Ele nunca bebe tantos cafés à tarde porque quer dormir bem'?",
+    "options": [
+      "I have an allergy",
+      "He never drinks so many coffees in the afternoon because he wants to sleep well",
+      "To do blood tests",
+      "Yesterday"
+    ],
+    "answer": "He never drinks so many coffees in the afternoon because he wants to sleep well",
+    "sourceItem": "Ele nunca bebe tantos cafés à tarde porque quer dormir bem",
+    "cat": "Body & Health"
+  },
+  {
+    "id": "q_6415",
+    "type": "multipleChoice",
+    "question": "How do you say 'He never drinks so many coffees in the afternoon because he wants to sleep well' in Portuguese?",
+    "options": [
+      "Ele nunca bebe tantos cafés à tarde porque quer dormir bem",
+      "Depois de amanhã é feriado.",
+      "Ele não comprou o bilhete, por isso não pode entrar.",
+      "Eu vou viajar para a Grécia com elas"
+    ],
+    "answer": "Ele nunca bebe tantos cafés à tarde porque quer dormir bem",
+    "sourceItem": "Ele nunca bebe tantos cafés à tarde porque quer dormir bem",
+    "cat": "Body & Health"
+  },
+  {
+    "id": "q_6416",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Ele nunca bebe tantos cafés à ______ porque quer dormir bem' (He never drinks so many coffees in the afternoon because he wants to sleep well)",
+    "options": [
+      "aceitaram",
+      "manhã",
+      "favor",
+      "tarde"
+    ],
+    "answer": "tarde",
+    "sourceItem": "Ele nunca bebe tantos cafés à tarde porque quer dormir bem",
+    "cat": "Body & Health"
+  },
+  {
+    "id": "q_6417",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Porque é que trouxeste tantos sacos de compras?'?",
+    "options": [
+      "Good afternoon",
+      "Litre",
+      "Why did you bring so many shopping bags?",
+      "The square"
+    ],
+    "answer": "Why did you bring so many shopping bags?",
+    "sourceItem": "Porque é que trouxeste tantos sacos de compras?",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6418",
+    "type": "multipleChoice",
+    "question": "How do you say 'Why did you bring so many shopping bags?' in Portuguese?",
+    "options": [
+      "Porque é que trouxeste tantos sacos de compras?",
+      "Até já",
+      "Um carro",
+      "descolar"
+    ],
+    "answer": "Porque é que trouxeste tantos sacos de compras?",
+    "sourceItem": "Porque é que trouxeste tantos sacos de compras?",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6419",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Porque é que trouxeste ______ sacos de compras?' (Why did you bring so many shopping bags?)",
+    "options": [
+      "tantos",
+      "quinhentos",
+      "vestir",
+      "lembrar-se"
+    ],
+    "answer": "tantos",
+    "sourceItem": "Porque é que trouxeste tantos sacos de compras?",
+    "cat": "Everyday Items"
+  },
+  {
+    "id": "q_6420",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Este inverno não choveu tantas vezes como no ano passado'?",
+    "options": [
+      "The interview",
+      "This winter it didn't rain as many times as last year",
+      "The square",
+      "I need help"
+    ],
+    "answer": "This winter it didn't rain as many times as last year",
+    "sourceItem": "Este inverno não choveu tantas vezes como no ano passado",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6421",
+    "type": "multipleChoice",
+    "question": "How do you say 'This winter it didn't rain as many times as last year' in Portuguese?",
+    "options": [
+      "as pernas",
+      "Tenho dores de cabeça",
+      "Este inverno não choveu tantas vezes como no ano passado",
+      "Beijinhos"
+    ],
+    "answer": "Este inverno não choveu tantas vezes como no ano passado",
+    "sourceItem": "Este inverno não choveu tantas vezes como no ano passado",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6422",
+    "type": "cloze",
+    "question": "Fill in the blank: '______ inverno não choveu tantas vezes como no ano passado' (This winter it didn't rain as many times as last year)",
+    "options": [
+      "para",
+      "Este",
+      "café",
+      "avião"
+    ],
+    "answer": "Este",
+    "sourceItem": "Este inverno não choveu tantas vezes como no ano passado",
+    "cat": "Time & Numbers"
+  },
+  {
+    "id": "q_6423",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Tenho tantas coisas para arrumar na cozinha antes do jantar!'?",
+    "options": [
+      "I have so many things to tidy up in the kitchen before dinner!",
+      "I have lived here for two years",
+      "we are going to do",
+      "exit (go out)"
+    ],
+    "answer": "I have so many things to tidy up in the kitchen before dinner!",
+    "sourceItem": "Tenho tantas coisas para arrumar na cozinha antes do jantar!",
+    "cat": "Household Items"
+  },
+  {
+    "id": "q_6424",
+    "type": "multipleChoice",
+    "question": "How do you say 'I have so many things to tidy up in the kitchen before dinner!' in Portuguese?",
+    "options": [
+      "pontapé de baliza",
+      "Estou só a ver, obrigado",
+      "caneta e lapis",
+      "Tenho tantas coisas para arrumar na cozinha antes do jantar!"
+    ],
+    "answer": "Tenho tantas coisas para arrumar na cozinha antes do jantar!",
+    "sourceItem": "Tenho tantas coisas para arrumar na cozinha antes do jantar!",
+    "cat": "Household Items"
+  },
+  {
+    "id": "q_6425",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Tenho tantas coisas para ______ na cozinha antes do jantar!' (I have so many things to tidy up in the kitchen before dinner!)",
+    "options": [
+      "trago",
+      "felizes",
+      "Lanche",
+      "arrumar"
+    ],
+    "answer": "arrumar",
+    "sourceItem": "Tenho tantas coisas para arrumar na cozinha antes do jantar!",
+    "cat": "Household Items"
+  },
+  {
+    "id": "q_6426",
+    "type": "multipleChoice",
+    "question": "What is the English translation of 'Tu pões sempre tanto açúcar no teu café?'?",
+    "options": [
+      "Do you always put so much sugar in your coffee?",
+      "See you / We'll see each other",
+      "Midnight",
+      "Attention!"
+    ],
+    "answer": "Do you always put so much sugar in your coffee?",
+    "sourceItem": "Tu pões sempre tanto açúcar no teu café?",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6427",
+    "type": "multipleChoice",
+    "question": "How do you say 'Do you always put so much sugar in your coffee?' in Portuguese?",
+    "options": [
+      "Tu pões sempre tanto açúcar no teu café?",
+      "A minha",
+      "O mais rápido possível",
+      "Governo Regional da Madeira"
+    ],
+    "answer": "Tu pões sempre tanto açúcar no teu café?",
+    "sourceItem": "Tu pões sempre tanto açúcar no teu café?",
+    "cat": "Food & Drink"
+  },
+  {
+    "id": "q_6428",
+    "type": "cloze",
+    "question": "Fill in the blank: 'Tu ______ sempre tanto açúcar no teu café?' (Do you always put so much sugar in your coffee?)",
+    "options": [
+      "tantos",
+      "pões",
+      "proposta",
+      "bom/boa"
+    ],
+    "answer": "pões",
+    "sourceItem": "Tu pões sempre tanto açúcar no teu café?",
+    "cat": "Food & Drink"
   }
 ]

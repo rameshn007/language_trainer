@@ -168,6 +168,12 @@ class ExerciseListScreen extends StatelessWidget {
       'path': 'assets/data/exercises/unit_imperative_requests.json',
       'icon': 'chat',
     },
+    {
+      'title': 'Unit 24: Variable Indefinites & Tão / Tanto',
+      'subtitle': 'Algum, nenhum, muito, pouco, todo, outro (género/número) & tão vs. tanto/a/os/as',
+      'path': 'assets/data/exercises/unit_quantifiers_and_intensifiers.json',
+      'icon': 'school',
+    },
   ];
 
   @override

@@ -1,0 +1,420 @@
+[
+  {
+    "id": "quant_q1",
+    "questionText": "A festa de aniversário do Tiago vai ser ____ gira!",
+    "options": [
+      "tão",
+      "tanta",
+      "tanto",
+      "tantas"
+    ],
+    "correctAnswer": "tão",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_1",
+      "portuguese": "A festa de aniversário do Tiago vai ser tão gira!",
+      "english": "Tiago's birthday party is going to be so cool!",
+      "notes": "tão + adjetivo (gira): invariável antes de adjetivos"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q2",
+    "questionText": "Os portugueses falam ____ depressa!",
+    "options": [
+      "tão",
+      "tanto",
+      "tantos",
+      "muitos"
+    ],
+    "correctAnswer": "tão",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_2",
+      "portuguese": "Os portugueses falam tão depressa!",
+      "english": "The Portuguese speak so fast!",
+      "notes": "tão + advérbio (depressa): invariável antes de advérbios"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q3",
+    "questionText": "Este ano não há ____ pessoas na festa como no ano passado.",
+    "options": [
+      "tantas",
+      "tão",
+      "tanto",
+      "tantos"
+    ],
+    "correctAnswer": "tantas",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_3",
+      "portuguese": "Este ano não há tantas pessoas na festa como no ano passado.",
+      "english": "This year there aren't as many people at the party as last year.",
+      "notes": "tantas + nome feminino plural (pessoas)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q4",
+    "questionText": "Não sei como ele consegue beber ____ cafés.",
+    "options": [
+      "tantos",
+      "tanto",
+      "tão",
+      "tantas"
+    ],
+    "correctAnswer": "tantos",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_4",
+      "portuguese": "Não sei como ele consegue beber tantos cafés.",
+      "english": "I don't know how he manages to drink so many coffees.",
+      "notes": "tantos + nome masculino plural (cafés)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q5",
+    "questionText": "Tu bebes sempre ____ chá?",
+    "options": [
+      "tanto",
+      "tanta",
+      "tão",
+      "tantos"
+    ],
+    "correctAnswer": "tanto",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_5",
+      "portuguese": "Tu bebes sempre tanto chá?",
+      "english": "Do you always drink so much tea?",
+      "notes": "tanto + nome masculino singular (o chá)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q6",
+    "questionText": "Porque é que fizeste ____ comida para o jantar?",
+    "options": [
+      "tanta",
+      "tanto",
+      "tão",
+      "tantas"
+    ],
+    "correctAnswer": "tanta",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_6",
+      "portuguese": "Porque é que fizeste tanta comida para o jantar?",
+      "english": "Why did you make so much food for dinner?",
+      "notes": "tanta + nome feminino singular (a comida)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q7",
+    "questionText": "A Marta estuda ____ para os exames da universidade!",
+    "options": [
+      "tanto",
+      "tão",
+      "tanta",
+      "tantas"
+    ],
+    "correctAnswer": "tanto",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_7",
+      "portuguese": "A Marta estuda tanto para os exames da universidade!",
+      "english": "Marta studies so much for her university exams!",
+      "notes": "verbo + tanto (invariável quando modifica um verbo)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q8",
+    "questionText": "Tens ____ plano especial para este sábado?",
+    "options": [
+      "algum",
+      "alguma",
+      "alguns",
+      "algumas"
+    ],
+    "correctAnswer": "algum",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_8",
+      "portuguese": "Tens algum plano especial para este sábado?",
+      "english": "Do you have any special plan for this Saturday?",
+      "notes": "algum + nome masculino singular (o plano)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q9",
+    "questionText": "Há ____ farmácia aberta perto desta estação?",
+    "options": [
+      "alguma",
+      "algum",
+      "algumas",
+      "alguns"
+    ],
+    "correctAnswer": "alguma",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_9",
+      "portuguese": "Há alguma farmácia aberta perto desta estação?",
+      "english": "Is there any open pharmacy near this station?",
+      "notes": "alguma + nome feminino singular (a farmácia)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q10",
+    "questionText": "Comprei ____ livros e ____ revistas na papelaria.",
+    "options": [
+      "alguns / algumas",
+      "algum / alguma",
+      "algumas / alguns",
+      "alguns / alguns"
+    ],
+    "correctAnswer": "alguns / algumas",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "quant_src_10",
+      "portuguese": "Comprei alguns livros e algumas revistas na papelaria.",
+      "english": "I bought some books and some magazines at the stationery shop.",
+      "notes": "alguns (masc. pl.: os livros) + algumas (fem. pl.: as revistas)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q11",
+    "questionText": "Felizmente não tivemos ____ problema durante a viagem.",
+    "options": [
+      "nenhum",
+      "nenhuma",
+      "nenhuns",
+      "nada"
+    ],
+    "correctAnswer": "nenhum",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_11",
+      "portuguese": "Felizmente não tivemos nenhum problema durante a viagem.",
+      "english": "Fortunately we did not have any problem during the trip.",
+      "notes": "o problema é masculino singular -> não ... nenhum problema"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q12",
+    "questionText": "Não recebi ____ mensagem no telemóvel esta manhã.",
+    "options": [
+      "nenhuma",
+      "nenhum",
+      "nenhumas",
+      "ninguém"
+    ],
+    "correctAnswer": "nenhuma",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_12",
+      "portuguese": "Não recebi nenhuma mensagem no telemóvel esta manhã.",
+      "english": "I did not receive any message on my phone this morning.",
+      "notes": "a mensagem é feminino singular -> não ... nenhuma mensagem"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q13",
+    "questionText": "Não encontrei ____ óculos de sol nem ____ férias baratas.",
+    "options": [
+      "nenhuns / nenhumas",
+      "nenhum / nenhuma",
+      "nenhumas / nenhuns",
+      "nenhuns / nenhuns"
+    ],
+    "correctAnswer": "nenhuns / nenhumas",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "quant_src_13",
+      "portuguese": "Não encontrei nenhuns óculos de sol nem nenhumas férias baratas.",
+      "english": "I didn't find any sunglasses or any cheap holidays.",
+      "notes": "os óculos (masc. pl.) -> nenhuns; as férias (fem. pl.) -> nenhumas"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q14",
+    "questionText": "É importante beber ____ água quando está calor.",
+    "options": [
+      "muita",
+      "muito",
+      "muitas",
+      "muitos"
+    ],
+    "correctAnswer": "muita",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_14",
+      "portuguese": "É importante beber muita água quando está calor.",
+      "english": "It is important to drink a lot of water when it is hot.",
+      "notes": "muita + nome feminino singular (a água)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q15",
+    "questionText": "As amigas dela são ____ simpáticas e têm ____ ideias!",
+    "options": [
+      "muito / muitas",
+      "muitas / muitas",
+      "muito / muito",
+      "muita / muitas"
+    ],
+    "correctAnswer": "muito / muitas",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "quant_src_15",
+      "portuguese": "As amigas dela são muito simpáticas e têm muitas ideias!",
+      "english": "Her friends are very friendly and have many ideas!",
+      "notes": "muito + adjetivo (invariável) vs. muitas + nome feminino plural"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q16",
+    "questionText": "Eu ponho ____ sal na sopa e tenho ____ fome à noite.",
+    "options": [
+      "pouco / pouca",
+      "pouca / pouco",
+      "pouco / pouco",
+      "poucos / poucas"
+    ],
+    "correctAnswer": "pouco / pouca",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "quant_src_16",
+      "portuguese": "Eu ponho pouco sal na sopa e tenho pouca fome à noite.",
+      "english": "I put little salt in the soup and have little hunger at night.",
+      "notes": "pouco sal (masc. sg.) vs. pouca fome (fem. sg.)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q17",
+    "questionText": "Restam ____ bilhetes e ____ cadeiras livres na sala.",
+    "options": [
+      "poucos / poucas",
+      "pouco / pouca",
+      "poucas / poucos",
+      "poucos / poucos"
+    ],
+    "correctAnswer": "poucos / poucas",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "quant_src_17",
+      "portuguese": "Restam poucos bilhetes e poucas cadeiras livres na sala.",
+      "english": "Few tickets and few free chairs remain in the room.",
+      "notes": "poucos bilhetes (masc. pl.) vs. poucas cadeiras (fem. pl.)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q18",
+    "questionText": "____ a gente gostou do bolo na festa de ontem.",
+    "options": [
+      "Toda",
+      "Todo",
+      "Todas",
+      "Tudo"
+    ],
+    "correctAnswer": "Toda",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_18",
+      "portuguese": "Toda a gente gostou do bolo na festa de ontem.",
+      "english": "Everyone liked the cake at yesterday's party.",
+      "notes": "toda a gente = everyone (feminino singular com artigo definido)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q19",
+    "questionText": "Trabalhei ____ o dia e vou ao ginásio ____ as semanas.",
+    "options": [
+      "todo / todas",
+      "tudo / todas",
+      "todo / todos",
+      "toda / todas"
+    ],
+    "correctAnswer": "todo / todas",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "quant_src_19",
+      "portuguese": "Trabalhei todo o dia e vou ao ginásio todas as semanas.",
+      "english": "I worked the whole day and go to the gym every week.",
+      "notes": "todo o dia (masc. sg.) + todas as semanas (fem. pl.)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q20",
+    "questionText": "Queres ____ café ou preferes ____ bebida fresca?",
+    "options": [
+      "outro / outra",
+      "outra / outro",
+      "outros / outras",
+      "outro / outro"
+    ],
+    "correctAnswer": "outro / outra",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "quant_src_20",
+      "portuguese": "Queres outro café ou preferes outra bebida fresca?",
+      "english": "Do you want another coffee or do you prefer another cold drink?",
+      "notes": "outro café (masc. sg.) vs. outra bebida (fem. sg.)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q21",
+    "questionText": "Uns colegas vão de metro e ____ colegas vão de autocarro.",
+    "options": [
+      "outros",
+      "outras",
+      "outro",
+      "algum"
+    ],
+    "correctAnswer": "outros",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_21",
+      "portuguese": "Uns colegas vão de metro e outros colegas vão de autocarro.",
+      "english": "Some colleagues go by metro and other colleagues go by bus.",
+      "notes": "uns ... outros + nome masculino plural"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "id": "quant_q22",
+    "questionText": "Hoje não posso, mas combinamos o jantar ____ dia.",
+    "options": [
+      "noutro",
+      "noutra",
+      "no outro",
+      "doutro"
+    ],
+    "correctAnswer": "noutro",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "quant_src_22",
+      "portuguese": "Hoje não posso, mas combinamos o jantar noutro dia.",
+      "english": "Today I can't, so let's arrange dinner on another day.",
+      "notes": "em + outro dia -> noutro dia (contração habitual em PT-PT)"
+    },
+    "category": "Variable Indefinites & Tão / Tanto"
+  }
+]

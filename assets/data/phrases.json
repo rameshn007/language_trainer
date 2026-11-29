@@ -1784,5 +1784,173 @@
     "english": "The bands parade along the main street during the festival, don't they?",
     "category": "Hobbies & Leisure",
     "notes": "Wishes, Indefinites & Traditions"
+  },
+  {
+    "portuguese": "A festa de aniversário do Tiago no sábado vai ser tão gira!",
+    "english": "Tiago's birthday party on Saturday is going to be so cool!",
+    "category": "Family",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Às vezes os portugueses falam tão depressa na televisão!",
+    "english": "Sometimes the Portuguese speak so fast on television!",
+    "category": "Grammar & Verbs",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Este ano não há tantas pessoas na festa como no ano passado.",
+    "english": "This year there aren't as many people at the party as last year.",
+    "category": "Hobbies & Leisure",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Sinceramente, não sei como ele consegue beber tantos cafés por dia.",
+    "english": "Honestly, I don't know how he manages to drink so many coffees a day.",
+    "category": "Food & Drink",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Tu bebes sempre tanto chá depois do jantar?",
+    "english": "Do you always drink so much tea after dinner?",
+    "category": "Food & Drink",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Porque é que compraste tanta comida se somos poucos?",
+    "english": "Why did you buy so much food if there are few of us?",
+    "category": "Food & Drink",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Tens algum carregador de telemóvel que me possas emprestar?",
+    "english": "Do you have any phone charger that you could lend me?",
+    "category": "Everyday Items",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Há alguma farmácia de serviço perto desta rua?",
+    "english": "Is there any pharmacy on duty near this street?",
+    "category": "Body & Health",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Faltam alguns pratos fundos e algumas colheres na mesa.",
+    "english": "Some soup plates and some spoons are missing on the table.",
+    "category": "Household Items",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Não encontrei nenhum guarda-chuva nem nenhuma mala no corredor.",
+    "english": "I didn't find any umbrella or any bag in the hallway.",
+    "category": "Everyday Items",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Hoje não tenho nenhuma dor de cabeça nem dores nas costas.",
+    "english": "Today I don't have any headache or backache at all.",
+    "category": "Body & Health",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Não comprei nenhuns calções novos nos saldos de verão.",
+    "english": "I did not buy any new shorts in the summer sales.",
+    "category": "Everyday Items",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Entra muita luz natural pelas janelas desta sala de estar.",
+    "english": "A lot of natural light comes in through the windows of this living room.",
+    "category": "House & Rooms",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Temos muitos livros na estante e muitas almofadas no sofá.",
+    "english": "We have many books on the shelf and many cushions on the sofa.",
+    "category": "House & Rooms",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Resta pouco leite no frigorífico e pouca fruta na taça.",
+    "english": "There is little milk left in the fridge and little fruit in the bowl.",
+    "category": "Household Items",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Este apartamento tem poucos móveis, mas é tão acolhedor!",
+    "english": "This apartment has few pieces of furniture, yet it is so cozy!",
+    "category": "House & Rooms",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Há poucas tomadas elétricas neste quarto de hóspedes.",
+    "english": "There are few power sockets in this guest bedroom.",
+    "category": "House & Rooms",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Arrumámos toda a casa e lavámos todas as toalhas no sábado.",
+    "english": "We tidied the whole house and washed all the towels on Saturday.",
+    "category": "Household Items",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Toda a gente diz que aquele restaurante perto do rio é muito giro.",
+    "english": "Everyone says that restaurant near the river is very cool.",
+    "category": "Food & Drink",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Todos os quartos deste andar têm varanda para o jardim.",
+    "english": "All the bedrooms on this floor have a balcony facing the garden.",
+    "category": "House & Rooms",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Esta chávena está suja; podes dar-me outra chávena limpa?",
+    "english": "This teacup is dirty; can you give me another clean teacup?",
+    "category": "Household Items",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Perdi este autocarro, mas passa outro daqui a dez minutos.",
+    "english": "I missed this bus, but another one comes by in ten minutes.",
+    "category": "Travel & Directions",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Guardámos uns casacos no armário e outros cabides na entrada.",
+    "english": "We put some coats in the wardrobe and other hangers in the entryway.",
+    "category": "Household Items",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Hoje estou muito ocupado; podemos tratar disso noutro dia?",
+    "english": "Today I am very busy; can we take care of that on another day?",
+    "category": "Office & Work",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Esta sopa de legumes está tão saborosa como a da minha avó!",
+    "english": "This vegetable soup is as tasty as my grandmother's!",
+    "category": "Food & Drink",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Está tanto calor lá fora; liga a ventoinha da sala, por favor.",
+    "english": "It is so hot outside; turn on the living room fan, please.",
+    "category": "Household Items",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Tenho tantas mensagens por ler no telemóvel hoje!",
+    "english": "I have so many unread messages on my phone today!",
+    "category": "Everyday Items",
+    "notes": "Variable Indefinites & Tão / Tanto"
+  },
+  {
+    "portuguese": "Dói-me a garganta de falar tanto durante toda a reunião.",
+    "english": "My throat hurts from speaking so much during the whole meeting.",
+    "category": "Body & Health",
+    "notes": "Variable Indefinites & Tão / Tanto"
   }
 ]
