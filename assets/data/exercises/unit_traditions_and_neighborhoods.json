@@ -58,7 +58,7 @@
   },
   {
     "id": "trad_neigh_q4",
-    "questionText": "Complete com a forma correta do verbo pôr: \"Antes da Consoada, elas ___ a toalha branca na mesa.\"",
+    "questionText": "Complete com a forma correta do verbo pôr: \"Antes da Consoada, elas ____ a toalha branca na mesa.\"",
     "options": [
       "põem",
       "põe",
@@ -77,7 +77,7 @@
   },
   {
     "id": "trad_neigh_q5",
-    "questionText": "Complete distinguindo \"ver\" (👀) de \"vir\": \"Da varanda, os turistas ___ os barcos no rio.\"",
+    "questionText": "Complete distinguindo \"ver\" (dois 'e') de \"vir\": \"Da varanda, os turistas ____ os barcos no rio.\"",
     "options": [
       "veem",
       "vêm",
@@ -115,7 +115,7 @@
   },
   {
     "id": "trad_neigh_q7",
-    "questionText": "Complete com o verbo e a locução corretos: \"Nas festas populares, os grupos ___ ___ da avenida.\"",
+    "questionText": "Complete com o verbo e a locução corretos: \"Nas festas populares, os grupos ____ ____ da avenida.\"",
     "options": [
       "desfilam ao longo",
       "pesquisam através",
@@ -153,7 +153,7 @@
   },
   {
     "id": "trad_neigh_q9",
-    "questionText": "Complete: \"Os estrangeiros ___ quando os vizinhos os ___ com tanta simpatia.\"",
+    "questionText": "Complete: \"Os estrangeiros ____ quando os vizinhos os ____ com tanta simpatia.\"",
     "options": [
       "surpreendem-se / cumprimentam",
       "zangam-se / evitam",
@@ -248,7 +248,7 @@
   },
   {
     "id": "trad_neigh_q14",
-    "questionText": "Antes de conduzir até casa de um amigo, o que fazes na internet? \"Vou ___ o endereço / a morada.\"",
+    "questionText": "Antes de conduzir até casa de um amigo, o que fazes na internet? \"Vou ____ o endereço / a morada.\"",
     "options": [
       "pesquisar",
       "assar",
@@ -267,7 +267,7 @@
   },
   {
     "id": "trad_neigh_q15",
-    "questionText": "Complete com o verbo adequado (\"to advise\"): \"O guia ___ os turistas a visitarem o centro histórico a pé.\"",
+    "questionText": "Complete com o verbo adequado (\"to advise\"): \"O guia ____ os turistas a visitarem o centro histórico a pé.\"",
     "options": [
       "aconselha",
       "assa",
@@ -286,7 +286,7 @@
   },
   {
     "id": "trad_neigh_q16",
-    "questionText": "Complete com \"we managed / we got it\": \"Procurámos muito e finalmente ___ bilhetes para o concerto!\"",
+    "questionText": "Complete com \"we managed / we got it\": \"Procurámos muito e finalmente ____ bilhetes para o concerto!\"",
     "options": [
       "conseguimos",
       "desfilamos",
@@ -343,7 +343,7 @@
   },
   {
     "id": "trad_neigh_q19",
-    "questionText": "Complete: \"Ler livros e viajar aumenta muito os nossos ___.\"",
+    "questionText": "Complete: \"Ler livros e viajar aumenta muito os nossos ____.\"",
     "options": [
       "conhecimentos",
       "mal-entendidos",
@@ -362,7 +362,7 @@
   },
   {
     "id": "trad_neigh_q20",
-    "questionText": "Complete: \"O rapaz envia uma mensagem, mas o amigo não ___ logo.\"",
+    "questionText": "Complete: \"O rapaz envia uma mensagem, mas o amigo não ____ logo.\"",
     "options": [
       "responde",
       "desfila",

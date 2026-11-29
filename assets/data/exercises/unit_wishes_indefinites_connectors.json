@@ -20,7 +20,7 @@
   },
   {
     "id": "wish_indef_q2",
-    "questionText": "Complete com o Presente do Conjuntivo (sujeitos diferentes): \"Espero que ele ___ a tempo ao jantar.\"",
+    "questionText": "Complete com o Presente do Conjuntivo (sujeitos diferentes): \"Espero que ele ____ a tempo ao jantar.\"",
     "options": [
       "chegue",
       "chega",
@@ -39,7 +39,7 @@
   },
   {
     "id": "wish_indef_q3",
-    "questionText": "Qual preposição usamos com \"esperar\" no sentido de aguardar alguém (\"wait for\")? \"Estou a esperar ___ ti.\"",
+    "questionText": "Qual preposição usamos com \"esperar\" no sentido de aguardar alguém (\"wait for\")? \"Estou a esperar ____ ti.\"",
     "options": [
       "por",
       "que",
@@ -58,7 +58,7 @@
   },
   {
     "id": "wish_indef_q4",
-    "questionText": "Complete o voto para um amigo: \"Eu desejo que ___ um Feliz Natal e um bom Ano Novo!\"",
+    "questionText": "Complete o voto para um amigo: \"Eu desejo que ____ um Feliz Natal e um bom Ano Novo!\"",
     "options": [
       "tenhas",
       "tens",
@@ -115,7 +115,7 @@
   },
   {
     "id": "wish_indef_q7",
-    "questionText": "Complete com o pronome indefinido para PESSOAS: \"Toquei à campainha, mas não está cá ___.\"",
+    "questionText": "Complete com o pronome indefinido para PESSOAS: \"Toquei à campainha, mas não está cá ____.\"",
     "options": [
       "ninguém",
       "nada",
@@ -134,7 +134,7 @@
   },
   {
     "id": "wish_indef_q8",
-    "questionText": "Complete com o pronome indefinido para PESSOAS na pergunta: \"Há ___ na sala de reuniões?\"",
+    "questionText": "Complete com o pronome indefinido para PESSOAS na pergunta: \"Há ____ na sala de reuniões?\"",
     "options": [
       "alguém",
       "tudo",
@@ -153,7 +153,7 @@
   },
   {
     "id": "wish_indef_q9",
-    "questionText": "Complete com os indefinidos para COISAS: \"O frigorífico está vazio; não há ___ para comer, já comemos ___!\"",
+    "questionText": "Complete com os indefinidos para COISAS: \"O frigorífico está vazio; não há ____ para comer, já comemos ____!\"",
     "options": [
       "nada / tudo",
       "ninguém / alguém",
@@ -172,7 +172,7 @@
   },
   {
     "id": "wish_indef_q10",
-    "questionText": "Qual palavra significa \"any\" (\"You can call me at any hour\")? \"Podes ligar-me a ___ hora.\"",
+    "questionText": "Qual palavra significa \"any\" (\"You can call me at any hour\")? \"Podes ligar-me a ____ hora.\"",
     "options": [
       "qualquer",
       "enquanto",
@@ -210,7 +210,7 @@
   },
   {
     "id": "wish_indef_q12",
-    "questionText": "Complete com \"tão\" ou \"tanto\": \"O quarto está ___ escuro hoje!\"",
+    "questionText": "Complete com \"tão\" ou \"tanto\": \"O quarto está ____ escuro hoje!\"",
     "options": [
       "tão",
       "tanto",
@@ -229,7 +229,7 @@
   },
   {
     "id": "wish_indef_q13",
-    "questionText": "Complete depois do verbo (invariável): \"A prima da Ana é simpática, mas ela fala ___!\"",
+    "questionText": "Complete depois do verbo (invariável): \"A prima da Ana é simpática, mas ela fala ____!\"",
     "options": [
       "tanto",
       "tão",
@@ -248,7 +248,7 @@
   },
   {
     "id": "wish_indef_q14",
-    "questionText": "Qual conector significa \"afterwards / next\"? \"Primeiro jantamos e ___ vemos o fogo de artifício.\"",
+    "questionText": "Qual conector significa \"afterwards / next\"? \"Primeiro jantamos e ____ vemos o fogo de artifício.\"",
     "options": [
       "a seguir",
       "enquanto",
@@ -267,7 +267,7 @@
   },
   {
     "id": "wish_indef_q15",
-    "questionText": "Qual palavra para \"after\" é mais FORMAL (ex: num comunicado ou notícia)? \"___ as doze badaladas, começou a festa.\"",
+    "questionText": "Qual palavra para \"after\" é mais FORMAL (ex: num comunicado ou notícia)? \"____ as doze badaladas, começou a festa.\"",
     "options": [
       "Após",
       "A seguir",
@@ -286,7 +286,7 @@
   },
   {
     "id": "wish_indef_q16",
-    "questionText": "Complete com o conector de simultaneidade (\"while\"): \"___ tu pões a mesa, eu asso o peixe no forno.\"",
+    "questionText": "Complete com o conector de simultaneidade (\"while\"): \"____ tu pões a mesa, eu asso o peixe no forno.\"",
     "options": [
       "Enquanto",
       "Após",
@@ -305,7 +305,7 @@
   },
   {
     "id": "wish_indef_q17",
-    "questionText": "Complete com a preposição adequada (\"between / among\"): \"A pastelaria fica ___ a farmácia e o banco.\"",
+    "questionText": "Complete com a preposição adequada (\"between / among\"): \"A pastelaria fica ____ a farmácia e o banco.\"",
     "options": [
       "entre",
       "após",
@@ -362,7 +362,7 @@
   },
   {
     "id": "wish_indef_q20",
-    "questionText": "Complete a confirmação no fim da frase (\"isn't it?\"): \"O casamento foi muito divertido, ___?\"",
+    "questionText": "Complete a confirmação no fim da frase (\"isn't it?\"): \"O casamento foi muito divertido, ____?\"",
     "options": [
       "não é",
       "não dá",

@@ -508,6 +508,13 @@ class _FlashcardsScreenState extends ConsumerState<FlashcardsScreen>
         final cleanExplanation = item.grammarExplanation!
             .replaceAll('•', '')
             .replaceAll('->', ' becomes ')
+            .replaceAll('→', ' becomes ')
+            .replaceAll('↔', ' versus ')
+            .replaceAll('≠', ' versus ')
+            .replaceAll(
+              RegExp(r'[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]', unicode: true),
+              '',
+            )
             .replaceAll(RegExp(r'\n+'), '. ')
             .replaceAll(RegExp(r'\.{2,}'), '.')
             .trim();

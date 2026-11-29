@@ -625,47 +625,58 @@ class QuestionCardState extends ConsumerState<QuestionCard> {
     widget.onAnswer(option);
 
     if (option == widget.question.correctAnswer) {
-      String textToSpeak = widget.question.sourceItem.portuguese;
-
-      // For cloze (fill in the blank) questions, reconstruct the full sentence
-      if (widget.question.type == QuestionType.cloze) {
-        String baseText = widget.question.questionText;
-
-        // 1. Handle "Fill in the blank: '...'" format
-        if (baseText.contains("Fill in the blank: '")) {
-          final start = baseText.indexOf("'") + 1;
-          final end = baseText.lastIndexOf("'");
-          if (start < end) {
-            baseText = baseText.substring(start, end);
-          }
-        }
-
-        // 2. Remove trailing (infinitive) like "(abrir)"
-        if (baseText.contains(" (")) {
-          baseText = baseText.split(" (").first;
-        }
-
-        // 3. Replace blanks (______ or ____) with the correct answer
-        if (baseText.contains("______")) {
-          textToSpeak = baseText.replaceAll(
-            "______",
-            widget.question.correctAnswer,
-          );
-        } else if (baseText.contains("____")) {
-          textToSpeak = baseText.replaceAll(
-            "____",
-            widget.question.correctAnswer,
-          );
-        } else {
-          // Fallback: just use what we have
-          textToSpeak = baseText;
-        }
-      }
+      final String textToSpeak = widget.question.type == QuestionType.cloze
+          ? buildClozeReplayText(widget.question)
+          : widget.question.sourceItem.portuguese;
 
       widget.ttsService.speak(textToSpeak, language: 'pt');
     } else {
       widget.ttsService.speak("Incorrecto.", language: 'pt');
     }
+  }
+
+  /// Reconstructs the completed Portuguese sentence to speak after solving a cloze question.
+  @visibleForTesting
+  static String buildClozeReplayText(Question question) {
+    String baseText = question.questionText;
+
+    // 1. Extract target sentence when wrapped in 'Fill in the blank: ...' or a quoted "..." clause containing the blank
+    const fillPrefix = "Fill in the blank: '";
+    if (baseText.contains(fillPrefix)) {
+      final start = baseText.indexOf(fillPrefix) + fillPrefix.length;
+      int end = baseText.indexOf("' (", start);
+      if (end == -1) {
+        end = baseText.lastIndexOf("'");
+      }
+      if (start < end) {
+        baseText = baseText.substring(start, end);
+      }
+    } else {
+      final quotedBlank = RegExp(r'"([^"]*_{3,}[^"]*)"').firstMatch(baseText);
+      if (quotedBlank != null) {
+        baseText = quotedBlank.group(1)!;
+      }
+    }
+
+    // 2. Substitute blanks (3+ underscores) BEFORE stripping parenthetical hints so blanks after (...) are preserved
+    final blankPattern = RegExp(r'_{3,}');
+    if (blankPattern.hasMatch(baseText)) {
+      String reconstructed = baseText.replaceAll(
+        blankPattern,
+        question.correctAnswer,
+      );
+      reconstructed = reconstructed
+          .replaceAll(RegExp(r'\s*\([^)]*\)'), '')
+          .replaceAll(RegExp(r'\.?\s*->\s*'), '. ')
+          .replaceAll(RegExp(r'\s{2,}'), ' ')
+          .trim();
+      return reconstructed;
+    }
+
+    if (question.sourceItem.portuguese.trim().isNotEmpty) {
+      return question.sourceItem.portuguese.trim();
+    }
+    return baseText.split(' (').first.trim();
   }
 
   @override

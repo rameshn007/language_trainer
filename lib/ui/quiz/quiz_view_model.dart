@@ -454,6 +454,9 @@ class QuizViewModel extends Notifier<QuizState> {
       'gender_plural',
       'irregular_present',
       'irregular_past',
+      'subjunctive_and_wishes',
+      'intensifiers',
+      'indefinites',
     ];
     return grammarCategories.contains(category);
   }

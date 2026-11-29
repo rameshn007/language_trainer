@@ -140,7 +140,7 @@
     "pronunciation": "esh-peh-RAHR ee deh-zeh-ZHAHR",
     "cefr_level": "A2",
     "word_type": "grammar",
-    "explanation": "How to use esperar and desejar accurately:\n\n• Same subject → Verb + Infinitivo:\n  Espero chegar a tempo. (I hope to arrive on time.)\n\n• Waiting for someone/something → Esperar por:\n  Espero por ti / pelo autocarro. (I wait for you / the bus.)\n\n• Different subject → que + Presente do Conjuntivo:\n  Espero que ele chegue a tempo. (I hope he arrives on time.)\n  Eu desejo que tenhas boas férias! (I wish that you have nice holidays!)\n\n• Direct wish with pronoun + noun → Desejo-te:\n  Desejo-te um Feliz Natal! (I wish you a Merry Christmas!)"
+    "explanation": "Choosing the right form with esperar and desejar:\n\n• Same subject -> Infinitive: Espero chegar a tempo.\n• Wait for -> esperar por: Espero por ti.\n• Different subject -> que + Subjunctive: Espero que chegue. Eu desejo que tenhas boas férias!\n• Noun wish -> Desejo-te Feliz Natal!"
   },
   {
     "id": "G14",
@@ -151,7 +151,7 @@
     "pronunciation": "een-deh-fee-NEE-doosh",
     "cefr_level": "A2",
     "word_type": "grammar",
-    "explanation": "Choose indefinites based on people vs. non-noun things:\n\n• People: alguém (someone/anyone) ≠ ninguém (no one)\n  Ex: Há alguém em casa? Não está cá ninguém.\n\n• Things (non-nouns): tudo (everything) ≠ nada (nothing)\n  Ex: Já preparaste tudo? Não quero nada, obrigado.\n\n• Double negation is standard when ninguém/nada follows the verb!\n\n• qualquer = any (invariable for gender: qualquer dia, qualquer pessoa)\n• sempre que = whenever (Sempre que vou a Lisboa, visito amigos.)"
+    "explanation": "Match indefinites to people vs. non-noun things:\n\n• People: alguém (someone) ≠ ninguém (no one)\n• Things: tudo (everything) ≠ nada (nothing)\n• Use double negation after verbs: Não está cá ninguém. Não quero nada.\n• qualquer = any (invariable for gender) | sempre que = whenever"
   },
   {
     "id": "G15",
@@ -162,7 +162,7 @@
     "pronunciation": "towng vehr-soosh TAHN-too",
     "cefr_level": "A2",
     "word_type": "grammar",
-    "explanation": "Intensifiers:\n• tão + adjective or adverb (invariable):\n  Está tão escuro! As ruas são tão estreitas!\n• verb + tanto (invariable adverb = 'so much'):\n  Ela fala tanto! Ele trabalha tanto!\n• tanto/a/os/as + noun (agrees in gender/number): tantas pessoas.\n\nTime & Space Connectors:\n• depois = after (everyday/informal)\n• a seguir = afterwards / next (A seguir vemos o fogo de artifício.)\n• após = after (formal: Após as doze badaladas...)\n• enquanto = while | ao longo de = along | entre = between/among"
+    "explanation": "Intensifiers & time connectors:\n\n• tão + adjective/adverb: tão escuro, tão estreitas\n• verb + tanto (invariable): Ela fala tanto!\n• tanto/a/os/as + noun: tantas passas\n• depois (informal) | a seguir (next) | após (formal after)\n• enquanto (while) | ao longo de (along) | entre (between)"
   },
   {
     "id": "G16",
@@ -173,7 +173,7 @@
     "pronunciation": "eem-peh-rah-TEE-voo",
     "cefr_level": "A2",
     "word_type": "grammar",
-    "explanation": "Key verbs where Tu (informal) and Você (formal, from 'eu' stem) contrast:\n\n• ouvir: Ouve! (tu) ↔ Oiça! / Ouça! (você)\n• ter: Tem! (tu) ↔ Tenha! (você — Tenha boas férias!)\n• sair: Sai! (tu) ↔ Saia! (você — Saia na próxima paragem.)\n• vir: Vem! (tu — Vem buscar-me a casa!) ↔ Venha! (você)\n• ver: Vê! (tu — Vê o endereço!) ↔ Veja! (você)\n• provar: Prova! (tu — Prova o bolo!) ↔ Prove! (você)"
+    "explanation": "Key Tu (informal) vs. Você (formal, from 'eu') imperatives:\n\n• ouvir: Ouve! -> Oiça!\n• ter: Tem! -> Tenha! (Tenha boas férias!)\n• sair: Sai! -> Saia!\n• vir: Vem! (Vem buscar-me a casa!) -> Venha!\n• ver: Vê! (Vê o endereço!) -> Veja!\n• provar: Prova! -> Prove!"
   },
   {
     "id": "G17",
@@ -184,6 +184,6 @@
     "pronunciation": "VAY-ayng ee POYNG",
     "cefr_level": "A2",
     "word_type": "grammar",
-    "explanation": "3rd-person plural look-alikes:\n• eles/elas veem = they see (ver — two 'e's like two eyes 👀)\n• eles/elas vêm = they come (vir — circumflex ^)\n• eles/elas põem = they put (pôr — Elas põem a toalha na mesa.)\n• eles/elas são = they are (ser)\n\nEveryday Expressions:\n• Não me apetece = I don't feel like it (Não me apetece sair.)\n• Não vai dar = It won't work out / I can't make it\n• Está no bom caminho! = You're on the right track!\n• ..., não é? = ..., isn't it? / right?"
+    "explanation": "3rd-person plural look-alikes & idioms:\n\n• veem = they see (ver, two 'e's)\n• vêm = they come (vir, circumflex)\n• põem = they put (Elas põem a toalha.)\n• Não me apetece = I don't feel like it\n• Não vai dar = It won't work out\n• Está no bom caminho! = On the right track!"
   }
 ]
