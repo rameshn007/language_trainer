@@ -20976,7 +20976,7 @@
   {
     "id": 1036,
     "portuguese": "Vê o endereço do restaurante!",
-    "english": "Check the restaurant's address! (tu informal — 3rd p. present of ver)",
+    "english": "Check the restaurant's address!",
     "pronunciation": "VAY oo en-deh-REH-soo doo rehsh-tow-RAHN-teh",
     "word_type": "phrase",
     "cefr_level": "A2",
@@ -20994,7 +20994,7 @@
   {
     "id": 1037,
     "portuguese": "Diz-me onde fica o restaurante!",
-    "english": "Tell me where the restaurant is! (tu informal — 3rd p. present of dizer + -me)",
+    "english": "Tell me where the restaurant is!",
     "pronunciation": "DEEZH-meh OWN-deh FEE-kah oo rehsh-tow-RAHN-teh",
     "word_type": "phrase",
     "cefr_level": "A2",
@@ -21012,7 +21012,7 @@
   {
     "id": 1038,
     "portuguese": "Traga-me outra cerveja, por favor.",
-    "english": "Bring me another beer, please. (você formal — from 1st p. eu trago)",
+    "english": "Bring me another beer, please.",
     "pronunciation": "TRAH-gah-meh OH-trah sehr-VAY-zhah poor fah-VOR",
     "word_type": "phrase",
     "cefr_level": "A2",
@@ -21030,7 +21030,7 @@
   {
     "id": 1039,
     "portuguese": "Senta-te ao meu lado!",
-    "english": "Sit next to me! (tu informal — 3rd p. senta + reflexive -te)",
+    "english": "Sit next to me!",
     "pronunciation": "SEN-tah-teh ow MEW LAH-doo",
     "word_type": "phrase",
     "cefr_level": "A2",
@@ -21048,7 +21048,7 @@
   {
     "id": 1040,
     "portuguese": "Ponha um pouco mais de molho, por favor.",
-    "english": "Put a little more sauce, please. (você formal — from 1st p. eu ponho)",
+    "english": "Put a little more sauce, please.",
     "pronunciation": "POH-nyah oong POH-koo MAYSH deh MOH-lyoo poor fah-VOR",
     "word_type": "phrase",
     "cefr_level": "A2",
@@ -21066,8 +21066,8 @@
   {
     "id": 1041,
     "portuguese": "Vai por esta rua, por favor.",
-    "english": "Go down this street, please. (tu informal — 3rd p. present of ir: ele vai)",
-    "pronunciation": "VY poor ESH-tah ROO-ah poor fah-VOR",
+    "english": "Go down this street, please.",
+    "pronunciation": "VYE poor ESH-tah ROO-ah poor fah-VOR",
     "word_type": "phrase",
     "cefr_level": "A2",
     "topic_category": "Grammar",
@@ -21084,7 +21084,7 @@
   {
     "id": 1042,
     "portuguese": "Pede as bebidas ao empregado!",
-    "english": "Order the drinks from the waiter! (tu informal — 3rd p. present of pedir)",
+    "english": "Order the drinks from the waiter!",
     "pronunciation": "PEH-deh ahsh beh-BEE-dash ow em-preh-GAH-doo",
     "word_type": "phrase",
     "cefr_level": "A2",
@@ -21102,7 +21102,7 @@
   {
     "id": 1043,
     "portuguese": "Liga ao Tiago e diz-lhe que chegamos atrasados!",
-    "english": "Call Tiago and tell him we are arriving late! (tu informal — Liga + diz-lhe)",
+    "english": "Call Tiago and tell him we are arriving late!",
     "pronunciation": "LEE-gah ow tee-AH-goo ee DEEZH-lyeh keh sheh-GAH-moosh ah-trah-ZAH-doosh",
     "word_type": "phrase",
     "cefr_level": "A2",
