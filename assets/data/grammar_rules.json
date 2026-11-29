@@ -1135,18 +1135,18 @@
   },
   {
     "id": "gram_intensifiers_008",
-    "questionText": "How do you compare equal or unequal noun quantities ('not as many people at the party as last year')?",
+    "questionText": "How do you compare noun quantities ('not as many people at the party as last year')?",
     "options": [
-      "não estão tantas pessoas na festa como no ano passado",
-      "não estão tão pessoas na festa como no ano passado",
-      "não estão tanto pessoas na festa que no ano passado",
-      "não estão muitas pessoas na festa tão no ano passado"
+      "não há tantas pessoas na festa como no ano passado",
+      "não há tão pessoas na festa como no ano passado",
+      "não há tanto pessoas na festa que no ano passado",
+      "não há muitas pessoas na festa tão no ano passado"
     ],
-    "correctAnswer": "não estão tantas pessoas na festa como no ano passado",
+    "correctAnswer": "não há tantas pessoas na festa como no ano passado",
     "type": "multipleChoice",
     "category": "intensifiers",
     "sourceItem": {
-      "portuguese": "Este ano não estão tantas pessoas na festa como no ano passado.",
+      "portuguese": "Este ano não há tantas pessoas na festa como no ano passado.",
       "english": "This year there aren't as many people at the party as last year."
     }
   },

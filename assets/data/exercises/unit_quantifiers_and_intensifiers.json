@@ -39,7 +39,7 @@
   },
   {
     "id": "quant_q3",
-    "questionText": "Este ano não estão ____ pessoas na festa como no ano passado.",
+    "questionText": "Este ano não há ____ pessoas na festa como no ano passado.",
     "options": [
       "tantas",
       "tão",
@@ -50,7 +50,7 @@
     "type": "cloze",
     "sourceItem": {
       "id": "quant_src_3",
-      "portuguese": "Este ano não estão tantas pessoas na festa como no ano passado.",
+      "portuguese": "Este ano não há tantas pessoas na festa como no ano passado.",
       "english": "This year there aren't as many people at the party as last year.",
       "notes": "tantas + nome feminino plural (pessoas)"
     },

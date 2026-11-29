@@ -430,6 +430,11 @@ void main() {
         expect((card['explanation'] as String).length, lessThanOrEqualTo(360),
             reason: 'G$i explanation should remain concise for spoken auto-advance');
       }
+      for (int i = 19; i <= 20; i++) {
+        final card = cards.firstWhere((c) => c['id'] == 'G$i');
+        expect((card['explanation'] as String).contains('/'), isFalse,
+            reason: 'G$i explanation must spell forms out instead of slash-notation read aloud by TTS');
+      }
     });
 
     test('cloze exercises use 4+ underscore blanks and buildClozeReplayText reconstructs full spoken sentences', () {
@@ -592,7 +597,24 @@ void main() {
         final answer = q['answer'] ?? q['correctAnswer'];
         expect(options.contains(answer), isTrue,
             reason: 'Question $id: answer "$answer" must be in options');
+
+        final numPart = int.tryParse(id.replaceFirst('q_', '')) ?? 0;
+        if (numPart >= 6288) {
+          final qText = (q['question'] ?? q['questionText'] ?? '').toString();
+          expect(qText.contains('+ nome'), isFalse,
+              reason: 'Question $id ("$qText") must test Portuguese language rather than grammar rule notation');
+          expect((answer ?? '').toString().contains('+ nome'), isFalse,
+              reason: 'Question $id answer "$answer" must not be a grammar rule fragment');
+        }
       }
+
+      final inboxLines = File('assets/data/inbox.md')
+          .readAsLinesSync()
+          .map((l) => l.trim())
+          .where((l) => l.isNotEmpty && !l.startsWith('#'))
+          .toList();
+      expect(inboxLines, isEmpty,
+          reason: 'assets/data/inbox.md must remain empty after ingestion so future runs do not duplicate source.md');
     });
 
     test('combined_questions.json and questions.json have zero question text overlap with any exercise unit file', () {
@@ -767,6 +789,16 @@ void main() {
             reason: 'Flashcard #$targetId english "${card.english}" should be spoken-friendly without grammar parentheticals');
         expect(card.examplePt, isNotEmpty);
         expect(card.exampleEn, isNotEmpty);
+        if (targetId >= 1044) {
+          expect(card.portuguese.contains('/'), isFalse,
+              reason: 'Flashcard #$targetId portuguese "${card.portuguese}" must not contain "/" spoken aloud by TTS');
+          expect(
+            card.examplePt!.toLowerCase().endsWith(card.portuguese.toLowerCase()) &&
+                card.portuguese.split(' ').length > 4,
+            isFalse,
+            reason: 'Flashcard #$targetId must not repeat an identical full clause in both portuguese and examplePt',
+          );
+        }
       }
     });
   });

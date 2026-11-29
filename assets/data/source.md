@@ -2715,17 +2715,8 @@
 
 | Portugues | English | Notes |
 | :--- | :--- | :--- |
-| algum, alguma, alguns, algumas | some / any (variable in gender and number) | Grammar / Pronoun |
-| nenhum, nenhuma, nenhuns, nenhumas | no / none / not any (variable in gender and number) | Grammar / Pronoun |
-| muito, muita, muitos, muitas | much / many / a lot of (+ noun, variable) | Grammar / Comparative |
-| pouco, pouca, poucos, poucas | little / few (+ noun, variable) | Grammar / Comparative |
-| outro, outra, outros, outras | other / another (variable in gender and number) | Grammar / Pronoun |
-| tanto + nome masculino singular | so much + masculine singular noun | Grammar / Comparative |
-| tanta + nome feminino singular | so much + feminine singular noun | Grammar / Comparative |
-| tantos + nome masculino plural | so many + masculine plural noun | Grammar / Comparative |
-| tantas + nome feminino plural | so many + feminine plural noun | Grammar / Comparative |
 | no ano passado | last year | Time / Duration |
-| uma festa tão gira | such a cool party / a party so nice | Family |
+| uma festa tão gira | such a cool party | Hobbies & Leisure |
 | falar tão depressa | to speak so fast | Grammar / Comparative |
 | beber tantos cafés | to drink so many coffees | Food & Drink |
 | beber tanto chá | to drink so much tea | Food & Drink |
@@ -2745,10 +2736,10 @@
 | Eu ponho sempre pouco sal na sopa | I always put little salt in the soup | Food & Drink - Expanded |
 | Há pouca luz nesta sala de estudo | There is little light in this study room | House & Rooms - Expanded |
 | Faltam poucos minutos para começar o filme | There are few minutes left before the film starts | Time - Expanded |
-| Estavam poucas pessoas na fila do supermercado | There were few people in the supermarket queue | Food & Drink - Expanded |
+| Estavam poucas pessoas na fila dos bilhetes | There were few people in the ticket queue | Hobbies & Leisure - Expanded |
 | Estudámos português durante toda a tarde | We studied Portuguese during the whole afternoon | Time - Expanded |
 | Todo o edifício foi renovado no ano passado | The whole building was renovated last year | House & Rooms - Expanded |
-| Todos os convidados adoraram o jantar de aniversário | All the guests loved the birthday dinner | Family - Expanded |
+| Toda a família adorou o jantar de aniversário | The whole family loved the birthday dinner | Family - Expanded |
 | Lavamos a roupa todas as sextas-feiras | We wash the laundry every Friday | Household Items - Expanded |
 | Podes trazer-me outro guardanapo limpo, por favor? | Can you bring me another clean napkin, please? | Household Items - Expanded |
 | Queres experimentar outra camisa ou preferes esta? | Do you want to try on another shirt or do you prefer this one? | Everyday Items - Expanded |
@@ -2758,16 +2749,16 @@
 | Comprei este casaco noutra loja do centro comercial | I bought this coat in another shop at the shopping center | Everyday Items - Expanded |
 | A nova casa da Ana é tão luminosa e tão gira! | Ana's new house is so bright and so nice! | House & Rooms - Expanded |
 | Porque é que o autocarro anda tão devagar hoje? | Why is the bus going so slowly today? | Travel & Directions - Expanded |
-| Os teus primos do Algarve são tão simpáticos! | Your cousins from the Algarve are so friendly! | Family - Expanded |
+| Os meus primos do Porto são tão simpáticos! | My cousins from Porto are so friendly! | Family - Expanded |
 | Não fales tão depressa, por favor; estou a aprender! | Don't speak so fast, please; I am learning! | Intro - Expanded |
-| A festa de sábado passado foi tão divertida! | Last Saturday's party was so much fun! | Family - Expanded |
+| A festa de sábado passado foi tão divertida! | Last Saturday's party was so much fun! | Hobbies & Leisure - Expanded |
 | Nunca vi tanto trânsito nesta avenida como hoje | I have never seen so much traffic on this avenue as today | Travel & Directions - Expanded |
 | Como é que consegues fazer tanto trabalho num só dia? | How do you manage to do so much work in a single day? | Office & Work - Expanded |
 | Está tanta gente na esplanada hoje à tarde! | There are so many people on the terrace this afternoon! | Food & Drink - Expanded |
 | Não é preciso comprar tanta fruta para o fim de semana | There is no need to buy so much fruit for the weekend | Food & Drink - Expanded |
 | Tenho tanta sede depois de jogar ténis ao sol! | I am so thirsty after playing tennis in the sun! | Body & Health - Expanded |
 | Ele nunca bebe tantos cafés à tarde porque quer dormir bem | He never drinks so many coffees in the afternoon because he wants to sleep well | Body & Health - Expanded |
-| Porque é que trouxeste tantos sacos do mercado? | Why did you bring so many bags from the market? | Everyday Items - Expanded |
+| Porque é que trouxeste tantos sacos de compras? | Why did you bring so many shopping bags? | Everyday Items - Expanded |
 | Este inverno não choveu tantas vezes como no ano passado | This winter it didn't rain as many times as last year | Time - Expanded |
 | Tenho tantas coisas para arrumar na cozinha antes do jantar! | I have so many things to tidy up in the kitchen before dinner! | Household Items - Expanded |
 | Tu pões sempre tanto açúcar no teu café? | Do you always put so much sugar in your coffee? | Food & Drink - Expanded |
