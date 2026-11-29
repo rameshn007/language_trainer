@@ -196,5 +196,27 @@
     "cefr_level": "A2",
     "word_type": "grammar",
     "explanation": "Drop 'Podes/Pode' and match the question's register:\n\n• Tu (Podes/-s) -> 3rd-person present:\n  ver -> Vê! | dizer -> Diz-me! | sentar-se -> Senta-te! | ir -> Vai! | pedir -> Pede! | ligar -> Liga!\n• Você (Pode) -> 1st-person 'eu' (-o -> -e/-a): \n  trago -> Traga-me! | ponho -> Ponha! | peço -> Peça! | ligo -> Ligue!"
+  },
+  {
+    "id": "G19",
+    "card_number": "#G19",
+    "category": "EXPLANATION",
+    "portuguese": "Quantificadores e Indefinidos Variáveis",
+    "english": "Variable Indefinites: Algum, Nenhum, Muito, Pouco, Todo, Outro",
+    "pronunciation": "kwahn-tee-fee-kah-DOH-reesh vah-ree-AH-vaysh",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Agree in gender and number with the noun (-o/-a/-os/-as):\n\n• algum/a/ns/mas (some/any) ≠ nenhum/a/ns/mas (none)\n• muito/a/os/as (much/many) ≠ pouco/a/os/as (little/few)\n• todo/a/os/as + o/a/os/as: todo o dia, toda a gente\n• outro/a/os/as (other/another) -> noutro, doutro\n• Double negative after verb: Não tenho nenhum problema."
+  },
+  {
+    "id": "G20",
+    "card_number": "#G20",
+    "category": "EXPLANATION",
+    "portuguese": "Tão vs. Tanto, Tanta, Tantos, Tantas",
+    "english": "So vs. So Much / So Many (+ Adjectives, Adverbs & Nouns)",
+    "pronunciation": "towng vehr-soosh TAHN-too TAHN-tah",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Match tão vs. tanto to the word that follows:\n\n• tão + adjective/adverb (invariable): tão gira, tão depressa!\n• tanto/a/os/as + noun (agrees): tanto chá, tanta gente, tantos cafés, tantas pessoas\n• Equality: não estão tantas pessoas como no ano passado\n• verb + tanto (invariable): Ele trabalha tanto!"
   }
 ]

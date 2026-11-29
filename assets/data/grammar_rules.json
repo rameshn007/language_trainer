@@ -1098,5 +1098,107 @@
       "portuguese": "Sempre que vou a Lisboa, visito amigos.",
       "english": "Whenever I go to Lisbon, I visit friends."
     }
+  },
+  {
+    "id": "gram_intensifiers_006",
+    "questionText": "Choose the right word before an adjective or adverb: 'A festa vai ser ___ gira! Os portugueses falam ___ depressa!'",
+    "options": [
+      "tão / tão",
+      "tanta / tanto",
+      "tanto / tão",
+      "tão / tantos"
+    ],
+    "correctAnswer": "tão / tão",
+    "type": "multipleChoice",
+    "category": "intensifiers",
+    "sourceItem": {
+      "portuguese": "A festa vai ser tão gira! Os portugueses falam tão depressa!",
+      "english": "The party will be so cool! The Portuguese speak so fast!"
+    }
+  },
+  {
+    "id": "gram_intensifiers_007",
+    "questionText": "Match 'tanto' to the noun's gender and number: '___ chá (m. sg.) / ___ cafés (m. pl.) / ___ pessoas (f. pl.)'",
+    "options": [
+      "tanto / tantos / tantas",
+      "tão / tantos / tantas",
+      "tanto / tanto / tanta",
+      "tanta / tantos / tantas"
+    ],
+    "correctAnswer": "tanto / tantos / tantas",
+    "type": "multipleChoice",
+    "category": "intensifiers",
+    "sourceItem": {
+      "portuguese": "tanto chá / tantos cafés / tantas pessoas",
+      "english": "so much tea / so many coffees / so many people"
+    }
+  },
+  {
+    "id": "gram_intensifiers_008",
+    "questionText": "How do you compare equal or unequal noun quantities ('not as many people at the party as last year')?",
+    "options": [
+      "não estão tantas pessoas na festa como no ano passado",
+      "não estão tão pessoas na festa como no ano passado",
+      "não estão tanto pessoas na festa que no ano passado",
+      "não estão muitas pessoas na festa tão no ano passado"
+    ],
+    "correctAnswer": "não estão tantas pessoas na festa como no ano passado",
+    "type": "multipleChoice",
+    "category": "intensifiers",
+    "sourceItem": {
+      "portuguese": "Este ano não estão tantas pessoas na festa como no ano passado.",
+      "english": "This year there aren't as many people at the party as last year."
+    }
+  },
+  {
+    "id": "gram_indefinites_006",
+    "questionText": "Which 4 forms complete the variable indefinite 'algum' (some/any) for m.sg. / f.sg. / m.pl. / f.pl.?",
+    "options": [
+      "algum / alguma / alguns / algumas",
+      "algum / algume / alguns / algumes",
+      "algo / alguma / algos / algumas",
+      "alguém / alguma / alguéns / algumas"
+    ],
+    "correctAnswer": "algum / alguma / alguns / algumas",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "algum, alguma, alguns, algumas",
+      "english": "some or any across masculine/feminine singular and plural"
+    }
+  },
+  {
+    "id": "gram_indefinites_007",
+    "questionText": "Why is it 'muito simpáticas' (invariable) in the first part, yet 'muitas amigas' (feminine plural) in the second?",
+    "options": [
+      "Adverb 'muito' before adjectives never varies; determiner 'muito/a/os/as' agrees with nouns",
+      "'Muito' only varies in the singular, never in the plural",
+      "'Simpáticas' is masculine plural while 'amigas' is feminine plural",
+      "Both forms are interchangeable before adjectives and nouns"
+    ],
+    "correctAnswer": "Adverb 'muito' before adjectives never varies; determiner 'muito/a/os/as' agrees with nouns",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "Elas são muito simpáticas e têm muitas amigas.",
+      "english": "They are very friendly and have many friends."
+    }
+  },
+  {
+    "id": "gram_indefinites_008",
+    "questionText": "In European Portuguese, how do 'todo/toda/todos/todas' and 'em + outro/a' work in 'everyone' and 'on another day'?",
+    "options": [
+      "toda a gente / noutro dia",
+      "tudo gente / em outro dia",
+      "todo a gente / doutro dia",
+      "todas gente / noutros dia"
+    ],
+    "correctAnswer": "toda a gente / noutro dia",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "Toda a gente pode ir noutro dia.",
+      "english": "Everyone can go on another day."
+    }
   }
 ]
