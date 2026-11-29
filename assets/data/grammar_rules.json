@@ -826,5 +826,107 @@
       "portuguese": "Tu fizeste",
       "english": "You did/made (fazer - past, tu form). Sibilant 's' in Portugal."
     }
+  },
+  {
+    "id": "gram_wishes_001",
+    "questionText": "Which structure is correct when the subject is the SAME ('I hope to arrive on time')?",
+    "options": [
+      "Espero chegar a tempo.",
+      "Espero que chego a tempo.",
+      "Espero por chegar a tempo.",
+      "Espero que chegar a tempo."
+    ],
+    "correctAnswer": "Espero chegar a tempo.",
+    "type": "multipleChoice",
+    "category": "subjunctive_and_wishes",
+    "sourceItem": {
+      "portuguese": "Espero chegar a tempo",
+      "english": "I hope to arrive on time (same subject -> esperar + infinitive)"
+    }
+  },
+  {
+    "id": "gram_wishes_002",
+    "questionText": "Which verb form follows 'Espero que...' or 'Eu desejo que...' when talking about someone else?",
+    "options": [
+      "chegue (Present Subjunctive)",
+      "chega (Present Indicative)",
+      "chegar (Infinitive)",
+      "chegou (Simple Past)"
+    ],
+    "correctAnswer": "chegue (Present Subjunctive)",
+    "type": "multipleChoice",
+    "category": "subjunctive_and_wishes",
+    "sourceItem": {
+      "portuguese": "Espero que ele chegue a tempo",
+      "english": "I hope he arrives on time (different subject -> que + subjunctive)"
+    }
+  },
+  {
+    "id": "gram_intensifiers_001",
+    "questionText": "Choose the right intensifier after a verb: 'Ela fala ___!' (She speaks so much!)",
+    "options": [
+      "tanto",
+      "tão",
+      "tanta",
+      "tantas"
+    ],
+    "correctAnswer": "tanto",
+    "type": "multipleChoice",
+    "category": "intensifiers",
+    "sourceItem": {
+      "portuguese": "Ela fala tanto!",
+      "english": "She speaks so much! (verb + invariable tanto)"
+    }
+  },
+  {
+    "id": "gram_intensifiers_002",
+    "questionText": "Choose the right intensifier before an adjective: 'As ruas são ___ estreitas!' (so narrow)",
+    "options": [
+      "tão",
+      "tanto",
+      "tantas",
+      "tantos"
+    ],
+    "correctAnswer": "tão",
+    "type": "multipleChoice",
+    "category": "intensifiers",
+    "sourceItem": {
+      "portuguese": "As ruas são tão estreitas!",
+      "english": "The streets are so narrow! (tão + adjective/adverb)"
+    }
+  },
+  {
+    "id": "gram_indefinites_001",
+    "questionText": "Which indefinite pair refers to non-noun things ('everything' / 'nothing') rather than people?",
+    "options": [
+      "tudo / nada",
+      "alguém / ninguém",
+      "quem / alguém",
+      "alguns / nenhuns"
+    ],
+    "correctAnswer": "tudo / nada",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "tudo ≠ nada (coisas) | alguém ≠ ninguém (pessoas)",
+      "english": "everything ≠ nothing (things) | someone ≠ no one (people)"
+    }
+  },
+  {
+    "id": "gram_irregular_plurals_001",
+    "questionText": "How do you write 'elas põem' (they put) vs. 'eles veem' (they see)?",
+    "options": [
+      "elas põem / eles veem",
+      "elas poem / eles vêm",
+      "elas põe / eles vêem",
+      "elas pomos / eles vemos"
+    ],
+    "correctAnswer": "elas põem / eles veem",
+    "type": "multipleChoice",
+    "category": "irregular_present",
+    "sourceItem": {
+      "portuguese": "elas põem / eles veem",
+      "english": "they put (pôr) / they see (ver - two e's)"
+    }
   }
 ]

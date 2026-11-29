@@ -129,6 +129,61 @@
     "pronunciation": "maysh see-NOH-nee-moosh",
     "cefr_level": "A2",
     "word_type": "grammar",
-    "explanation": "Additional synonyms (=) & antonyms (≠):\n\n• começar = iniciar (start) ≠ acabar / terminar\n• escutar = ouvir (listen/hear)\n• bonito = lindo (pretty/beautiful)\n• fácil = simples ≠ difícil = complicado\n• abrir ≠ fechar (open ≠ close)\n• ligar ≠ desligar / acender ≠ apagar\n• cheio ≠ vazio (full ≠ empty)\n• quente ≠ frio (hot ≠ cold)\n• cedo ≠ tarde (early ≠ late)\n• perto ≠ longe (near ≠ far)\n• lembrar-se ≠ esquecer-se (remember ≠ forget)"
+    "explanation": "Additional synonyms (=) & antonyms (≠):\n\n• começar = iniciar (start) ≠ acabar / terminar\n• escutar = ouvir (listen/hear)\n• bonito = lindo (pretty/beautiful)\n• fácil = simples ≠ difícil = complicado\n• abrir ≠ fechar (open ≠ close)\n• ligar ≠ desligar / acender ≠ apagar\n• cheio ≠ vazio (full ≠ empty)\n• quente ≠ frio (hot ≠ cold)\n• cedo ≠ tarde (early ≠ late)\n• perto ≠ longe (near ≠ far)\n• lembrar-se ≠ esquecer-se (remember ≠ forget)\n• furioso = zangado (angry) | edifício = prédio (building) | endereço = morada (address)"
+  },
+  {
+    "id": "G13",
+    "card_number": "#G13",
+    "category": "EXPLANATION",
+    "portuguese": "Esperar & Desejar: Infinitivo vs. Conjuntivo",
+    "english": "Hoping, Waiting & Wishing",
+    "pronunciation": "esh-peh-RAHR ee deh-zeh-ZHAHR",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "How to use esperar and desejar accurately:\n\n• Same subject → Verb + Infinitivo:\n  Espero chegar a tempo. (I hope to arrive on time.)\n\n• Waiting for someone/something → Esperar por:\n  Espero por ti / pelo autocarro. (I wait for you / the bus.)\n\n• Different subject → que + Presente do Conjuntivo:\n  Espero que ele chegue a tempo. (I hope he arrives on time.)\n  Eu desejo que tenhas boas férias! (I wish that you have nice holidays!)\n\n• Direct wish with pronoun + noun → Desejo-te:\n  Desejo-te um Feliz Natal! (I wish you a Merry Christmas!)"
+  },
+  {
+    "id": "G14",
+    "card_number": "#G14",
+    "category": "EXPLANATION",
+    "portuguese": "Indefinidos: Alguém, Ninguém, Tudo, Nada, Qualquer",
+    "english": "Indefinite Pronouns (People vs. Things)",
+    "pronunciation": "een-deh-fee-NEE-doosh",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Choose indefinites based on people vs. non-noun things:\n\n• People: alguém (someone/anyone) ≠ ninguém (no one)\n  Ex: Há alguém em casa? Não está cá ninguém.\n\n• Things (non-nouns): tudo (everything) ≠ nada (nothing)\n  Ex: Já preparaste tudo? Não quero nada, obrigado.\n\n• Double negation is standard when ninguém/nada follows the verb!\n\n• qualquer = any (invariable for gender: qualquer dia, qualquer pessoa)\n• sempre que = whenever (Sempre que vou a Lisboa, visito amigos.)"
+  },
+  {
+    "id": "G15",
+    "card_number": "#G15",
+    "category": "EXPLANATION",
+    "portuguese": "Tão vs. Tanto & Conectores de Tempo",
+    "english": "Intensifiers & Sequencing (Depois, A seguir, Após)",
+    "pronunciation": "towng vehr-soosh TAHN-too",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Intensifiers:\n• tão + adjective or adverb (invariable):\n  Está tão escuro! As ruas são tão estreitas!\n• verb + tanto (invariable adverb = 'so much'):\n  Ela fala tanto! Ele trabalha tanto!\n• tanto/a/os/as + noun (agrees in gender/number): tantas pessoas.\n\nTime & Space Connectors:\n• depois = after (everyday/informal)\n• a seguir = afterwards / next (A seguir vemos o fogo de artifício.)\n• após = after (formal: Após as doze badaladas...)\n• enquanto = while | ao longo de = along | entre = between/among"
+  },
+  {
+    "id": "G16",
+    "card_number": "#G16",
+    "category": "EXPLANATION",
+    "portuguese": "Imperativo: Tu (Informal) vs. Você (Formal)",
+    "english": "Commands & Polite Instructions",
+    "pronunciation": "eem-peh-rah-TEE-voo",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Key verbs where Tu (informal) and Você (formal, from 'eu' stem) contrast:\n\n• ouvir: Ouve! (tu) ↔ Oiça! / Ouça! (você)\n• ter: Tem! (tu) ↔ Tenha! (você — Tenha boas férias!)\n• sair: Sai! (tu) ↔ Saia! (você — Saia na próxima paragem.)\n• vir: Vem! (tu — Vem buscar-me a casa!) ↔ Venha! (você)\n• ver: Vê! (tu — Vê o endereço!) ↔ Veja! (você)\n• provar: Prova! (tu — Prova o bolo!) ↔ Prove! (você)"
+  },
+  {
+    "id": "G17",
+    "card_number": "#G17",
+    "category": "EXPLANATION",
+    "portuguese": "Verbos Veem / Vêm / Põem & Expressões Úteis",
+    "english": "Look-Alike Plurals & Everyday Idioms",
+    "pronunciation": "VAY-ayng ee POYNG",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "3rd-person plural look-alikes:\n• eles/elas veem = they see (ver — two 'e's like two eyes 👀)\n• eles/elas vêm = they come (vir — circumflex ^)\n• eles/elas põem = they put (pôr — Elas põem a toalha na mesa.)\n• eles/elas são = they are (ser)\n\nEveryday Expressions:\n• Não me apetece = I don't feel like it (Não me apetece sair.)\n• Não vai dar = It won't work out / I can't make it\n• Está no bom caminho! = You're on the right track!\n• ..., não é? = ..., isn't it? / right?"
   }
 ]

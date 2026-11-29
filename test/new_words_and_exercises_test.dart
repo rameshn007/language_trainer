@@ -89,6 +89,41 @@ void main() {
       validateExerciseFile('assets/data/exercises/unit_past_tense_and_holidays.json');
     });
 
+    test('unit_wishes_indefinites_connectors.json adheres to exercise invariants', () {
+      validateExerciseFile('assets/data/exercises/unit_wishes_indefinites_connectors.json');
+    });
+
+    test('unit_traditions_and_neighborhoods.json adheres to exercise invariants', () {
+      validateExerciseFile('assets/data/exercises/unit_traditions_and_neighborhoods.json');
+    });
+
+    test('grammar_rules.json adheres to exercise invariants and includes wish/intensifier/indefinite rules', () {
+      validateExerciseFile('assets/data/grammar_rules.json');
+      final List<dynamic> rules = jsonDecode(File('assets/data/grammar_rules.json').readAsStringSync());
+      final ids = rules.map((r) => r['id']).toSet();
+      expect(ids, containsAll([
+        'gram_wishes_001',
+        'gram_wishes_002',
+        'gram_intensifiers_001',
+        'gram_intensifiers_002',
+        'gram_indefinites_001',
+        'gram_irregular_plurals_001',
+      ]));
+    });
+
+    test('grammar_flashcards.json includes G1 through G17 with non-empty explanations', () {
+      final List<dynamic> cards = jsonDecode(File('assets/data/grammar_flashcards.json').readAsStringSync());
+      final ids = cards.map((c) => c['id']).toSet();
+      for (int i = 1; i <= 17; i++) {
+        expect(ids.contains('G$i'), isTrue, reason: 'grammar_flashcards.json must contain G$i');
+      }
+      for (final card in cards) {
+        expect((card['portuguese'] ?? '').toString().trim(), isNotEmpty);
+        expect((card['english'] ?? '').toString().trim(), isNotEmpty);
+        expect((card['explanation'] ?? '').toString().trim(), isNotEmpty);
+      }
+    });
+
     test('indirect_object_pronouns.json adheres to exercise invariants and includes target items', () {
       validateExerciseFile('assets/data/exercises/indirect_object_pronouns.json');
 
@@ -137,6 +172,13 @@ void main() {
       expect(verbSet, contains('festejar'));
       expect(verbSet, contains('aceitar'));
       expect(verbSet, contains('empurrar'));
+      expect(verbSet, contains('aconselhar'));
+      expect(verbSet, contains('pesquisar'));
+      expect(verbSet, contains('evitar'));
+      expect(verbSet, contains('cumprimentar'));
+      expect(verbSet, contains('surpreender'));
+      expect(verbSet, contains('desfilar'));
+      expect(verbSet, contains('existir'));
     });
 
     test('verbs.csv includes traduzir, sentar, espirrar, herdar, and praticar with all conjugation fields populated', () {
@@ -144,7 +186,7 @@ void main() {
       expect(verbsFile.existsSync(), isTrue);
       final lines = verbsFile.readAsLinesSync();
 
-      for (final verb in ['traduzir', 'sentar', 'espirrar', 'herdar', 'praticar', 'atender', 'tirar', 'decidir', 'trocar', 'festejar', 'celebrar', 'aceitar', 'puxar', 'empurrar']) {
+      for (final verb in ['traduzir', 'sentar', 'espirrar', 'herdar', 'praticar', 'atender', 'tirar', 'decidir', 'trocar', 'festejar', 'celebrar', 'aceitar', 'puxar', 'empurrar', 'aconselhar', 'pesquisar', 'evitar', 'cumprimentar', 'surpreender', 'desfilar', 'existir', 'encontrar']) {
         final verbLine = lines.firstWhere((l) => l.startsWith('$verb,'), orElse: () => '');
         expect(verbLine, isNotEmpty, reason: 'verbs.csv must contain an entry for $verb');
         final parts = verbLine.split(',');
@@ -259,6 +301,8 @@ void main() {
       expect(unitPaths.contains('assets/data/exercises/unit_imperative_formal_informal.json'), isTrue);
       expect(unitPaths.contains('assets/data/exercises/unit_synonyms_antonyms.json'), isTrue);
       expect(unitPaths.contains('assets/data/exercises/unit_past_tense_and_holidays.json'), isTrue);
+      expect(unitPaths.contains('assets/data/exercises/unit_wishes_indefinites_connectors.json'), isTrue);
+      expect(unitPaths.contains('assets/data/exercises/unit_traditions_and_neighborhoods.json'), isTrue);
     });
 
     test('CategorySelectionScreen covers all categories present in questions.json', () {

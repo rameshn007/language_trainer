@@ -340,5 +340,119 @@
       "notes": "Image 3 - Regra gramatical: Imperativo formal (você)"
     },
     "category": "Imperative: Tu vs. Você"
+  },
+  {
+    "id": "imp_q19",
+    "questionText": "Eu oiço música. -> Sr. Silva, (você - formal) ____ com atenção as instruções, por favor.",
+    "options": [
+      "oiça",
+      "ouve",
+      "ouves",
+      "ouvir"
+    ],
+    "correctAnswer": "oiça",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "imp_src_19",
+      "portuguese": "Eu oiço -> (Você) Oiça com atenção! / (Tu) Ouve!",
+      "english": "Eu oiço -> (Você) Listen carefully! / (Tu) Listen!",
+      "notes": "Imperativo formal irregular (ouvir: oiça / ouça vs. tu: ouve)"
+    },
+    "category": "Imperative: Tu vs. Você"
+  },
+  {
+    "id": "imp_q20",
+    "questionText": "Eu tenho tempo. -> D. Helena, (você - formal) ____ umas boas férias!",
+    "options": [
+      "tenha",
+      "tem",
+      "tens",
+      "tenho"
+    ],
+    "correctAnswer": "tenha",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "imp_src_20",
+      "portuguese": "Eu tenho -> (Você) Tenha umas boas férias! / (Tu) Tem!",
+      "english": "Eu tenho -> (Você) Have a nice holiday! / (Tu) Have!",
+      "notes": "Imperativo formal (ter: tenha vs. tu: tem)"
+    },
+    "category": "Imperative: Tu vs. Você"
+  },
+  {
+    "id": "imp_q21",
+    "questionText": "Eu saio cedo. -> Por favor, (você - formal) ____ na segunda paragem depois da rotunda.",
+    "options": [
+      "saia",
+      "sai",
+      "sais",
+      "saio"
+    ],
+    "correctAnswer": "saia",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "imp_src_21",
+      "portuguese": "Eu saio -> (Você) Saia na segunda paragem. / (Tu) Sai!",
+      "english": "Eu saio -> (Você) Get off at the second stop. / (Tu) Go out!",
+      "notes": "Imperativo formal (sair: saia vs. tu: sai)"
+    },
+    "category": "Imperative: Tu vs. Você"
+  },
+  {
+    "id": "imp_q22",
+    "questionText": "Ele prova o bolo. -> João, (tu - informal) ____ este doce típico de Natal!",
+    "options": [
+      "prova",
+      "prove",
+      "provas",
+      "provo"
+    ],
+    "correctAnswer": "prova",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "imp_src_22",
+      "portuguese": "Ele prova -> (Tu) Prova este doce! / (Você) Prove!",
+      "english": "He tastes -> (Tu) Taste this sweet! / (Você) Taste!",
+      "notes": "Imperativo informal (-ar: prova)"
+    },
+    "category": "Imperative: Tu vs. Você"
+  },
+  {
+    "id": "imp_q23",
+    "questionText": "Ele vem de carro. -> Marta, (tu - informal) ____ buscar-me a casa às oito horas!",
+    "options": [
+      "vem",
+      "venha",
+      "vens",
+      "venho"
+    ],
+    "correctAnswer": "vem",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "imp_src_23",
+      "portuguese": "Vem buscar-me a casa!",
+      "english": "Come pick me up at home! (Tu informal of vir)",
+      "notes": "Imperativo informal (vir: vem vs. você: venha)"
+    },
+    "category": "Imperative: Tu vs. Você"
+  },
+  {
+    "id": "imp_q24",
+    "questionText": "Ele vê a mensagem. -> Tiago, (tu - informal) ____ o endereço antes de saíres!",
+    "options": [
+      "vê",
+      "veja",
+      "vês",
+      "vejo"
+    ],
+    "correctAnswer": "vê",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "imp_src_24",
+      "portuguese": "Vê o endereço antes de saíres!",
+      "english": "Check the address before you leave! (Tu informal of ver)",
+      "notes": "Imperativo informal (ver: vê vs. você: veja)"
+    },
+    "category": "Imperative: Tu vs. Você"
   }
 ]

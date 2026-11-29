@@ -663,5 +663,119 @@
       "notes": "Contextual Antonyms"
     },
     "category": "Synonyms & Antonyms"
+  },
+  {
+    "id": "syn_ant_q36",
+    "questionText": "Qual é o sinónimo de \"furioso\"?",
+    "options": [
+      "zangado",
+      "vazio",
+      "escuro",
+      "estreito"
+    ],
+    "correctAnswer": "zangado",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "syn_ant_src_36",
+      "portuguese": "furioso = zangado",
+      "english": "furious = angry",
+      "notes": "Synonyms"
+    },
+    "category": "Synonyms & Antonyms"
+  },
+  {
+    "id": "syn_ant_q37",
+    "questionText": "Qual é o sinónimo de \"o edifício\"?",
+    "options": [
+      "o prédio",
+      "o presépio",
+      "o bairro",
+      "o desejo"
+    ],
+    "correctAnswer": "o prédio",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "syn_ant_src_37",
+      "portuguese": "o edifício = o prédio",
+      "english": "the building = the apartment building",
+      "notes": "Synonyms"
+    },
+    "category": "Synonyms & Antonyms"
+  },
+  {
+    "id": "syn_ant_q38",
+    "questionText": "Qual é o sinónimo de \"o endereço\"?",
+    "options": [
+      "a morada",
+      "a boleia",
+      "a toalha",
+      "a passagem"
+    ],
+    "correctAnswer": "a morada",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "syn_ant_src_38",
+      "portuguese": "o endereço = a morada",
+      "english": "the address = the home address",
+      "notes": "Synonyms"
+    },
+    "category": "Synonyms & Antonyms"
+  },
+  {
+    "id": "syn_ant_q39",
+    "questionText": "Qual é o equivalente mais formal de \"depois de\"?",
+    "options": [
+      "após",
+      "enquanto",
+      "entre",
+      "qualquer"
+    ],
+    "correctAnswer": "após",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "syn_ant_src_39",
+      "portuguese": "após = depois de (formal)",
+      "english": "after (formal) = after",
+      "notes": "Synonyms & Register"
+    },
+    "category": "Synonyms & Antonyms"
+  },
+  {
+    "id": "syn_ant_q40",
+    "questionText": "Qual é o antónimo (oposto) de \"alguém\" (para pessoas)?",
+    "options": [
+      "ninguém",
+      "nada",
+      "tudo",
+      "qualquer"
+    ],
+    "correctAnswer": "ninguém",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "syn_ant_src_40",
+      "portuguese": "alguém ≠ ninguém",
+      "english": "someone/anyone ≠ no one/nobody",
+      "notes": "Indefinite Antonyms"
+    },
+    "category": "Synonyms & Antonyms"
+  },
+  {
+    "id": "syn_ant_q41",
+    "questionText": "Qual é o antónimo (oposto) de \"tudo\" (para objetos / coisas)?",
+    "options": [
+      "nada",
+      "ninguém",
+      "alguém",
+      "juntos"
+    ],
+    "correctAnswer": "nada",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "syn_ant_src_41",
+      "portuguese": "tudo ≠ nada",
+      "english": "everything ≠ nothing",
+      "notes": "Indefinite Antonyms"
+    },
+    "category": "Synonyms & Antonyms"
   }
 ]

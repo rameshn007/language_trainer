@@ -150,6 +150,18 @@ class ExerciseListScreen extends StatelessWidget {
       'path': 'assets/data/exercises/unit_past_tense_and_holidays.json',
       'icon': 'school',
     },
+    {
+      'title': 'Unit 21: Wishes, Indefinites & Connectors',
+      'subtitle': 'Esperar/desejar (+ inf vs conjuntivo), alguém/ninguém/tudo/nada, tão vs tanto, após/a seguir',
+      'path': 'assets/data/exercises/unit_wishes_indefinites_connectors.json',
+      'icon': 'chat',
+    },
+    {
+      'title': 'Unit 22: Neighborhoods, Traditions & Celebrations',
+      'subtitle': 'Passagem de Ano, passas, presépio, bairros antigos, veem/põem, boleia & expressões',
+      'path': 'assets/data/exercises/unit_traditions_and_neighborhoods.json',
+      'icon': 'home',
+    },
   ];
 
   @override
