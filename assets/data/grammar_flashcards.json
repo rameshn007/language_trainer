@@ -185,5 +185,16 @@
     "cefr_level": "A2",
     "word_type": "grammar",
     "explanation": "3rd-person plural look-alikes & idioms:\n\n• veem = they see (ver, two 'e's)\n• vêm = they come (vir, circumflex)\n• põem = they put (Elas põem a toalha.)\n• Não me apetece = I don't feel like it\n• Não vai dar = It won't work out\n• Está no bom caminho! = On the right track!"
+  },
+  {
+    "id": "G18",
+    "card_number": "#G18",
+    "category": "EXPLANATION",
+    "portuguese": "De Pergunta a Pedido no Imperativo (Tu vs. Você)",
+    "english": "Restating Polite Questions in the Imperative",
+    "pronunciation": "deh pehr-GOON-tah ah peh-DEE-doo noo eem-peh-rah-TEE-voo",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Drop 'Podes/Pode' and match the question's register:\n\n• Tu (Podes/-s) -> 3rd-person present:\n  ver -> Vê! | dizer -> Diz-me! | sentar-se -> Senta-te! | ir -> Vai! | pedir -> Pede! | ligar -> Liga!\n• Você (Pode) -> 1st-person 'eu' (-o -> -e/-a): \n  trago -> Traga-me! | ponho -> Ponha! | peço -> Peça! | ligo -> Ligue!"
   }
 ]

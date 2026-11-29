@@ -162,6 +162,12 @@ class ExerciseListScreen extends StatelessWidget {
       'path': 'assets/data/exercises/unit_traditions_and_neighborhoods.json',
       'icon': 'home',
     },
+    {
+      'title': 'Unit 23: Polite Questions to Imperative',
+      'subtitle': 'Transformar perguntas no Imperativo: tu (3.ª p. presente) vs. você (1.ª p. presente)',
+      'path': 'assets/data/exercises/unit_imperative_requests.json',
+      'icon': 'chat',
+    },
   ];
 
   @override

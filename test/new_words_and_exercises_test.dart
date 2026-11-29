@@ -1,12 +1,37 @@
 import 'dart:convert';
 import 'dart:io';
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:language_trainer/main.dart';
+import 'package:language_trainer/models/flashcard_item.dart';
 import 'package:language_trainer/models/language_item.dart';
 import 'package:language_trainer/models/question.dart';
+import 'package:language_trainer/models/verb.dart';
+import 'package:language_trainer/services/question_loader_service.dart';
+import 'package:language_trainer/services/verb_service.dart';
 import 'package:language_trainer/ui/exercise/exercise_list_screen.dart';
 import 'package:language_trainer/ui/quiz/category_selection_screen.dart';
 import 'package:language_trainer/ui/quiz/grammar_quiz_screen.dart';
 import 'package:language_trainer/ui/quiz/quiz_screen.dart';
+import 'package:language_trainer/ui/quiz/quiz_view_model.dart';
+import 'helpers/carplay_test_helpers.dart';
+
+class _EmptyVerbService extends Fake implements VerbService {
+  @override
+  Future<List<Verb>> loadVerbs() async => [];
+}
+
+class _PinnedSeenStorageService extends FakeStorageService {
+  final Set<String> pinnedSeenIds;
+  _PinnedSeenStorageService(this.pinnedSeenIds);
+
+  @override
+  Set<String> getSeenQuestionIds() => pinnedSeenIds;
+
+  @override
+  Future<void> clearSeenQuestions() async {}
+}
 
 void main() {
   group('New Words & Exercises Validation — Invariant Checks', () {
@@ -101,6 +126,138 @@ void main() {
       validateExerciseFile('assets/data/exercises/unit_traditions_and_neighborhoods.json');
     });
 
+    test('unit_imperative_requests.json adheres to exercise invariants, has spoiler-free unique sentences, and feeds Lucky quiz', () async {
+      TestWidgetsFlutterBinding.ensureInitialized();
+      const unitPath = 'assets/data/exercises/unit_imperative_requests.json';
+      validateExerciseFile(unitPath);
+
+      final List<dynamic> items = jsonDecode(File(unitPath).readAsStringSync());
+      expect(items, hasLength(18));
+
+      final answersById = {for (final q in items) q['id'] as String: q['correctAnswer'] as String};
+      expect(answersById['impreq_q1'], equals('Vê'));
+      expect(answersById['impreq_q2'], equals('Diz-me'));
+      expect(answersById['impreq_q3'], equals('Traga-me'));
+      expect(answersById['impreq_q4'], equals('Senta-te'));
+      expect(answersById['impreq_q5'], equals('Ponha'));
+      expect(answersById['impreq_q6'], equals('Vai'));
+      expect(answersById['impreq_q7'], equals('Pede'));
+      expect(answersById['impreq_q8'], equals('Liga ao Tiago e diz-lhe'));
+
+      // 1 question per distinct target sentence, spoiler-free plain English hints, compact options
+      final seenPortuguese = <String>{};
+      for (final q in items) {
+        final id = q['id'] as String;
+        final source = q['sourceItem'] as Map<String, dynamic>;
+        final pt = (source['portuguese'] as String).trim();
+        final en = (source['english'] as String).trim();
+        final answer = (q['correctAnswer'] as String).trim();
+        expect(seenPortuguese.add(pt), isTrue,
+            reason: '$id reuses target sentence "$pt" — keep one item per sentence');
+        expect(en.contains('('), isFalse,
+            reason: '$id sourceItem.english "$en" must be a plain translation without grammar rule parentheticals');
+        expect(en.contains('->'), isFalse,
+            reason: '$id sourceItem.english "$en" must not contain rule arrows');
+        expect(en.toLowerCase().contains(answer.toLowerCase()), isFalse,
+            reason: '$id sourceItem.english "$en" must not leak Portuguese answer "$answer"');
+        for (final opt in List<String>.from(q['options'])) {
+          expect(opt.length, lessThanOrEqualTo(50),
+              reason: '$id option "$opt" should stay compact for 55px buttons on 320x568');
+        }
+      }
+
+      // Behavioral check: QuizViewModel.startLuckyQuiz loads all 18 ids from unit_imperative_requests.json
+      final expectedIds = items.map((q) => q['id'] as String).toSet();
+      final otherSeenIds = <String>{};
+      for (final path in [
+        'assets/data/questions.json',
+        'assets/data/combined_questions.json',
+        'assets/data/interrogatives.json',
+        'assets/data/prepositions.json',
+      ]) {
+        final decoded = jsonDecode(File(path).readAsStringSync()) as List<dynamic>;
+        for (final entry in decoded) {
+          if (entry is Map && entry['id'] != null) {
+            otherSeenIds.add(entry['id'].toString());
+            // Interrogative & preposition engines prefix IDs
+            otherSeenIds.add('interrog_${entry['id']}');
+            otherSeenIds.add('prep_${entry['id']}');
+          }
+        }
+      }
+      for (final entity in Directory('assets/data/exercises').listSync()) {
+        if (entity is File && entity.path.endsWith('.json') && !entity.path.endsWith('unit_imperative_requests.json')) {
+          final decoded = jsonDecode(entity.readAsStringSync()) as List<dynamic>;
+          for (final entry in decoded) {
+            if (entry is Map && entry['id'] != null) {
+              otherSeenIds.add(entry['id'].toString());
+            }
+          }
+        }
+      }
+      // Interrogative/preposition engines also generate index-based IDs when JSON lacks 'id'
+      for (int i = 0; i < 500; i++) {
+        otherSeenIds.add('interrog_$i');
+        otherSeenIds.add('prep_$i');
+      }
+
+      final container = ProviderContainer(
+        overrides: [
+          storageServiceProvider.overrideWithValue(_PinnedSeenStorageService(otherSeenIds)),
+          verbServiceProvider.overrideWithValue(_EmptyVerbService()),
+        ],
+      );
+      addTearDown(container.dispose);
+
+      await container.read(quizViewModelProvider.notifier).startLuckyQuiz();
+      final luckyIds = container.read(quizViewModelProvider).questions.map((q) => q.id).toSet();
+      expect(
+        luckyIds.containsAll(expectedIds),
+        isTrue,
+        reason: 'startLuckyQuiz() must load all 18 questions from unit_imperative_requests.json (missing: ${expectedIds.difference(luckyIds)})',
+      );
+    });
+
+    testWidgets('unit_imperative_requests.json cards render cleanly at 320x568 with large text without overflow', (tester) async {
+      tester.view.physicalSize = const Size(320 * 2.0, 568 * 2.0);
+      tester.view.devicePixelRatio = 2.0;
+      addTearDown(() {
+        tester.view.resetPhysicalSize();
+        tester.view.resetDevicePixelRatio();
+      });
+
+      final rawJson = File('assets/data/exercises/unit_imperative_requests.json').readAsStringSync();
+      final questions = QuestionLoaderService().parseQuestionsJson(rawJson, const []);
+      expect(questions, hasLength(18));
+
+      final mockTts = MockTtsService();
+      for (final q in questions) {
+        await tester.pumpWidget(
+          ProviderScope(
+            child: MaterialApp(
+              home: MediaQuery(
+                data: const MediaQueryData(
+                  size: Size(320, 568),
+                  textScaler: TextScaler.linear(1.2),
+                ),
+                child: Scaffold(
+                  body: QuestionCard(
+                    question: q,
+                    onAnswer: (_) {},
+                    onNext: () {},
+                    ttsService: mockTts,
+                    isCorrect: false,
+                    wrongAnswers: const {},
+                  ),
+                ),
+              ),
+            ),
+          ),
+        );
+        expect(tester.takeException(), isNull, reason: 'Question ${q.id} overflowed on 320x568');
+      }
+    });
+
     test('grammar_rules.json adheres to exercise invariants and every category has a GrammarQuizScreen tile', () {
       validateExerciseFile('assets/data/grammar_rules.json');
       final List<dynamic> rules = jsonDecode(File('assets/data/grammar_rules.json').readAsStringSync());
@@ -123,10 +280,10 @@ void main() {
       }
     });
 
-    test('grammar_flashcards.json includes G1 through G17 with concise emoji-free explanations', () {
+    test('grammar_flashcards.json includes G1 through G18 with concise emoji-free explanations', () {
       final List<dynamic> cards = jsonDecode(File('assets/data/grammar_flashcards.json').readAsStringSync());
       final ids = cards.map((c) => c['id']).toSet();
-      for (int i = 1; i <= 17; i++) {
+      for (int i = 1; i <= 18; i++) {
         expect(ids.contains('G$i'), isTrue, reason: 'grammar_flashcards.json must contain G$i');
       }
       final emojiRegex = RegExp(r'[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]', unicode: true);
@@ -138,7 +295,7 @@ void main() {
         expect(emojiRegex.hasMatch(explanation), isFalse,
             reason: 'Card ${card['id']} explanation must not contain emoji');
       }
-      for (int i = 13; i <= 17; i++) {
+      for (int i = 13; i <= 18; i++) {
         final card = cards.firstWhere((c) => c['id'] == 'G$i');
         expect((card['explanation'] as String).length, lessThanOrEqualTo(360),
             reason: 'G$i explanation should remain concise for spoken auto-advance');
@@ -396,6 +553,7 @@ void main() {
       expect(unitPaths.contains('assets/data/exercises/unit_past_tense_and_holidays.json'), isTrue);
       expect(unitPaths.contains('assets/data/exercises/unit_wishes_indefinites_connectors.json'), isTrue);
       expect(unitPaths.contains('assets/data/exercises/unit_traditions_and_neighborhoods.json'), isTrue);
+      expect(unitPaths.contains('assets/data/exercises/unit_imperative_requests.json'), isTrue);
     });
 
     test('CategorySelectionScreen covers all categories present in questions.json', () {
@@ -462,6 +620,20 @@ void main() {
           expect(canonicalTopicCategories.contains(tc), isTrue,
               reason: 'Entry $id topic_category "$tc" should match an existing canonical category');
         }
+      }
+
+      for (int targetId = 1036; targetId <= 1043; targetId++) {
+        final entry = vocabList.firstWhere(
+          (e) => e['id'] == targetId,
+          orElse: () => null,
+        );
+        expect(entry, isNotNull, reason: 'vocabulary.json must contain imperative flashcard #$targetId');
+        final card = FlashcardItem.fromVocabJson(Map<String, dynamic>.from(entry as Map));
+        expect(card.category, equals('GRAMMAR'));
+        expect(card.english.contains('('), isFalse,
+            reason: 'Flashcard #$targetId english "${card.english}" should be spoken-friendly without grammar parentheticals');
+        expect(card.examplePt, isNotEmpty);
+        expect(card.exampleEn, isNotEmpty);
       }
     });
   });

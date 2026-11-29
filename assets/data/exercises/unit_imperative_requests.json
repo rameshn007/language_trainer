@@ -1,0 +1,344 @@
+[
+  {
+    "id": "impreq_q1",
+    "questionText": "Podes ver o endereço do restaurante? -> ____ o endereço do restaurante.",
+    "options": [
+      "Vê",
+      "Veja",
+      "Vês",
+      "Vejo"
+    ],
+    "correctAnswer": "Vê",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_1",
+      "portuguese": "Vê o endereço do restaurante.",
+      "english": "Check the restaurant's address.",
+      "notes": "Item d: Podes ver...? (tu informal) -> 3.ª pessoa presente: ele vê -> Vê!"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q2",
+    "questionText": "Dizes-me onde fica o restaurante? -> ____ onde fica o restaurante.",
+    "options": [
+      "Diz-me",
+      "Diga-me",
+      "Dizes-me",
+      "Me diz"
+    ],
+    "correctAnswer": "Diz-me",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_2",
+      "portuguese": "Diz-me onde fica o restaurante.",
+      "english": "Tell me where the restaurant is.",
+      "notes": "Item e: Dizes-me...? (tu informal) -> 3.ª pessoa presente: ele diz + -me -> Diz-me!"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q3",
+    "questionText": "Pode trazer-me outra cerveja? -> ____ outra cerveja.",
+    "options": [
+      "Traga-me",
+      "Traz-me",
+      "Trago-me",
+      "Trazes-me"
+    ],
+    "correctAnswer": "Traga-me",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_3",
+      "portuguese": "Traga-me outra cerveja.",
+      "english": "Bring me another beer.",
+      "notes": "Item f: Pode trazer-me...? (você formal) -> 1.ª pessoa presente: eu trago (-o -> -a) -> Traga-me!"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q4",
+    "questionText": "Sentas-te ao meu lado? -> ____ ao meu lado.",
+    "options": [
+      "Senta-te",
+      "Sente-se",
+      "Senta-se",
+      "Sentas-te"
+    ],
+    "correctAnswer": "Senta-te",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_4",
+      "portuguese": "Senta-te ao meu lado.",
+      "english": "Sit next to me.",
+      "notes": "Item g: Sentas-te...? (tu informal) -> 3.ª pessoa presente: ele senta + -te -> Senta-te!"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q5",
+    "questionText": "Pode pôr um pouco mais de molho, por favor? -> ____ um pouco mais de molho, por favor.",
+    "options": [
+      "Ponha",
+      "Põe",
+      "Ponho",
+      "Pões"
+    ],
+    "correctAnswer": "Ponha",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_5",
+      "portuguese": "Ponha um pouco mais de molho, por favor.",
+      "english": "Put a little more sauce, please.",
+      "notes": "Item h: Pode pôr...? (você formal) -> 1.ª pessoa presente: eu ponho (-o -> -a) -> Ponha!"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q6",
+    "questionText": "Podes ir por esta rua, por favor? -> ____ por esta rua, por favor.",
+    "options": [
+      "Vai",
+      "Vá",
+      "Vais",
+      "Vou"
+    ],
+    "correctAnswer": "Vai",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_6",
+      "portuguese": "Vai por esta rua, por favor.",
+      "english": "Go down this street, please.",
+      "notes": "Item i: Podes ir...? (tu informal) -> 3.ª pessoa presente: ele vai -> Vai!"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q7",
+    "questionText": "Pedes as bebidas ao empregado? -> ____ as bebidas ao empregado.",
+    "options": [
+      "Pede",
+      "Peça",
+      "Pedes",
+      "Peço"
+    ],
+    "correctAnswer": "Pede",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_7",
+      "portuguese": "Pede as bebidas ao empregado.",
+      "english": "Order the drinks from the waiter.",
+      "notes": "Item j: Pedes...? (tu informal) -> 3.ª pessoa presente: ele pede -> Pede!"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q8",
+    "questionText": "Ligas ao Tiago e dizes-lhe que chegamos atrasados? -> ____ que chegamos atrasados.",
+    "options": [
+      "Liga ao Tiago e diz-lhe",
+      "Ligue ao Tiago e diga-lhe",
+      "Liga ao Tiago e diga-lhe",
+      "Ligas ao Tiago e diz-lhe"
+    ],
+    "correctAnswer": "Liga ao Tiago e diz-lhe",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_8",
+      "portuguese": "Liga ao Tiago e diz-lhe que chegamos atrasados.",
+      "english": "Call Tiago and tell him we are arriving late.",
+      "notes": "Item k: Ligas... e dizes-lhe...? (tu informal) -> 3.ª pessoa presente: ele liga + ele diz-lhe"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q9",
+    "questionText": "Pode ver se há uma mesa livre na esplanada? -> ____ se há uma mesa livre na esplanada.",
+    "options": [
+      "Veja",
+      "Vê",
+      "Vejo",
+      "Vês"
+    ],
+    "correctAnswer": "Veja",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_9",
+      "portuguese": "Veja se há uma mesa livre na esplanada.",
+      "english": "See if there is a free table on the terrace.",
+      "notes": "Contraste formal de ver (Pode -> você): eu vejo (-o -> -a) -> Veja"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q10",
+    "questionText": "Pode dizer-me qual é o prato do dia? -> ____ qual é o prato do dia.",
+    "options": [
+      "Diga-me",
+      "Diz-me",
+      "Digo-me",
+      "Dizes-me"
+    ],
+    "correctAnswer": "Diga-me",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_10",
+      "portuguese": "Diga-me qual é o prato do dia.",
+      "english": "Tell me what the dish of the day is.",
+      "notes": "Contraste formal de dizer (Pode -> você): eu digo (-o -> -a) + -me -> Diga-me"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q11",
+    "questionText": "Podes trazer-me um copo de água fresca? -> ____ um copo de água fresca.",
+    "options": [
+      "Traz-me",
+      "Traga-me",
+      "Trazes-me",
+      "Trago-me"
+    ],
+    "correctAnswer": "Traz-me",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_11",
+      "portuguese": "Traz-me um copo de água fresca.",
+      "english": "Bring me a glass of cold water.",
+      "notes": "Contraste informal de trazer (Podes -> tu): 3.ª p. presente ele traz + -me -> Traz-me"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q12",
+    "questionText": "Pode sentar-se aqui perto da janela, por favor? -> ____ aqui perto da janela, por favor.",
+    "options": [
+      "Sente-se",
+      "Senta-te",
+      "Senta-se",
+      "Sento-me"
+    ],
+    "correctAnswer": "Sente-se",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_12",
+      "portuguese": "Sente-se aqui perto da janela, por favor.",
+      "english": "Have a seat here near the window, please.",
+      "notes": "Contraste formal de sentar-se (Pode -> você): eu sento (-o -> -e) + -se -> Sente-se"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q13",
+    "questionText": "Podes pôr os guardanapos na mesa? -> ____ os guardanapos na mesa.",
+    "options": [
+      "Põe",
+      "Ponha",
+      "Pões",
+      "Ponho"
+    ],
+    "correctAnswer": "Põe",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_13",
+      "portuguese": "Põe os guardanapos na mesa.",
+      "english": "Put the napkins on the table.",
+      "notes": "Contraste informal de pôr (Podes -> tu): 3.ª p. presente ele põe -> Põe"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q14",
+    "questionText": "Pode ir sempre em frente até à praça? -> ____ sempre em frente até à praça.",
+    "options": [
+      "Vá",
+      "Vai",
+      "Vou",
+      "Vais"
+    ],
+    "correctAnswer": "Vá",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_14",
+      "portuguese": "Vá sempre em frente até à praça.",
+      "english": "Go straight ahead up to the square.",
+      "notes": "Contraste formal de ir (Pode -> você): forma irregular Vá (vs. tu: Vai)"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q15",
+    "questionText": "Pode pedir a conta ao empregado, por favor? -> ____ a conta ao empregado, por favor.",
+    "options": [
+      "Peça",
+      "Pede",
+      "Peço",
+      "Pedes"
+    ],
+    "correctAnswer": "Peça",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_15",
+      "portuguese": "Peça a conta ao empregado, por favor.",
+      "english": "Ask the waiter for the bill, please.",
+      "notes": "Contraste formal de pedir (Pode -> você): eu peço (-o -> -a) -> Peça"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q16",
+    "questionText": "Pode ligar ao cliente e dizer-lhe que a encomenda chegou? -> ____ que a encomenda chegou.",
+    "options": [
+      "Ligue ao cliente e diga-lhe",
+      "Liga ao cliente e diz-lhe",
+      "Ligue ao cliente e diz-lhe",
+      "Ligo ao cliente e digo-lhe"
+    ],
+    "correctAnswer": "Ligue ao cliente e diga-lhe",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "impreq_src_16",
+      "portuguese": "Ligue ao cliente e diga-lhe que a encomenda chegou.",
+      "english": "Call the client and tell him the order arrived.",
+      "notes": "Contraste formal de ligar + dizer (Pode -> você): eu ligo (-gar -> -gue) -> Ligue; eu digo -> diga-lhe"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q17",
+    "questionText": "Reescreva no Imperativo: \"Pode passar-me o sal, por favor?\"",
+    "options": [
+      "Passe-me o sal, por favor.",
+      "Passa-me o sal, por favor.",
+      "Passo-me o sal, por favor.",
+      "Me passe o sal, por favor."
+    ],
+    "correctAnswer": "Passe-me o sal, por favor.",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "impreq_src_17",
+      "portuguese": "Passe-me o sal, por favor.",
+      "english": "Pass me the salt, please.",
+      "notes": "Formal (Pode -> você): verbo em -ar (eu passo -> passe) + ênclise -me"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  },
+  {
+    "id": "impreq_q18",
+    "questionText": "Ao passar \"Podes...\" vs. \"Pode...\" para o Imperativo, que pessoa do presente serve de base?",
+    "options": [
+      "Podes -> 3.ª pessoa; Pode -> 1.ª pessoa",
+      "Podes -> 1.ª pessoa; Pode -> 3.ª pessoa",
+      "Podes -> 2.ª pessoa; Pode -> infinitivo",
+      "Ambos usam a 3.ª pessoa do presente"
+    ],
+    "correctAnswer": "Podes -> 3.ª pessoa; Pode -> 1.ª pessoa",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "impreq_src_18",
+      "portuguese": "Podes ver? Vê! Pode trazer? Traga!",
+      "english": "Which present-tense person forms each imperative?",
+      "notes": "Regra: informal (tu) = 3.ª p. presente; formal (você) = 1.ª p. presente (-o -> -e/-a)"
+    },
+    "category": "Imperative Requests: Tu vs. Você"
+  }
+]
