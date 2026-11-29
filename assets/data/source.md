@@ -2606,3 +2606,107 @@
 | Não te esqueças dos talheres | Don't forget the cutlery | Food & Drink |
 | Nós festejámos o Natal com toda a família | We celebrated Christmas with the whole family | Family |
 | O jogo acabou com dois golos | The match finished with two goals | Hobbies & Leisure |
+
+# Inbox Ingested Items — Wishes, Indefinites, Traditions & Neighborhoods
+
+| Portugues | English | Notes |
+| :--- | :--- | :--- |
+| eu desejo que | I wish that (+ subjunctive) | Grammar / Verb |
+| conseguimos | we managed / we got it | Grammar / Verb |
+| Achas que...? | Do you think that...? | Intro / Basics |
+| tão + adjetivo ou advérbio | so + adjective or adverb | Grammar / Comparative |
+| verbo + tanto (invariável) | verb + so much (invariable) | Grammar / Comparative |
+| Ela fala tanto! | She speaks so much! | Grammar / Comparative |
+| Não me apetece | I don't feel like it | Intro / Basics |
+| Não vai dar | It's not going to work out / I can't make it | Intro / Basics |
+| elas põem | they put (feminine) | Grammar / Verb |
+| ele convida | he/she invites | Family |
+| Espero chegar a tempo | I hope to arrive on time | Travel & Directions |
+| Eu espero | I hope / I wait | Grammar / Verb |
+| Boas férias! | Have a nice holiday! | Intro / Greeting |
+| surpreendem-se | they are surprised | Grammar / Verb |
+| eles encontram | they find / they meet | Grammar / Verb |
+| ele responde | he/she responds | Grammar / Verb |
+| eles cumprimentam | they greet | Intro / Greeting |
+| eles existem | they exist | Grammar / Verb |
+| ruas estreitas e coloridas | narrow and colorful streets | Travel & Directions |
+| bairros antigos | old neighborhoods | Travel & Directions |
+| os edifícios / os prédios | buildings / apartment blocks (synonyms) | Travel & Directions |
+| as touradas | bullfights | Hobbies & Leisure |
+| as doze badaladas | the twelve midnight chimes | Time / Duration |
+| evitar mal-entendidos | to avoid misunderstandings | Office & Work |
+| Está no bom caminho! | You are on the right track! | Intro / Basics |
+| os conhecimentos | knowledge / skills | Office & Work |
+| Prova! | Taste it! / Try it! (tu informal) | Food & Drink |
+| Oiça! | Listen! (você formal imperative of ouvir) | Grammar / Verb |
+| Tenha! | Have! (você formal imperative of ter) | Grammar / Verb |
+| Saia! | Go out! / Leave! (você formal imperative of sair) | Grammar / Verb |
+| Vem buscar-me a casa | Come pick me up at home | Travel & Directions |
+| Vê o endereço | Check the address (tu informal) | Travel & Directions |
+| o endereço / a morada | address (synonyms) | Travel & Directions |
+| eles desfilam | they parade / march | Hobbies & Leisure |
+| ao longo de | along / throughout | Travel & Directions |
+| Eu desejo que tenhas um Feliz Natal | I wish that you have a Merry Christmas | Family - Expanded |
+| Qual é o teu maior desejo para o Ano Novo? | What is your biggest wish for the New Year? | Family - Expanded |
+| Nós passamos sempre a Passagem de Ano juntos | We always spend New Year's Eve together | Family - Expanded |
+| Já está muito escuro lá fora | It is already very dark outside | Time - Expanded |
+| O chefe ficou furioso com o atraso | The boss got furious about the delay | Office & Work - Expanded |
+| Não fiques zangado nem furioso comigo | Don't get angry or furious with me | Family - Expanded |
+| Finalmente conseguimos marcar uma mesa! | Finally we managed to book a table! | Food & Drink - Expanded |
+| Não conseguimos encontrar estacionamento no centro | We didn't manage to find parking in the center | Travel & Directions - Expanded |
+| O que me aconselhas a fazer agora? | What do you advise me to do now? | Intro - Expanded |
+| O médico aconselha a evitar o stress | The doctor advises avoiding stress | Body & Health - Expanded |
+| Vou pesquisar o endereço na internet | I am going to search for the address on the internet | Everyday Items - Expanded |
+| Já pesquisaste os horários do comboio? | Have you searched for the train schedules yet? | Travel & Directions - Expanded |
+| Vamos assar castanhas e batatas no forno | We are going to roast chestnuts and potatoes in the oven | Food & Drink - Expanded |
+| Aquele rapaz trabalha na pastelaria do bairro | That teenage boy works at the neighborhood pastry shop | Family - Expanded |
+| O frigorífico está completamente vazio hoje | The fridge is completely empty today | Household Items - Expanded |
+| Podes ligar-me a qualquer hora | You can call me at any hour | Time - Expanded |
+| Qualquer autocarro vai para a estação | Any bus goes to the station | Travel & Directions - Expanded |
+| Sempre que vou a Lisboa, passeio em Alfama | Whenever I go to Lisbon, I stroll in Alfama | Travel & Directions - Expanded |
+| Sempre que chove, o trânsito fica lento | Whenever it rains, traffic gets slow | Travel & Directions - Expanded |
+| Há alguém na sala de reuniões? | Is there anyone in the meeting room? | Office & Work - Expanded |
+| Não está cá ninguém neste momento | Nobody is here right now | Grammar / Pronoun - Expanded |
+| Já preparaste tudo para o casamento? | Have you already prepared everything for the wedding? | Family - Expanded |
+| Não preciso de nada do supermercado, obrigado | I don't need anything from the supermarket, thank you | Food & Drink - Expanded |
+| Achas que vai chover logo à noite? | Do you think it is going to rain tonight? | Intro - Expanded |
+| Achas que ele consegue chegar antes do jantar? | Do you think he can arrive before dinner? | Time - Expanded |
+| Este quarto está tão escuro! | This bedroom is so dark! | House & Rooms - Expanded |
+| As ruas deste bairro são tão estreitas! | The streets of this neighborhood are so narrow! | Travel & Directions - Expanded |
+| Porque é que ele trabalha tanto aos sábados? | Why does he work so much on Saturdays? | Office & Work - Expanded |
+| Primeiro jantamos e a seguir vemos o fogo de artifício | First we have dinner and afterwards we watch the fireworks | Hobbies & Leisure - Expanded |
+| O que vais fazer a seguir à aula? | What are you going to do right after class? | Time - Expanded |
+| Após as doze badaladas, todos brindam | After the twelve chimes, everyone toasts | Family - Expanded |
+| Após a reunião, envio-te o relatório | After the meeting, I will send you the report | Office & Work - Expanded |
+| Não me apetece cozinhar hoje à noite | I don't feel like cooking tonight | Food & Drink - Expanded |
+| Apetece-te beber um chá quente? | Do you feel like drinking a hot tea? | Food & Drink - Expanded |
+| Hoje não vai dar para ir ao ginásio | Today it's not going to work out to go to the gym | Hobbies & Leisure - Expanded |
+| Infelizmente amanhã não vai dar, estou de serviço | Unfortunately tomorrow won't work for me, I am on duty | Office & Work - Expanded |
+| Fomos a um casamento muito bonito no sábado | We went to a very lovely wedding on Saturday | Family - Expanded |
+| Elas põem a toalha branca na mesa de Natal | They put the white tablecloth on the Christmas table | Household Items - Expanded |
+| As crianças montam o presépio na sala | The children set up the nativity scene in the living room | Family - Expanded |
+| Elas põem sempre os pratos e os copos na mesa | They always put the plates and glasses on the table | Household Items - Expanded |
+| Estou a esperar por ti à porta do teatro | I am waiting for you at the theater door | Travel & Directions - Expanded |
+| Espero que chegues bem a casa! | I hope that you arrive home safely! | Travel & Directions - Expanded |
+| Espero poder visitar os meus primos em breve | I hope to be able to visit my cousins soon | Family - Expanded |
+| O fogo de artifício no porto foi lindo, não é? | The fireworks at the harbor were beautiful, weren't they? | Hobbies & Leisure - Expanded |
+| Os turistas surpreendem-se com as ruas coloridas | Tourists are surprised by the colorful streets | Travel & Directions - Expanded |
+| Os amigos encontram-se no café da esquina | The friends meet at the corner café | Hobbies & Leisure - Expanded |
+| Ele nunca responde às mensagens a tempo | He never responds to messages on time | Everyday Items - Expanded |
+| Os vizinhos cumprimentam-se sempre de manhã | The neighbors always greet each other in the morning | Family - Expanded |
+| Da janela eles veem os barcos no rio | From the window they see the boats on the river | Travel & Directions - Expanded |
+| Existem muitos edifícios históricos nesta cidade | Many historic buildings exist in this city | Travel & Directions - Expanded |
+| Não existem prédios altos nos bairros antigos | Tall apartment buildings do not exist in the old neighborhoods | Travel & Directions - Expanded |
+| À meia-noite comemos doze passas e pedimos doze desejos | At midnight we eat twelve raisins and make twelve wishes | Food & Drink - Expanded |
+| Enquanto esperas, prova este bolo caseiro | While you wait, taste this homemade cake | Food & Drink - Expanded |
+| Conversámos muito enquanto caminhávamos ao longo da praia | We talked a lot while walking along the beach | Hobbies & Leisure - Expanded |
+| A farmácia fica entre o banco e a padaria | The pharmacy is between the bank and the bakery | Travel & Directions - Expanded |
+| É melhor falar claramente para evitar mal-entendidos | It is better to speak clearly to avoid misunderstandings | Office & Work - Expanded |
+| Continua a estudar assim, estás no bom caminho! | Keep studying like that, you are on the right track! | Intro - Expanded |
+| Ela tem muitos conhecimentos de história portuguesa | She has great knowledge of Portuguese history | Culture - Expanded |
+| Oiça com atenção as instruções do professor, por favor | Listen carefully to the teacher's instructions, please | Grammar / Verb - Expanded |
+| Tenha uma ótima viagem e boas férias! | Have a great trip and happy holidays! | Greeting - Expanded |
+| Saia na segunda paragem depois da rotunda | Get off at the second stop after the roundabout | Travel & Directions - Expanded |
+| Podes dar-me boleia até à estação de comboios? | Can you give me a ride to the train station? | Travel & Directions - Expanded |
+| Qual é a tua nova morada em Lisboa? | What is your new home address in Lisbon? | Travel & Directions - Expanded |
+| As marchas populares desfilam ao longo da avenida | The folk parades march along the avenue | Culture - Expanded |

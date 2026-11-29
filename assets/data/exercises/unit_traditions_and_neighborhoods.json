@@ -1,0 +1,382 @@
+[
+  {
+    "id": "trad_neigh_q1",
+    "questionText": "Na Passagem de Ano em Portugal, o que se come à meia-noite durante as doze badaladas?",
+    "options": [
+      "doze passas",
+      "doze toalhas",
+      "doze touradas",
+      "doze moradas"
+    ],
+    "correctAnswer": "doze passas",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_1",
+      "portuguese": "À meia-noite comemos doze passas nas doze badaladas.",
+      "english": "At midnight we eat twelve raisins during the twelve chimes.",
+      "notes": "Tradições de Passagem de Ano"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q2",
+    "questionText": "Depois das doze badaladas na Passagem de Ano, muitas pessoas veem no céu:",
+    "options": [
+      "o fogo de artifício",
+      "o presépio",
+      "o mal-entendido",
+      "o guardanapo"
+    ],
+    "correctAnswer": "o fogo de artifício",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_2",
+      "portuguese": "o fogo de artifício",
+      "english": "the fireworks",
+      "notes": "Celebrações"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q3",
+    "questionText": "Que decoração tradicional com o Menino Jesus as famílias montam no Natal?",
+    "options": [
+      "o presépio",
+      "o prédio",
+      "o endereço",
+      "o pontapé"
+    ],
+    "correctAnswer": "o presépio",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_3",
+      "portuguese": "o presépio",
+      "english": "the nativity scene",
+      "notes": "Tradições de Natal"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q4",
+    "questionText": "Complete com a forma correta do verbo pôr: \"Antes da Consoada, elas ____ a toalha branca na mesa.\"",
+    "options": [
+      "põem",
+      "põe",
+      "ponho",
+      "veem"
+    ],
+    "correctAnswer": "põem",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "trad_neigh_src_4",
+      "portuguese": "Elas põem a toalha na mesa.",
+      "english": "They put the tablecloth on the table.",
+      "notes": "Verbo irregular pôr (elas põem)"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q5",
+    "questionText": "Complete distinguindo \"ver\" (dois 'e') de \"vir\": \"Da varanda, os turistas ____ os barcos no rio.\"",
+    "options": [
+      "veem",
+      "vêm",
+      "põem",
+      "vimos"
+    ],
+    "correctAnswer": "veem",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "trad_neigh_src_5",
+      "portuguese": "Eles veem os barcos no rio.",
+      "english": "They see the boats on the river. (two e's = see)",
+      "notes": "Verbo ver (veem) vs. vir (vêm)"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q6",
+    "questionText": "Como são tipicamente as ruas nos bairros antigos de Lisboa ou do Porto?",
+    "options": [
+      "estreitas e coloridas",
+      "vazias e furiosas",
+      "escuras e zangadas",
+      "rápidas e complicadas"
+    ],
+    "correctAnswer": "estreitas e coloridas",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_6",
+      "portuguese": "Nos bairros antigos, as ruas são estreitas e coloridas.",
+      "english": "In the old neighborhoods, the streets are narrow and colorful.",
+      "notes": "Cidade e bairros antigos"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q7",
+    "questionText": "Complete com o verbo e a locução corretos: \"Nas festas populares, os grupos ____ ____ da avenida.\"",
+    "options": [
+      "desfilam ao longo",
+      "pesquisam através",
+      "evitam enquanto",
+      "assam depois"
+    ],
+    "correctAnswer": "desfilam ao longo",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_7",
+      "portuguese": "Os grupos desfilam ao longo da avenida.",
+      "english": "The groups parade along the avenue.",
+      "notes": "desfilar + ao longo de"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q8",
+    "questionText": "Qual frase usa corretamente o verbo \"existir\" (\"they exist\", NÃO \"they exit\")?",
+    "options": [
+      "Existem muitos edifícios históricos neste bairro.",
+      "Saem muitos edifícios históricos neste bairro.",
+      "Empurram muitos edifícios históricos neste bairro.",
+      "Respondem muitos edifícios históricos neste bairro."
+    ],
+    "correctAnswer": "Existem muitos edifícios históricos neste bairro.",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_8",
+      "portuguese": "Existem muitos edifícios históricos.",
+      "english": "Many historic buildings exist.",
+      "notes": "Falso amigo: existir = to exist (sair = to exit)"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q9",
+    "questionText": "Complete: \"Os estrangeiros ____ quando os vizinhos os ____ com tanta simpatia.\"",
+    "options": [
+      "surpreendem-se / cumprimentam",
+      "zangam-se / evitam",
+      "desfilam / assam",
+      "recusam / empurram"
+    ],
+    "correctAnswer": "surpreendem-se / cumprimentam",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_9",
+      "portuguese": "Os estrangeiros surpreendem-se quando os vizinhos os cumprimentam.",
+      "english": "Foreigners are surprised when the neighbors greet them.",
+      "notes": "surpreender-se & cumprimentar"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q10",
+    "questionText": "Porque é importante explicar tudo com clareza no trabalho?",
+    "options": [
+      "Para evitar mal-entendidos.",
+      "Para marcar um pontapé de canto.",
+      "Para montar o presépio.",
+      "Para dar boleia ao prédio."
+    ],
+    "correctAnswer": "Para evitar mal-entendidos.",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_10",
+      "portuguese": "evitar mal-entendidos",
+      "english": "to avoid misunderstandings",
+      "notes": "Comunicação"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q11",
+    "questionText": "Quando alguém está a progredir muito bem no português, o professor diz:",
+    "options": [
+      "Está no bom caminho!",
+      "Não vai dar!",
+      "Não me apetece!",
+      "Temos muita pena!"
+    ],
+    "correctAnswer": "Está no bom caminho!",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_11",
+      "portuguese": "Está no bom caminho!",
+      "english": "You are on the right track!",
+      "notes": "Expressão de incentivo"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q12",
+    "questionText": "Se o teu carro está na oficina e pedes transporte a um amigo (\"a ride / lift\"), pedes:",
+    "options": [
+      "uma boleia",
+      "uma tourada",
+      "uma badalada",
+      "uma toalha"
+    ],
+    "correctAnswer": "uma boleia",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_12",
+      "portuguese": "Podes dar-me boleia?",
+      "english": "Can you give me a ride?",
+      "notes": "Transportes do dia a dia"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q13",
+    "questionText": "Como pedes a um amigo para te ir apanhar a casa de carro (\"Come pick me up at home\")?",
+    "options": [
+      "Vem buscar-me a casa!",
+      "Vai levar-me da morada!",
+      "Saia buscar-me ao prédio!",
+      "Evita buscar-me a casa!"
+    ],
+    "correctAnswer": "Vem buscar-me a casa!",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_13",
+      "portuguese": "Vem buscar-me a casa.",
+      "english": "Come pick me up at home.",
+      "notes": "vir buscar alguém"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q14",
+    "questionText": "Antes de conduzir até casa de um amigo, o que fazes na internet? \"Vou ____ o endereço / a morada.\"",
+    "options": [
+      "pesquisar",
+      "assar",
+      "desfilar",
+      "festejar"
+    ],
+    "correctAnswer": "pesquisar",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "trad_neigh_src_14",
+      "portuguese": "Vou pesquisar o endereço na internet.",
+      "english": "I am going to look up the address online.",
+      "notes": "pesquisar + endereço/morada"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q15",
+    "questionText": "Complete com o verbo adequado (\"to advise\"): \"O guia ____ os turistas a visitarem o centro histórico a pé.\"",
+    "options": [
+      "aconselha",
+      "assa",
+      "desfila",
+      "existe"
+    ],
+    "correctAnswer": "aconselha",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "trad_neigh_src_15",
+      "portuguese": "O guia aconselha os turistas.",
+      "english": "The guide advises the tourists.",
+      "notes": "aconselhar alguém a + infinitivo"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q16",
+    "questionText": "Complete com \"we managed / we got it\": \"Procurámos muito e finalmente ____ bilhetes para o concerto!\"",
+    "options": [
+      "conseguimos",
+      "desfilamos",
+      "cumprimentamos",
+      "existimos"
+    ],
+    "correctAnswer": "conseguimos",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "trad_neigh_src_16",
+      "portuguese": "Finalmente conseguimos bilhetes!",
+      "english": "Finally we managed to get tickets!",
+      "notes": "Verbo conseguir (nós conseguimos)"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q17",
+    "questionText": "No futebol, quando o guarda-redes repõe a bola em jogo desde a pequena área, é um:",
+    "options": [
+      "pontapé de baliza",
+      "pontapé de canto",
+      "fogo de artifício",
+      "mal-entendido"
+    ],
+    "correctAnswer": "pontapé de baliza",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_17",
+      "portuguese": "pontapé de baliza",
+      "english": "goal kick",
+      "notes": "Futebol (baliza vs. canto)"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q18",
+    "questionText": "No futebol, se a bola bate no ferro vertical da baliza (masculino: o poste), dizemos:",
+    "options": [
+      "bola no poste",
+      "bola na toalha",
+      "bola na morada",
+      "bola na passa"
+    ],
+    "correctAnswer": "bola no poste",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "trad_neigh_src_18",
+      "portuguese": "bola no poste / bola na trave",
+      "english": "ball hits the goalpost / crossbar",
+      "notes": "Futebol (no poste / na trave)"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q19",
+    "questionText": "Complete: \"Ler livros e viajar aumenta muito os nossos ____.\"",
+    "options": [
+      "conhecimentos",
+      "mal-entendidos",
+      "presépios",
+      "prédios"
+    ],
+    "correctAnswer": "conhecimentos",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "trad_neigh_src_19",
+      "portuguese": "aumentar os nossos conhecimentos",
+      "english": "to increase our knowledge",
+      "notes": "os conhecimentos"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  },
+  {
+    "id": "trad_neigh_q20",
+    "questionText": "Complete: \"O rapaz envia uma mensagem, mas o amigo não ____ logo.\"",
+    "options": [
+      "responde",
+      "desfila",
+      "assa",
+      "existe"
+    ],
+    "correctAnswer": "responde",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "trad_neigh_src_20",
+      "portuguese": "O amigo não responde logo.",
+      "english": "The friend does not respond right away.",
+      "notes": "Verbo responder (ele responde)"
+    },
+    "category": "Neighborhoods, Traditions & Celebrations"
+  }
+]

@@ -353,6 +353,18 @@ class QuizViewModel extends Notifier<QuizState> {
           items,
         ),
       );
+      exercisePool.addAll(
+        await _loader.loadQuestions(
+          'assets/data/exercises/unit_wishes_indefinites_connectors.json',
+          items,
+        ),
+      );
+      exercisePool.addAll(
+        await _loader.loadQuestions(
+          'assets/data/exercises/unit_traditions_and_neighborhoods.json',
+          items,
+        ),
+      );
       interrogPool.addAll(
         await _engine.generateInterrogativeQuiz(
           count: poolSize,
@@ -442,6 +454,9 @@ class QuizViewModel extends Notifier<QuizState> {
       'gender_plural',
       'irregular_present',
       'irregular_past',
+      'subjunctive_and_wishes',
+      'intensifiers',
+      'indefinites',
     ];
     return grammarCategories.contains(category);
   }

@@ -71,7 +71,32 @@ class GrammarQuizScreen extends ConsumerWidget {
       filter: 'irregular_past',
       color: Colors.indigo,
     ),
+    _GrammarCategory(
+      label: 'Wishes &\nSubjunctive',
+      subtitle: 'Esperar / desejar',
+      icon: Icons.auto_awesome,
+      filter: 'subjunctive_and_wishes',
+      color: Colors.cyan,
+    ),
+    _GrammarCategory(
+      label: 'Intensifiers &\nConnectors',
+      subtitle: 'Tão, tanto, após...',
+      icon: Icons.tune,
+      filter: 'intensifiers',
+      color: Colors.deepOrange,
+    ),
+    _GrammarCategory(
+      label: 'Indefinites',
+      subtitle: 'Alguém, tudo, nada...',
+      icon: Icons.group_work_outlined,
+      filter: 'indefinites',
+      color: Colors.brown,
+    ),
   ];
+
+  @visibleForTesting
+  static List<String> get categoryFilters =>
+      _categories.map((c) => c.filter).whereType<String>().toList();
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {

@@ -129,6 +129,61 @@
     "pronunciation": "maysh see-NOH-nee-moosh",
     "cefr_level": "A2",
     "word_type": "grammar",
-    "explanation": "Additional synonyms (=) & antonyms (≠):\n\n• começar = iniciar (start) ≠ acabar / terminar\n• escutar = ouvir (listen/hear)\n• bonito = lindo (pretty/beautiful)\n• fácil = simples ≠ difícil = complicado\n• abrir ≠ fechar (open ≠ close)\n• ligar ≠ desligar / acender ≠ apagar\n• cheio ≠ vazio (full ≠ empty)\n• quente ≠ frio (hot ≠ cold)\n• cedo ≠ tarde (early ≠ late)\n• perto ≠ longe (near ≠ far)\n• lembrar-se ≠ esquecer-se (remember ≠ forget)"
+    "explanation": "Additional synonyms (=) & antonyms (≠):\n\n• começar = iniciar (start) ≠ acabar / terminar\n• escutar = ouvir (listen/hear)\n• bonito = lindo (pretty/beautiful)\n• fácil = simples ≠ difícil = complicado\n• abrir ≠ fechar (open ≠ close)\n• ligar ≠ desligar / acender ≠ apagar\n• cheio ≠ vazio (full ≠ empty)\n• quente ≠ frio (hot ≠ cold)\n• cedo ≠ tarde (early ≠ late)\n• perto ≠ longe (near ≠ far)\n• lembrar-se ≠ esquecer-se (remember ≠ forget)\n• furioso = zangado (angry) | edifício = prédio (building) | endereço = morada (address)"
+  },
+  {
+    "id": "G13",
+    "card_number": "#G13",
+    "category": "EXPLANATION",
+    "portuguese": "Esperar & Desejar: Infinitivo vs. Conjuntivo",
+    "english": "Hoping, Waiting & Wishing",
+    "pronunciation": "esh-peh-RAHR ee deh-zeh-ZHAHR",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Choosing the right form with esperar and desejar:\n\n• Same subject -> Infinitive: Espero chegar a tempo.\n• Wait for -> esperar por: Espero por ti.\n• Different subject -> que + Subjunctive: Espero que chegue. Eu desejo que tenhas boas férias!\n• Noun wish -> Desejo-te Feliz Natal!"
+  },
+  {
+    "id": "G14",
+    "card_number": "#G14",
+    "category": "EXPLANATION",
+    "portuguese": "Indefinidos: Alguém, Ninguém, Tudo, Nada, Qualquer",
+    "english": "Indefinite Pronouns (People vs. Things)",
+    "pronunciation": "een-deh-fee-NEE-doosh",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Match indefinites to people vs. non-noun things:\n\n• People: alguém (someone) ≠ ninguém (no one)\n• Things: tudo (everything) ≠ nada (nothing)\n• Use double negation after verbs: Não está cá ninguém. Não quero nada.\n• qualquer = any (invariable for gender) | sempre que = whenever"
+  },
+  {
+    "id": "G15",
+    "card_number": "#G15",
+    "category": "EXPLANATION",
+    "portuguese": "Tão vs. Tanto & Conectores de Tempo",
+    "english": "Intensifiers & Sequencing (Depois, A seguir, Após)",
+    "pronunciation": "towng vehr-soosh TAHN-too",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Intensifiers & time connectors:\n\n• tão + adjective/adverb: tão escuro, tão estreitas\n• verb + tanto (invariable): Ela fala tanto!\n• tanto/a/os/as + noun: tantas passas\n• depois (informal) | a seguir (next) | após (formal after)\n• enquanto (while) | ao longo de (along) | entre (between)"
+  },
+  {
+    "id": "G16",
+    "card_number": "#G16",
+    "category": "EXPLANATION",
+    "portuguese": "Imperativo: Tu (Informal) vs. Você (Formal)",
+    "english": "Commands & Polite Instructions",
+    "pronunciation": "eem-peh-rah-TEE-voo",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Key Tu (informal) vs. Você (formal, from 'eu') imperatives:\n\n• ouvir: Ouve! -> Oiça!\n• ter: Tem! -> Tenha! (Tenha boas férias!)\n• sair: Sai! -> Saia!\n• vir: Vem! (Vem buscar-me a casa!) -> Venha!\n• ver: Vê! (Vê o endereço!) -> Veja!\n• provar: Prova! -> Prove!"
+  },
+  {
+    "id": "G17",
+    "card_number": "#G17",
+    "category": "EXPLANATION",
+    "portuguese": "Verbos Veem / Vêm / Põem & Expressões Úteis",
+    "english": "Look-Alike Plurals & Everyday Idioms",
+    "pronunciation": "VAY-ayng ee POYNG",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "3rd-person plural look-alikes & idioms:\n\n• veem = they see (ver, two 'e's)\n• vêm = they come (vir, circumflex)\n• põem = they put (Elas põem a toalha.)\n• Não me apetece = I don't feel like it\n• Não vai dar = It won't work out\n• Está no bom caminho! = On the right track!"
   }
 ]

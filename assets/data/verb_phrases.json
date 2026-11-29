@@ -933,5 +933,85 @@
     "verb": "ganhar",
     "portuguese": "Ganhámos o jogo com um golo no final.",
     "english": "We won the match with a goal at the end."
+  },
+  {
+    "verb": "aconselhar",
+    "portuguese": "Eu aconselho-te a chegar cedo para evitar o trânsito.",
+    "english": "I advise you to arrive early to avoid traffic."
+  },
+  {
+    "verb": "pesquisar",
+    "portuguese": "Vou pesquisar a morada do restaurante no telemóvel.",
+    "english": "I am going to look up the restaurant's address on my phone."
+  },
+  {
+    "verb": "evitar",
+    "portuguese": "Falamos com calma para evitar mal-entendidos.",
+    "english": "We speak calmly to avoid misunderstandings."
+  },
+  {
+    "verb": "cumprimentar",
+    "portuguese": "Os vizinhos cumprimentam-se sempre no prédio.",
+    "english": "The neighbors always greet each other in the building."
+  },
+  {
+    "verb": "surpreender",
+    "portuguese": "Os turistas surpreendem-se com os bairros antigos.",
+    "english": "Tourists are surprised by the old neighborhoods."
+  },
+  {
+    "verb": "desfilar",
+    "portuguese": "As marchas desfilam ao longo da avenida principal.",
+    "english": "The parades march along the main avenue."
+  },
+  {
+    "verb": "existir",
+    "portuguese": "Existem muitos edifícios coloridos junto ao rio.",
+    "english": "Many colorful buildings exist along the river."
+  },
+  {
+    "verb": "encontrar",
+    "portuguese": "Eles encontram sempre amigos no café da praça.",
+    "english": "They always run into friends at the café on the square."
+  },
+  {
+    "verb": "desejar",
+    "portuguese": "Eu desejo que vocês tenham umas boas férias!",
+    "english": "I wish that you all have a nice holiday!"
+  },
+  {
+    "verb": "esperar",
+    "portuguese": "Espero chegar a tempo e espero que tu também chegues!",
+    "english": "I hope to arrive on time and I hope that you arrive too!"
+  },
+  {
+    "verb": "pôr",
+    "portuguese": "Elas põem a toalha limpa na mesa de jantar.",
+    "english": "They put the clean tablecloth on the dinner table."
+  },
+  {
+    "verb": "assar",
+    "portuguese": "No domingo vamos assar batatas e legumes no forno.",
+    "english": "On Sunday we are going to roast potatoes and vegetables in the oven."
+  },
+  {
+    "verb": "provar",
+    "portuguese": "Prova esta sobremesa, está mesmo deliciosa!",
+    "english": "Taste this dessert, it is really delicious!"
+  },
+  {
+    "verb": "conseguir",
+    "portuguese": "Finalmente conseguimos reservar lugares juntos!",
+    "english": "Finally we managed to book seats together!"
+  },
+  {
+    "verb": "vir",
+    "portuguese": "Vem buscar-me a casa às oito horas, por favor.",
+    "english": "Come pick me up at home at eight o'clock, please."
+  },
+  {
+    "verb": "ver",
+    "portuguese": "Da varanda eles veem o fogo de artifício no céu.",
+    "english": "From the balcony they see the fireworks in the sky."
   }
 ]

@@ -1,8 +1,12 @@
 import 'dart:convert';
 import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:language_trainer/models/language_item.dart';
+import 'package:language_trainer/models/question.dart';
 import 'package:language_trainer/ui/exercise/exercise_list_screen.dart';
 import 'package:language_trainer/ui/quiz/category_selection_screen.dart';
+import 'package:language_trainer/ui/quiz/grammar_quiz_screen.dart';
+import 'package:language_trainer/ui/quiz/quiz_screen.dart';
 
 void main() {
   group('New Words & Exercises Validation — Invariant Checks', () {
@@ -89,6 +93,130 @@ void main() {
       validateExerciseFile('assets/data/exercises/unit_past_tense_and_holidays.json');
     });
 
+    test('unit_wishes_indefinites_connectors.json adheres to exercise invariants', () {
+      validateExerciseFile('assets/data/exercises/unit_wishes_indefinites_connectors.json');
+    });
+
+    test('unit_traditions_and_neighborhoods.json adheres to exercise invariants', () {
+      validateExerciseFile('assets/data/exercises/unit_traditions_and_neighborhoods.json');
+    });
+
+    test('grammar_rules.json adheres to exercise invariants and every category has a GrammarQuizScreen tile', () {
+      validateExerciseFile('assets/data/grammar_rules.json');
+      final List<dynamic> rules = jsonDecode(File('assets/data/grammar_rules.json').readAsStringSync());
+      final ids = rules.map((r) => r['id']).toSet();
+      expect(ids, containsAll([
+        'gram_wishes_001',
+        'gram_wishes_005',
+        'gram_intensifiers_001',
+        'gram_intensifiers_005',
+        'gram_indefinites_001',
+        'gram_indefinites_005',
+        'gram_irregular_plurals_001',
+      ]));
+
+      final tileFilters = GrammarQuizScreen.categoryFilters.toSet();
+      final ruleCategories = rules.map((r) => r['category'].toString()).toSet();
+      for (final cat in ruleCategories) {
+        expect(tileFilters.contains(cat), isTrue,
+            reason: 'Grammar category "$cat" in grammar_rules.json must have a tile in GrammarQuizScreen');
+      }
+    });
+
+    test('grammar_flashcards.json includes G1 through G17 with concise emoji-free explanations', () {
+      final List<dynamic> cards = jsonDecode(File('assets/data/grammar_flashcards.json').readAsStringSync());
+      final ids = cards.map((c) => c['id']).toSet();
+      for (int i = 1; i <= 17; i++) {
+        expect(ids.contains('G$i'), isTrue, reason: 'grammar_flashcards.json must contain G$i');
+      }
+      final emojiRegex = RegExp(r'[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]', unicode: true);
+      for (final card in cards) {
+        final explanation = (card['explanation'] ?? '').toString().trim();
+        expect((card['portuguese'] ?? '').toString().trim(), isNotEmpty);
+        expect((card['english'] ?? '').toString().trim(), isNotEmpty);
+        expect(explanation, isNotEmpty);
+        expect(emojiRegex.hasMatch(explanation), isFalse,
+            reason: 'Card ${card['id']} explanation must not contain emoji');
+      }
+      for (int i = 13; i <= 17; i++) {
+        final card = cards.firstWhere((c) => c['id'] == 'G$i');
+        expect((card['explanation'] as String).length, lessThanOrEqualTo(360),
+            reason: 'G$i explanation should remain concise for spoken auto-advance');
+      }
+    });
+
+    test('cloze exercises use 4+ underscore blanks and buildClozeReplayText reconstructs full spoken sentences', () {
+      final threeUnderscoreOnly = RegExp(r'(?<!_)_{3}(?!_)');
+      for (final entity in Directory('assets/data/exercises').listSync()) {
+        if (entity is File && entity.path.endsWith('.json')) {
+          final List<dynamic> items = jsonDecode(entity.readAsStringSync());
+          for (final q in items) {
+            if (q['type'] == 'cloze') {
+              final qt = (q['questionText'] ?? '').toString();
+              expect(threeUnderscoreOnly.hasMatch(qt), isFalse,
+                  reason: '${q['id']} in ${entity.path} must use 4+ underscores instead of 3');
+            }
+          }
+        }
+      }
+
+      Question makeCloze(String questionText, String answer, String srcPt) {
+        return Question(
+          id: 'test_cloze',
+          questionText: questionText,
+          options: [answer, 'x'],
+          correctAnswer: answer,
+          type: QuestionType.cloze,
+          sourceItem: LanguageItem(id: 'src', portuguese: srcPt, english: 'en'),
+        );
+      }
+
+      expect(
+        QuestionCardState.buildClozeReplayText(makeCloze(
+          'Complete com o Presente do Conjuntivo (sujeitos diferentes): "Espero que ele ____ a tempo ao jantar."',
+          'chegue',
+          'Espero que ele chegue a tempo.',
+        )),
+        equals('Espero que ele chegue a tempo ao jantar.'),
+      );
+
+      expect(
+        QuestionCardState.buildClozeReplayText(makeCloze(
+          'Qual preposição usamos com "esperar" no sentido de aguardar alguém ("wait for")? "Estou a esperar ____ ti."',
+          'por',
+          'Estou a esperar por ti.',
+        )),
+        equals('Estou a esperar por ti.'),
+      );
+
+      expect(
+        QuestionCardState.buildClozeReplayText(makeCloze(
+          'Eu oiço música. -> Sr. Silva, (você - formal) ____ com atenção as instruções, por favor.',
+          'oiça',
+          'Oiça com atenção!',
+        )),
+        equals('Eu oiço música. Sr. Silva, oiça com atenção as instruções, por favor.'),
+      );
+
+      expect(
+        QuestionCardState.buildClozeReplayText(makeCloze(
+          'O Pedro (fazer) ____ os exercícios.',
+          'faz',
+          'Ele faz',
+        )),
+        equals('O Pedro faz os exercícios.'),
+      );
+
+      expect(
+        QuestionCardState.buildClozeReplayText(makeCloze(
+          "Fill in the blank: 'Não ______ bem português' (I don't speak Portuguese well)",
+          'falo',
+          'Não falo bem português',
+        )),
+        equals('Não falo bem português'),
+      );
+    });
+
     test('indirect_object_pronouns.json adheres to exercise invariants and includes target items', () {
       validateExerciseFile('assets/data/exercises/indirect_object_pronouns.json');
 
@@ -137,6 +265,13 @@ void main() {
       expect(verbSet, contains('festejar'));
       expect(verbSet, contains('aceitar'));
       expect(verbSet, contains('empurrar'));
+      expect(verbSet, contains('aconselhar'));
+      expect(verbSet, contains('pesquisar'));
+      expect(verbSet, contains('evitar'));
+      expect(verbSet, contains('cumprimentar'));
+      expect(verbSet, contains('surpreender'));
+      expect(verbSet, contains('desfilar'));
+      expect(verbSet, contains('existir'));
     });
 
     test('verbs.csv includes traduzir, sentar, espirrar, herdar, and praticar with all conjugation fields populated', () {
@@ -144,7 +279,7 @@ void main() {
       expect(verbsFile.existsSync(), isTrue);
       final lines = verbsFile.readAsLinesSync();
 
-      for (final verb in ['traduzir', 'sentar', 'espirrar', 'herdar', 'praticar', 'atender', 'tirar', 'decidir', 'trocar', 'festejar', 'celebrar', 'aceitar', 'puxar', 'empurrar']) {
+      for (final verb in ['traduzir', 'sentar', 'espirrar', 'herdar', 'praticar', 'atender', 'tirar', 'decidir', 'trocar', 'festejar', 'celebrar', 'aceitar', 'puxar', 'empurrar', 'aconselhar', 'pesquisar', 'evitar', 'cumprimentar', 'surpreender', 'desfilar', 'existir', 'encontrar']) {
         final verbLine = lines.firstWhere((l) => l.startsWith('$verb,'), orElse: () => '');
         expect(verbLine, isNotEmpty, reason: 'verbs.csv must contain an entry for $verb');
         final parts = verbLine.split(',');
@@ -259,6 +394,8 @@ void main() {
       expect(unitPaths.contains('assets/data/exercises/unit_imperative_formal_informal.json'), isTrue);
       expect(unitPaths.contains('assets/data/exercises/unit_synonyms_antonyms.json'), isTrue);
       expect(unitPaths.contains('assets/data/exercises/unit_past_tense_and_holidays.json'), isTrue);
+      expect(unitPaths.contains('assets/data/exercises/unit_wishes_indefinites_connectors.json'), isTrue);
+      expect(unitPaths.contains('assets/data/exercises/unit_traditions_and_neighborhoods.json'), isTrue);
     });
 
     test('CategorySelectionScreen covers all categories present in questions.json', () {
@@ -300,6 +437,11 @@ void main() {
         }
       }
 
+      final canonicalTopicCategories = vocabList
+          .where((e) => e['id'] is int && (e['id'] as int) <= 1003 && e['topic_category'] != null)
+          .map((e) => e['topic_category'].toString())
+          .toSet();
+
       for (final entry in vocabList) {
         final id = entry['id'];
         for (final field in ['present_tense', 'past_tense']) {
@@ -314,6 +456,11 @@ void main() {
           final pt = (entry['portuguese'] as String).trim().toLowerCase();
           expect(sourcePt.contains(pt), isFalse,
               reason: 'New vocabulary.json entry $id ("$pt") must not duplicate source.md');
+        }
+        if (id is int && id >= 1004) {
+          final tc = entry['topic_category']?.toString();
+          expect(canonicalTopicCategories.contains(tc), isTrue,
+              reason: 'Entry $id topic_category "$tc" should match an existing canonical category');
         }
       }
     });

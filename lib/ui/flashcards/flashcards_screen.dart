@@ -203,7 +203,7 @@ class _FlashcardsScreenState extends ConsumerState<FlashcardsScreen>
     try {
       final List<FlashcardItem> loaded = [];
 
-      // 1. Load #G1 through #G12 Grammar Cards
+      // 1. Load #G1 through #G17 Grammar Cards
       try {
         final grammarRaw = await rootBundle.loadString(
           'assets/data/grammar_flashcards.json',
@@ -508,6 +508,13 @@ class _FlashcardsScreenState extends ConsumerState<FlashcardsScreen>
         final cleanExplanation = item.grammarExplanation!
             .replaceAll('•', '')
             .replaceAll('->', ' becomes ')
+            .replaceAll('→', ' becomes ')
+            .replaceAll('↔', ' versus ')
+            .replaceAll('≠', ' versus ')
+            .replaceAll(
+              RegExp(r'[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]', unicode: true),
+              '',
+            )
             .replaceAll(RegExp(r'\n+'), '. ')
             .replaceAll(RegExp(r'\.{2,}'), '.')
             .trim();

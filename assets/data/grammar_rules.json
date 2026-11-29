@@ -826,5 +826,277 @@
       "portuguese": "Tu fizeste",
       "english": "You did/made (fazer - past, tu form). Sibilant 's' in Portugal."
     }
+  },
+  {
+    "id": "gram_wishes_001",
+    "questionText": "Which structure is correct when the subject is the SAME ('I hope to arrive on time')?",
+    "options": [
+      "Espero chegar a tempo.",
+      "Espero que chego a tempo.",
+      "Espero por chegar a tempo.",
+      "Espero que chegar a tempo."
+    ],
+    "correctAnswer": "Espero chegar a tempo.",
+    "type": "multipleChoice",
+    "category": "subjunctive_and_wishes",
+    "sourceItem": {
+      "portuguese": "Espero chegar a tempo",
+      "english": "I hope to arrive on time (same subject -> esperar + infinitive)"
+    }
+  },
+  {
+    "id": "gram_wishes_002",
+    "questionText": "Which verb form follows 'Espero que...' or 'Eu desejo que...' when talking about someone else?",
+    "options": [
+      "chegue (Present Subjunctive)",
+      "chega (Present Indicative)",
+      "chegar (Infinitive)",
+      "chegou (Simple Past)"
+    ],
+    "correctAnswer": "chegue (Present Subjunctive)",
+    "type": "multipleChoice",
+    "category": "subjunctive_and_wishes",
+    "sourceItem": {
+      "portuguese": "Espero que ele chegue a tempo",
+      "english": "I hope he arrives on time (different subject -> que + subjunctive)"
+    }
+  },
+  {
+    "id": "gram_intensifiers_001",
+    "questionText": "Choose the right intensifier after a verb: 'Ela fala ___!' (She speaks so much!)",
+    "options": [
+      "tanto",
+      "tão",
+      "tanta",
+      "tantas"
+    ],
+    "correctAnswer": "tanto",
+    "type": "multipleChoice",
+    "category": "intensifiers",
+    "sourceItem": {
+      "portuguese": "Ela fala tanto!",
+      "english": "She speaks so much! (verb + invariable tanto)"
+    }
+  },
+  {
+    "id": "gram_intensifiers_002",
+    "questionText": "Choose the right intensifier before an adjective: 'As ruas são ___ estreitas!' (so narrow)",
+    "options": [
+      "tão",
+      "tanto",
+      "tantas",
+      "tantos"
+    ],
+    "correctAnswer": "tão",
+    "type": "multipleChoice",
+    "category": "intensifiers",
+    "sourceItem": {
+      "portuguese": "As ruas são tão estreitas!",
+      "english": "The streets are so narrow! (tão + adjective/adverb)"
+    }
+  },
+  {
+    "id": "gram_indefinites_001",
+    "questionText": "Which indefinite pair refers to non-noun things ('everything' / 'nothing') rather than people?",
+    "options": [
+      "tudo / nada",
+      "alguém / ninguém",
+      "quem / alguém",
+      "alguns / nenhuns"
+    ],
+    "correctAnswer": "tudo / nada",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "tudo ≠ nada (coisas) | alguém ≠ ninguém (pessoas)",
+      "english": "everything ≠ nothing (things) | someone ≠ no one (people)"
+    }
+  },
+  {
+    "id": "gram_irregular_plurals_001",
+    "questionText": "How do you write 'elas põem' (they put) vs. 'eles veem' (they see)?",
+    "options": [
+      "elas põem / eles veem",
+      "elas poem / eles vêm",
+      "elas põe / eles vêem",
+      "elas pomos / eles vemos"
+    ],
+    "correctAnswer": "elas põem / eles veem",
+    "type": "multipleChoice",
+    "category": "irregular_present",
+    "sourceItem": {
+      "portuguese": "elas põem / eles veem",
+      "english": "they put (pôr) / they see (ver - two e's)"
+    }
+  },
+  {
+    "id": "gram_wishes_003",
+    "questionText": "Which preposition goes with 'esperar' to mean 'wait for someone' ('I am waiting for you')?",
+    "options": [
+      "por (Espero por ti.)",
+      "que (Espero que ti.)",
+      "a (Espero a ti.)",
+      "em (Espero em ti.)"
+    ],
+    "correctAnswer": "por (Espero por ti.)",
+    "type": "multipleChoice",
+    "category": "subjunctive_and_wishes",
+    "sourceItem": {
+      "portuguese": "Espero por ti",
+      "english": "I wait for you (esperar por + noun/pronoun)"
+    }
+  },
+  {
+    "id": "gram_wishes_004",
+    "questionText": "How do you say 'I wish that you have nice holidays!' using 'desejar que'?",
+    "options": [
+      "Eu desejo que tenhas boas férias!",
+      "Eu desejo que tens boas férias!",
+      "Eu desejo-te que ter boas férias!",
+      "Eu desejo por tenhas boas férias!"
+    ],
+    "correctAnswer": "Eu desejo que tenhas boas férias!",
+    "type": "multipleChoice",
+    "category": "subjunctive_and_wishes",
+    "sourceItem": {
+      "portuguese": "Eu desejo que tenhas boas férias!",
+      "english": "I wish that you have nice holidays! (desejar que + subjunctive)"
+    }
+  },
+  {
+    "id": "gram_wishes_005",
+    "questionText": "How do you express a direct wish with a noun ('I wish you a Merry Christmas!') without 'que'?",
+    "options": [
+      "Desejo-te um Feliz Natal!",
+      "Eu desejo que um Feliz Natal!",
+      "Espero que um Feliz Natal!",
+      "Desejo por ti um Feliz Natal!"
+    ],
+    "correctAnswer": "Desejo-te um Feliz Natal!",
+    "type": "multipleChoice",
+    "category": "subjunctive_and_wishes",
+    "sourceItem": {
+      "portuguese": "Desejo-te um Feliz Natal!",
+      "english": "I wish you a Merry Christmas! (desejar + indirect pronoun + noun)"
+    }
+  },
+  {
+    "id": "gram_intensifiers_003",
+    "questionText": "Before a plural feminine noun ('so many raisins'), which form of 'tanto' is used?",
+    "options": [
+      "tantas (tantas passas)",
+      "tanto (tanto passas)",
+      "tão (tão passas)",
+      "tantos (tantos passas)"
+    ],
+    "correctAnswer": "tantas (tantas passas)",
+    "type": "multipleChoice",
+    "category": "intensifiers",
+    "sourceItem": {
+      "portuguese": "tantas passas",
+      "english": "so many raisins (tanto/a/os/as agrees with nouns)"
+    }
+  },
+  {
+    "id": "gram_intensifiers_004",
+    "questionText": "Which time connector is the formal equivalent of 'depois de' ('after the twelve chimes')?",
+    "options": [
+      "após",
+      "enquanto",
+      "sempre que",
+      "qualquer"
+    ],
+    "correctAnswer": "após",
+    "type": "multipleChoice",
+    "category": "intensifiers",
+    "sourceItem": {
+      "portuguese": "Após as doze badaladas",
+      "english": "After the twelve chimes (após = formal 'after')"
+    }
+  },
+  {
+    "id": "gram_intensifiers_005",
+    "questionText": "Which expression means 'afterwards / next' in a sequence of actions?",
+    "options": [
+      "a seguir",
+      "entre",
+      "ao longo de",
+      "enquanto"
+    ],
+    "correctAnswer": "a seguir",
+    "type": "multipleChoice",
+    "category": "intensifiers",
+    "sourceItem": {
+      "portuguese": "Jantamos e a seguir vemos o fogo de artifício.",
+      "english": "We have dinner and afterwards we watch the fireworks."
+    }
+  },
+  {
+    "id": "gram_indefinites_002",
+    "questionText": "Which indefinite pair refers specifically to PEOPLE ('someone/anyone' vs. 'no one')?",
+    "options": [
+      "alguém / ninguém",
+      "tudo / nada",
+      "isto / aquilo",
+      "tanto / tão"
+    ],
+    "correctAnswer": "alguém / ninguém",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "alguém / ninguém",
+      "english": "someone or anyone / no one (indefinites for people)"
+    }
+  },
+  {
+    "id": "gram_indefinites_003",
+    "questionText": "How is 'Nobody is here' expressed when 'ninguém' comes AFTER the verb in Portuguese?",
+    "options": [
+      "Não está cá ninguém. (double negation)",
+      "Está cá ninguém. (no 'não' before verb)",
+      "Não está cá nada.",
+      "Não está cá alguém."
+    ],
+    "correctAnswer": "Não está cá ninguém. (double negation)",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "Não está cá ninguém.",
+      "english": "Nobody is here. (Não + verb + ninguém/nada)"
+    }
+  },
+  {
+    "id": "gram_indefinites_004",
+    "questionText": "How does 'qualquer' ('any') behave for masculine vs. feminine singular nouns?",
+    "options": [
+      "It is invariable for gender (qualquer dia, qualquer hora)",
+      "It changes to qualquera for feminine nouns",
+      "It only precedes plural nouns",
+      "It is only used for people, never things"
+    ],
+    "correctAnswer": "It is invariable for gender (qualquer dia, qualquer hora)",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "qualquer dia / qualquer hora",
+      "english": "any day / any hour (invariable for gender; plural: quaisquer)"
+    }
+  },
+  {
+    "id": "gram_indefinites_005",
+    "questionText": "Which connector means 'whenever / every time that'?",
+    "options": [
+      "sempre que",
+      "a seguir",
+      "após",
+      "ao longo de"
+    ],
+    "correctAnswer": "sempre que",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "Sempre que vou a Lisboa, visito amigos.",
+      "english": "Whenever I go to Lisbon, I visit friends."
+    }
   }
 ]

@@ -1,0 +1,382 @@
+[
+  {
+    "id": "wish_indef_q1",
+    "questionText": "Quando o sujeito é o mesmo (\"I hope to arrive on time\"), qual é a estrutura correta?",
+    "options": [
+      "Espero chegar a tempo.",
+      "Espero que chega a tempo.",
+      "Espero por chegar a tempo.",
+      "Desejo-te chegar a tempo."
+    ],
+    "correctAnswer": "Espero chegar a tempo.",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "wish_indef_src_1",
+      "portuguese": "Espero chegar a tempo.",
+      "english": "I hope to arrive on time.",
+      "notes": "Esperar + Infinitivo (mesmo sujeito)"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q2",
+    "questionText": "Complete com o Presente do Conjuntivo (sujeitos diferentes): \"Espero que ele ____ a tempo ao jantar.\"",
+    "options": [
+      "chegue",
+      "chega",
+      "chegar",
+      "chegou"
+    ],
+    "correctAnswer": "chegue",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_2",
+      "portuguese": "Espero que ele chegue a tempo.",
+      "english": "I hope that he arrives on time.",
+      "notes": "Esperar que + Conjuntivo"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q3",
+    "questionText": "Qual preposição usamos com \"esperar\" no sentido de aguardar alguém (\"wait for\")? \"Estou a esperar ____ ti.\"",
+    "options": [
+      "por",
+      "que",
+      "em",
+      "de"
+    ],
+    "correctAnswer": "por",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_3",
+      "portuguese": "Estou a esperar por ti.",
+      "english": "I am waiting for you.",
+      "notes": "Esperar por alguém / algo"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q4",
+    "questionText": "Complete o voto para um amigo: \"Eu desejo que ____ um Feliz Natal e um bom Ano Novo!\"",
+    "options": [
+      "tenhas",
+      "tens",
+      "ter",
+      "teve"
+    ],
+    "correctAnswer": "tenhas",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_4",
+      "portuguese": "Eu desejo que tenhas um Feliz Natal!",
+      "english": "I wish that you have a Merry Christmas!",
+      "notes": "Eu desejo que + Conjuntivo"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q5",
+    "questionText": "Como se diz \"I wish you happy holidays!\" usando pronome direto/indireto sem \"que\"?",
+    "options": [
+      "Desejo-te umas boas férias!",
+      "Eu desejo que boas férias!",
+      "Espero-te umas boas férias!",
+      "Desejo por ti boas férias!"
+    ],
+    "correctAnswer": "Desejo-te umas boas férias!",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "wish_indef_src_5",
+      "portuguese": "Desejo-te umas boas férias!",
+      "english": "I wish you happy holidays!",
+      "notes": "Desejo-te + nome"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q6",
+    "questionText": "Para perguntar a opinião de um amigo (\"Do you think it's going to rain?\"), dizemos:",
+    "options": [
+      "Achas que vai chover?",
+      "Desejas que vai chover?",
+      "Esperas por chover?",
+      "Evitas que vai chover?"
+    ],
+    "correctAnswer": "Achas que vai chover?",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "wish_indef_src_6",
+      "portuguese": "Achas que vai chover?",
+      "english": "Do you think it is going to rain?",
+      "notes": "Achas que + Indicativo"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q7",
+    "questionText": "Complete com o pronome indefinido para PESSOAS: \"Toquei à campainha, mas não está cá ____.\"",
+    "options": [
+      "ninguém",
+      "nada",
+      "tudo",
+      "alguém"
+    ],
+    "correctAnswer": "ninguém",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_7",
+      "portuguese": "Não está cá ninguém.",
+      "english": "Nobody is here.",
+      "notes": "Indefinidos (pessoas: ninguém)"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q8",
+    "questionText": "Complete com o pronome indefinido para PESSOAS na pergunta: \"Há ____ na sala de reuniões?\"",
+    "options": [
+      "alguém",
+      "tudo",
+      "nada",
+      "qualquer"
+    ],
+    "correctAnswer": "alguém",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_8",
+      "portuguese": "Há alguém na sala de reuniões?",
+      "english": "Is there anyone in the meeting room?",
+      "notes": "Indefinidos (pessoas: alguém)"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q9",
+    "questionText": "Complete com os indefinidos para COISAS: \"O frigorífico está vazio; não há ____ para comer, já comemos ____!\"",
+    "options": [
+      "nada / tudo",
+      "ninguém / alguém",
+      "tudo / nada",
+      "qualquer / ninguém"
+    ],
+    "correctAnswer": "nada / tudo",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "wish_indef_src_9",
+      "portuguese": "Não há nada para comer, já comemos tudo!",
+      "english": "There is nothing to eat, we already ate everything!",
+      "notes": "Indefinidos (coisas: nada vs. tudo)"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q10",
+    "questionText": "Qual palavra significa \"any\" (\"You can call me at any hour\")? \"Podes ligar-me a ____ hora.\"",
+    "options": [
+      "qualquer",
+      "enquanto",
+      "ninguém",
+      "após"
+    ],
+    "correctAnswer": "qualquer",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_10",
+      "portuguese": "Podes ligar-me a qualquer hora.",
+      "english": "You can call me at any hour.",
+      "notes": "Indefinido invariável em género: qualquer"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q11",
+    "questionText": "Como se diz \"Whenever I go to Lisbon, I visit old neighborhoods\"?",
+    "options": [
+      "Sempre que vou a Lisboa, visito bairros antigos.",
+      "Qualquer que vou a Lisboa, visito bairros antigos.",
+      "A seguir vou a Lisboa, visito bairros antigos.",
+      "Entre vou a Lisboa, visito bairros antigos."
+    ],
+    "correctAnswer": "Sempre que vou a Lisboa, visito bairros antigos.",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "wish_indef_src_11",
+      "portuguese": "Sempre que vou a Lisboa, visito bairros antigos.",
+      "english": "Whenever I go to Lisbon, I visit old neighborhoods.",
+      "notes": "Conector temporal: sempre que"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q12",
+    "questionText": "Complete com \"tão\" ou \"tanto\": \"O quarto está ____ escuro hoje!\"",
+    "options": [
+      "tão",
+      "tanto",
+      "tanta",
+      "tantos"
+    ],
+    "correctAnswer": "tão",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_12",
+      "portuguese": "O quarto está tão escuro hoje!",
+      "english": "The room is so dark today!",
+      "notes": "tão + adjetivo ou advérbio"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q13",
+    "questionText": "Complete depois do verbo (invariável): \"A prima da Ana é simpática, mas ela fala ____!\"",
+    "options": [
+      "tanto",
+      "tão",
+      "tanta",
+      "tantas"
+    ],
+    "correctAnswer": "tanto",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_13",
+      "portuguese": "Ela fala tanto!",
+      "english": "She speaks so much!",
+      "notes": "verbo + tanto (invariável)"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q14",
+    "questionText": "Qual conector significa \"afterwards / next\"? \"Primeiro jantamos e ____ vemos o fogo de artifício.\"",
+    "options": [
+      "a seguir",
+      "enquanto",
+      "entre",
+      "qualquer"
+    ],
+    "correctAnswer": "a seguir",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_14",
+      "portuguese": "Primeiro jantamos e a seguir vemos o fogo de artifício.",
+      "english": "First we have dinner and afterwards we watch the fireworks.",
+      "notes": "Sequência temporal: a seguir"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q15",
+    "questionText": "Qual palavra para \"after\" é mais FORMAL (ex: num comunicado ou notícia)? \"____ as doze badaladas, começou a festa.\"",
+    "options": [
+      "Após",
+      "A seguir",
+      "Enquanto",
+      "Sempre que"
+    ],
+    "correctAnswer": "Após",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_15",
+      "portuguese": "Após as doze badaladas, começou a festa.",
+      "english": "After the twelve chimes, the party began.",
+      "notes": "Registo formal: após vs. depois"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q16",
+    "questionText": "Complete com o conector de simultaneidade (\"while\"): \"____ tu pões a mesa, eu asso o peixe no forno.\"",
+    "options": [
+      "Enquanto",
+      "Após",
+      "Entre",
+      "A seguir"
+    ],
+    "correctAnswer": "Enquanto",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_16",
+      "portuguese": "Enquanto tu pões a mesa, eu asso o peixe no forno.",
+      "english": "While you set the table, I roast the fish in the oven.",
+      "notes": "Conector: enquanto"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q17",
+    "questionText": "Complete com a preposição adequada (\"between / among\"): \"A pastelaria fica ____ a farmácia e o banco.\"",
+    "options": [
+      "entre",
+      "após",
+      "enquanto",
+      "juntos"
+    ],
+    "correctAnswer": "entre",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_17",
+      "portuguese": "A pastelaria fica entre a farmácia e o banco.",
+      "english": "The pastry shop is between the pharmacy and the bank.",
+      "notes": "Preposição: entre"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q18",
+    "questionText": "Como se diz naturalmente \"I don't feel like going out tonight\" em português europeu?",
+    "options": [
+      "Hoje à noite não me apetece sair.",
+      "Hoje à noite não me espero sair.",
+      "Hoje à noite não me evito sair.",
+      "Hoje à noite não me aconselho sair."
+    ],
+    "correctAnswer": "Hoje à noite não me apetece sair.",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "wish_indef_src_18",
+      "portuguese": "Não me apetece sair.",
+      "english": "I don't feel like going out.",
+      "notes": "Expressão idiomática: Não me apetece"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q19",
+    "questionText": "Se estás de serviço e não podes ir ao jantar (\"It won't work out for me\"), que expressão usas?",
+    "options": [
+      "Infelizmente hoje não vai dar.",
+      "Infelizmente hoje está no bom caminho.",
+      "Infelizmente hoje fala tanto.",
+      "Infelizmente hoje a seguir."
+    ],
+    "correctAnswer": "Infelizmente hoje não vai dar.",
+    "type": "multipleChoice",
+    "sourceItem": {
+      "id": "wish_indef_src_19",
+      "portuguese": "Infelizmente hoje não vai dar.",
+      "english": "Unfortunately today isn't going to work out for me.",
+      "notes": "Expressão coloquial: Não vai dar"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  },
+  {
+    "id": "wish_indef_q20",
+    "questionText": "Complete a confirmação no fim da frase (\"isn't it?\"): \"O casamento foi muito divertido, ____?\"",
+    "options": [
+      "não é",
+      "não dá",
+      "nada é",
+      "qualquer é"
+    ],
+    "correctAnswer": "não é",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "wish_indef_src_20",
+      "portuguese": "O casamento foi muito divertido, não é?",
+      "english": "The wedding was very fun, wasn't it?",
+      "notes": "Question tag: não é?"
+    },
+    "category": "Wishes, Indefinites & Connectors"
+  }
+]
