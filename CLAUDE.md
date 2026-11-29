@@ -21,6 +21,7 @@ No backend: TTS, STT and quiz generation run on-device.
 - Mastery: `LanguageItem.masteryLevel` 0–5; display tiers 0–4 New/Learning/Familiar/Strong/Mastered (`progress_data.dart`, `maxTier = 4`).
 - XP: 10 first correct / 5 retry (`storage_service.dart` `updateWordProgress`), +20 session completion, +10 daily-goal bonus, default goal 50 XP/day (`progress_service.dart`).
 - Quiz: 8 `QuestionType` values (`lib/models/question.dart`); seen questions persist in the `seen_questions` box, so any new type must register there or it repeats.
+- `questions.json` ids are the no-repeat key. The `seen_questions` box stores ids, not text, so a batch must **append** at the next free id and must not reword an existing id — that silently re-serves questions the learner already answered and strands mastery history. Current range is `q_001`–`q_6428` with no gaps, so the next batch starts at `q_6429`. PR #51 re-keyed the `q_6288`+ block once, which was safe only because nothing above `q_6287` had shipped.
 - Voice grading (`voice_quiz_service.dart`): exact → substring → Levenshtein fuzzy at >0.65 similarity; keep all three tiers.
 - Speech recognition lives only in `voice_quiz_service.dart` (`SpeechToText`), which only `lib/ui/voice_trainer_screen.dart` instantiates; quiz and exercise screens have no mic. A "voice recognition fails in the quiz" report is a Voice Trainer report.
 - Listen & Repeat and CarPlay share one audio session. Mode switch / reshuffle pass `recordProgress: false`; only an explicit stop awards XP (blocks XP farming).
