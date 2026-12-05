@@ -218,5 +218,27 @@
     "cefr_level": "A2",
     "word_type": "grammar",
     "explanation": "Match tão vs. tanto to the word that follows:\n\n• tão + adjective or adverb (invariable): tão gira, tão depressa!\n• tanto, tanta, tantos, tantas + noun: tanto chá, tanta comida, tantos cafés, tantas pessoas\n• Comparison: tantas amigas como eu; não há tantas pessoas como ontem\n• verb + tanto (invariable): Ele trabalha tanto!"
+  },
+  {
+    "id": "G21",
+    "card_number": "#G21",
+    "category": "EXPLANATION",
+    "portuguese": "Verbos com Preposições Fixas",
+    "english": "Verbs with Fixed Prepositions: Com, A, De, Por, Para",
+    "pronunciation": "VEHR-boosh kohng preh-poo-zee-SOYNGSH FEEK-sahsh",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Memorize each verb with its required preposition:\n\n• com: contar com (count on), acabar com (end / break up with)\n• a: candidatar-se a (apply for), aprender a (learn to), faltar a (miss a meeting/class)\n• de: arrepender-se de (regret), despedir-se de (resign from / say goodbye to), ter medo de (be afraid of), mudar de (change jobs/careers), estar farto de (be fed up with)\n• por: esperar por (wait for) — vs. espero que + conjuntivo (I hope that)\n• para: servir para (be used for)"
+  },
+  {
+    "id": "G22",
+    "card_number": "#G22",
+    "category": "EXPLANATION",
+    "portuguese": "Preposições Essenciais, Nem... Nem e Falsos Pares",
+    "english": "Core Prepositions, Neither Nor, and Look-Alike Verbs",
+    "pronunciation": "preh-poo-zee-SOYNGSH eh-sayn-see-AYSH nayng nayng",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "High-frequency A2 contrasts:\n\n• 7 core prepositions: em (in/on), a (to/at), de (of/from), para (for/to), por (by/through/for), sem (without), com (with)\n• nem... nem (neither... nor): Não quero nem uma coisa nem outra. (geração nem-nem)\n• ver vs. vir: vocês/eles veem (see) ≠ vocês/eles vêm (come) ≠ ele/ela vem (comes)\n• provar (taste, try on, prove) ≠ tentar (try/attempt to do)\n• chumbar (fail an exam) ≠ faltar a (miss a class/meeting) ≠ perder (lose a game / miss a bus)"
   }
 ]

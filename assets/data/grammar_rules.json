@@ -2,7 +2,12 @@
   {
     "id": "gram_pronouns_001",
     "questionText": "In Portugal, which pronoun is often considered blunt or slightly rude?",
-    "options": ["Tu", "Você", "O senhor", "A senhora"],
+    "options": [
+      "Tu",
+      "Você",
+      "O senhor",
+      "A senhora"
+    ],
     "correctAnswer": "Você",
     "type": "multipleChoice",
     "category": "pronouns",
@@ -14,7 +19,12 @@
   {
     "id": "gram_pronouns_002",
     "questionText": "Which pronoun would you use to address an older person or stranger in Portugal?",
-    "options": ["Tu", "Você", "O senhor / A senhora", "Ele / Ela"],
+    "options": [
+      "Tu",
+      "Você",
+      "O senhor / A senhora",
+      "Ele / Ela"
+    ],
     "correctAnswer": "O senhor / A senhora",
     "type": "multipleChoice",
     "category": "pronouns",
@@ -26,7 +36,12 @@
   {
     "id": "gram_pronouns_003",
     "questionText": "Which pronoun is used for friends, family, and colleagues of similar age in Portugal?",
-    "options": ["Você", "Tu", "O senhor", "Nós"],
+    "options": [
+      "Você",
+      "Tu",
+      "O senhor",
+      "Nós"
+    ],
     "correctAnswer": "Tu",
     "type": "multipleChoice",
     "category": "pronouns",
@@ -38,7 +53,12 @@
   {
     "id": "gram_pronouns_004",
     "questionText": "In European Portuguese, which pronoun is rarely used formally for 'we'?",
-    "options": ["Nós", "A gente", "Eles", "Vocês"],
+    "options": [
+      "Nós",
+      "A gente",
+      "Eles",
+      "Vocês"
+    ],
     "correctAnswer": "A gente",
     "type": "multipleChoice",
     "category": "pronouns",
@@ -50,7 +70,12 @@
   {
     "id": "gram_continuous_001",
     "questionText": "What is the correct structure for present continuous in European Portuguese?",
-    "options": ["Estar + -ando/-endo", "Estar + a + infinitive", "Ir + infinitive", "Estar + com + infinitive"],
+    "options": [
+      "Estar + -ando/-endo",
+      "Estar + a + infinitive",
+      "Ir + infinitive",
+      "Estar + com + infinitive"
+    ],
     "correctAnswer": "Estar + a + infinitive",
     "type": "multipleChoice",
     "category": "present_continuous",
@@ -62,7 +87,12 @@
   {
     "id": "gram_continuous_002",
     "questionText": "How do you say 'She is working' in European Portuguese?",
-    "options": ["Ela está trabalhando", "Ela está a trabalhar", "Ela vai trabalhar", "Ela trabalha agora"],
+    "options": [
+      "Ela está trabalhando",
+      "Ela está a trabalhar",
+      "Ela vai trabalhar",
+      "Ela trabalha agora"
+    ],
     "correctAnswer": "Ela está a trabalhar",
     "type": "multipleChoice",
     "category": "present_continuous",
@@ -74,7 +104,12 @@
   {
     "id": "gram_continuous_003",
     "questionText": "'Eu estou a falar' translates to:",
-    "options": ["I speak", "I spoke", "I am speaking", "I will speak"],
+    "options": [
+      "I speak",
+      "I spoke",
+      "I am speaking",
+      "I will speak"
+    ],
     "correctAnswer": "I am speaking",
     "type": "multipleChoice",
     "category": "present_continuous",
@@ -86,7 +121,12 @@
   {
     "id": "gram_regular_001",
     "questionText": "What is the 'eu' (I) form of 'falar' (to speak) in present tense?",
-    "options": ["falo", "falas", "fala", "falamos"],
+    "options": [
+      "falo",
+      "falas",
+      "fala",
+      "falamos"
+    ],
     "correctAnswer": "falo",
     "type": "multipleChoice",
     "category": "regular_verbs",
@@ -98,7 +138,12 @@
   {
     "id": "gram_regular_002",
     "questionText": "What is the 'tu' (you informal) form of 'comer' (to eat) in present tense?",
-    "options": ["comio", "comes", "comes", "comas"],
+    "options": [
+      "comio",
+      "comes",
+      "comes",
+      "comas"
+    ],
     "correctAnswer": "comes",
     "type": "multipleChoice",
     "category": "regular_verbs",
@@ -110,7 +155,12 @@
   {
     "id": "gram_regular_003",
     "questionText": "What is the 'eles' (they) form of 'partir' (to leave) in present tense?",
-    "options": ["partem", "partis", "partem", "partem"],
+    "options": [
+      "partem",
+      "partis",
+      "partem",
+      "partem"
+    ],
     "correctAnswer": "partem",
     "type": "multipleChoice",
     "category": "regular_verbs",
@@ -122,7 +172,12 @@
   {
     "id": "gram_regular_004",
     "questionText": "What is the 'nós' (we) form of 'falar' (to speak) in present tense?",
-    "options": ["falamos", "falam", "falamos", "falamos"],
+    "options": [
+      "falamos",
+      "falam",
+      "falamos",
+      "falamos"
+    ],
     "correctAnswer": "falamos",
     "type": "multipleChoice",
     "category": "regular_verbs",
@@ -134,7 +189,12 @@
   {
     "id": "gram_regular_005",
     "questionText": "What is the 'ele/ela' (he/she) form of 'comer' (to eat) in present tense?",
-    "options": ["comem", "come", "comem", "comem"],
+    "options": [
+      "comem",
+      "come",
+      "comem",
+      "comem"
+    ],
     "correctAnswer": "come",
     "type": "multipleChoice",
     "category": "regular_verbs",
@@ -146,7 +206,12 @@
   {
     "id": "gram_pronoun_placement_001",
     "questionText": "In Portugal, where do object pronouns normally attach to the verb?",
-    "options": ["Before the verb", "After the verb with a hyphen", "In the middle of the verb", "Pronouns are not used"],
+    "options": [
+      "Before the verb",
+      "After the verb with a hyphen",
+      "In the middle of the verb",
+      "Pronouns are not used"
+    ],
     "correctAnswer": "After the verb with a hyphen",
     "type": "multipleChoice",
     "category": "pronoun_placement",
@@ -158,7 +223,12 @@
   {
     "id": "gram_pronoun_placement_002",
     "questionText": "Which sentence uses the correct pronoun placement (enclisis) for European Portuguese?",
-    "options": ["Não me chamo João.", "Chamo-me João.", "Eu chamo-me João.", "Como me chamas?"],
+    "options": [
+      "Não me chamo João.",
+      "Chamo-me João.",
+      "Eu chamo-me João.",
+      "Como me chamas?"
+    ],
     "correctAnswer": "Chamo-me João.",
     "type": "multipleChoice",
     "category": "pronoun_placement",
@@ -170,7 +240,12 @@
   {
     "id": "gram_pronoun_placement_003",
     "questionText": "When does the pronoun jump BEFORE the verb (proclisis) in European Portuguese?",
-    "options": ["Always", "Never", "With negative words, question words, and certain adverbs", "Only with 'eu'"],
+    "options": [
+      "Always",
+      "Never",
+      "With negative words, question words, and certain adverbs",
+      "Only with 'eu'"
+    ],
     "correctAnswer": "With negative words, question words, and certain adverbs",
     "type": "multipleChoice",
     "category": "pronoun_placement",
@@ -182,7 +257,12 @@
   {
     "id": "gram_pronoun_placement_004",
     "questionText": "'Dá-me o livro' means:",
-    "options": ["Give me the book", "Give the book to you", "Give him the book", "Give us the book"],
+    "options": [
+      "Give me the book",
+      "Give the book to you",
+      "Give him the book",
+      "Give us the book"
+    ],
     "correctAnswer": "Give me the book",
     "type": "multipleChoice",
     "category": "pronoun_placement",
@@ -194,7 +274,12 @@
   {
     "id": "gram_pronoun_placement_005",
     "questionText": "Choose the correct form: '___ me disseste.' (You already told me)",
-    "options": ["Já", "Não", "O", "A"],
+    "options": [
+      "Já",
+      "Não",
+      "O",
+      "A"
+    ],
     "correctAnswer": "Já",
     "type": "multipleChoice",
     "category": "pronoun_placement",
@@ -206,7 +291,12 @@
   {
     "id": "gram_contractions_001",
     "questionText": "What is the contraction of 'de + o' (of/from + the masculine)?",
-    "options": ["no", "do", "ao", "pelo"],
+    "options": [
+      "no",
+      "do",
+      "ao",
+      "pelo"
+    ],
     "correctAnswer": "do",
     "type": "multipleChoice",
     "category": "preposition_contractions",
@@ -218,7 +308,12 @@
   {
     "id": "gram_contractions_002",
     "questionText": "What is the contraction of 'em + a' (in/on/at + the feminine)?",
-    "options": ["na", "no", "à", "pela"],
+    "options": [
+      "na",
+      "no",
+      "à",
+      "pela"
+    ],
     "correctAnswer": "na",
     "type": "multipleChoice",
     "category": "preposition_contractions",
@@ -230,7 +325,12 @@
   {
     "id": "gram_contractions_003",
     "questionText": "What is the contraction of 'a + o' (to + the masculine)?",
-    "options": ["na", "da", "ao", "pelo"],
+    "options": [
+      "na",
+      "da",
+      "ao",
+      "pelo"
+    ],
     "correctAnswer": "ao",
     "type": "multipleChoice",
     "category": "preposition_contractions",
@@ -242,7 +342,12 @@
   {
     "id": "gram_contractions_004",
     "questionText": "What is the contraction of 'de + a' (of/from + the feminine)?",
-    "options": ["no", "da", "ao", "pela"],
+    "options": [
+      "no",
+      "da",
+      "ao",
+      "pela"
+    ],
     "correctAnswer": "da",
     "type": "multipleChoice",
     "category": "preposition_contractions",
@@ -254,7 +359,12 @@
   {
     "id": "gram_contractions_005",
     "questionText": "What is the contraction of 'por + a' (by/for + the feminine)?",
-    "options": ["pelo", "pela", "na", "à"],
+    "options": [
+      "pelo",
+      "pela",
+      "na",
+      "à"
+    ],
     "correctAnswer": "pela",
     "type": "multipleChoice",
     "category": "preposition_contractions",
@@ -266,7 +376,12 @@
   {
     "id": "gram_contractions_006",
     "questionText": "'Moro ___ cidade' (I live in the city). Which contraction fills the blank?",
-    "options": ["no", "na", "ao", "à"],
+    "options": [
+      "no",
+      "na",
+      "ao",
+      "à"
+    ],
     "correctAnswer": "na",
     "type": "multipleChoice",
     "category": "preposition_contractions",
@@ -278,7 +393,12 @@
   {
     "id": "gram_gender_001",
     "questionText": "Words ending in '-o' are usually what gender in Portuguese?",
-    "options": ["Feminine", "Masculine", "Neutral", "Plural"],
+    "options": [
+      "Feminine",
+      "Masculine",
+      "Neutral",
+      "Plural"
+    ],
     "correctAnswer": "Masculine",
     "type": "multipleChoice",
     "category": "gender_plural",
@@ -290,7 +410,12 @@
   {
     "id": "gram_gender_002",
     "questionText": "Words ending in '-ção' or '-dade' are usually what gender in Portuguese?",
-    "options": ["Masculine", "Feminine", "Neutral", "Plural"],
+    "options": [
+      "Masculine",
+      "Feminine",
+      "Neutral",
+      "Plural"
+    ],
     "correctAnswer": "Feminine",
     "type": "multipleChoice",
     "category": "gender_plural",
@@ -302,7 +427,12 @@
   {
     "id": "gram_gender_003",
     "questionText": "How do you form the plural of a word ending in a vowel in Portuguese?",
-    "options": ["Add -ões", "Add -s", "Add -ns", "Add -es"],
+    "options": [
+      "Add -ões",
+      "Add -s",
+      "Add -ns",
+      "Add -es"
+    ],
     "correctAnswer": "Add -s",
     "type": "multipleChoice",
     "category": "gender_plural",
@@ -314,7 +444,12 @@
   {
     "id": "gram_gender_004",
     "questionText": "How do you form the plural of a word ending in '-m' in Portuguese?",
-    "options": ["Add -s", "Add -es", "Change -m to -ns", "Add -ões"],
+    "options": [
+      "Add -s",
+      "Add -es",
+      "Change -m to -ns",
+      "Add -ões"
+    ],
     "correctAnswer": "Change -m to -ns",
     "type": "multipleChoice",
     "category": "gender_plural",
@@ -326,7 +461,12 @@
   {
     "id": "gram_irregular_present_001",
     "questionText": "What is the 'eu' form of 'ser' (to be - permanent)?",
-    "options": ["estou", "sou", "tenho", "vou"],
+    "options": [
+      "estou",
+      "sou",
+      "tenho",
+      "vou"
+    ],
     "correctAnswer": "sou",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -338,7 +478,12 @@
   {
     "id": "gram_irregular_present_002",
     "questionText": "What is the 'eles' (they) form of 'ter' (to have)?",
-    "options": ["tem", "têm", "tenho", "tens"],
+    "options": [
+      "tem",
+      "têm",
+      "tenho",
+      "tens"
+    ],
     "correctAnswer": "têm",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -350,7 +495,12 @@
   {
     "id": "gram_irregular_present_003",
     "questionText": "What is the 'eu' form of 'ir' (to go)?",
-    "options": ["vou", "vou", "vai", "vamos"],
+    "options": [
+      "vou",
+      "vou",
+      "vai",
+      "vamos"
+    ],
     "correctAnswer": "vou",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -362,7 +512,12 @@
   {
     "id": "gram_irregular_present_004",
     "questionText": "What is the 'eu' form of 'fazer' (to do/make)?",
-    "options": ["fazo", "faço", "fazes", "faz"],
+    "options": [
+      "fazo",
+      "faço",
+      "fazes",
+      "faz"
+    ],
     "correctAnswer": "faço",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -374,7 +529,12 @@
   {
     "id": "gram_irregular_present_005",
     "questionText": "What is the 'tu' form of 'ser' (to be - permanent)?",
-    "options": ["és", "es", "é", "somos"],
+    "options": [
+      "és",
+      "es",
+      "é",
+      "somos"
+    ],
     "correctAnswer": "és",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -386,7 +546,12 @@
   {
     "id": "gram_irregular_present_006",
     "questionText": "'Tenho 40 anos' means:",
-    "options": ["I have 40 books", "I am 40 years old", "I need 40 things", "I want 40 years"],
+    "options": [
+      "I have 40 books",
+      "I am 40 years old",
+      "I need 40 things",
+      "I want 40 years"
+    ],
     "correctAnswer": "I am 40 years old",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -398,7 +563,12 @@
   {
     "id": "gram_irregular_present_007",
     "questionText": "What is the difference between 'ser' and 'estar' (both 'to be')?",
-    "options": ["No difference", "Ser = temporary, Estar = permanent", "Ser = permanent/identity, Estar = temporary/state", "Ser = location, Estar = identity"],
+    "options": [
+      "No difference",
+      "Ser = temporary, Estar = permanent",
+      "Ser = permanent/identity, Estar = temporary/state",
+      "Ser = location, Estar = identity"
+    ],
     "correctAnswer": "Ser = permanent/identity, Estar = temporary/state",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -410,7 +580,12 @@
   {
     "id": "gram_irregular_present_008",
     "questionText": "'Tenho de ir ao supermercado' means:",
-    "options": ["I have a supermarket", "I have to go to the supermarket", "I want to go to the supermarket", "I can go to the supermarket"],
+    "options": [
+      "I have a supermarket",
+      "I have to go to the supermarket",
+      "I want to go to the supermarket",
+      "I can go to the supermarket"
+    ],
     "correctAnswer": "I have to go to the supermarket",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -422,7 +597,12 @@
   {
     "id": "gram_irregular_present_009",
     "questionText": "'Vou cozinhar' uses 'ir' + infinitive. What does it mean?",
-    "options": ["I went to cook", "I am going to cook", "I cook", "I like to cook"],
+    "options": [
+      "I went to cook",
+      "I am going to cook",
+      "I cook",
+      "I like to cook"
+    ],
     "correctAnswer": "I am going to cook",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -434,7 +614,12 @@
   {
     "id": "gram_irregular_present_010",
     "questionText": "What is the 'nós' (we) form of 'ser' (to be - permanent)?",
-    "options": ["somos", "somos", "são", "é"],
+    "options": [
+      "somos",
+      "somos",
+      "são",
+      "é"
+    ],
     "correctAnswer": "somos",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -446,7 +631,12 @@
   {
     "id": "gram_irregular_present_011",
     "questionText": "What is the 'eles' (they) form of 'ser' (to be - permanent)?",
-    "options": ["são", "são", "são", "são"],
+    "options": [
+      "são",
+      "são",
+      "são",
+      "são"
+    ],
     "correctAnswer": "são",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -458,7 +648,12 @@
   {
     "id": "gram_irregular_present_012",
     "questionText": "What is the 'eu' form of 'estar' (to be - temporary)?",
-    "options": ["sou", "estou", "tenho", "estamos"],
+    "options": [
+      "sou",
+      "estou",
+      "tenho",
+      "estamos"
+    ],
     "correctAnswer": "estou",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -470,7 +665,12 @@
   {
     "id": "gram_irregular_past_001",
     "questionText": "What is the 'eu' form of 'ser/ir' (to be/to go) in the simple past?",
-    "options": ["fui", "foste", "foi", "fomos"],
+    "options": [
+      "fui",
+      "foste",
+      "foi",
+      "fomos"
+    ],
     "correctAnswer": "fui",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -482,7 +682,12 @@
   {
     "id": "gram_irregular_past_002",
     "questionText": "What is the 'tu' form of 'estar' (to be - temporary) in the simple past?",
-    "options": ["estive", "estiveste", "esteve", "estivemos"],
+    "options": [
+      "estive",
+      "estiveste",
+      "esteve",
+      "estivemos"
+    ],
     "correctAnswer": "estiveste",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -494,7 +699,12 @@
   {
     "id": "gram_irregular_past_003",
     "questionText": "What is the 'ele/ela' form of 'ter' (to have) in the simple past?",
-    "options": ["tive", "tiveste", "teve", "tiveram"],
+    "options": [
+      "tive",
+      "tiveste",
+      "teve",
+      "tiveram"
+    ],
     "correctAnswer": "teve",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -506,7 +716,12 @@
   {
     "id": "gram_irregular_past_004",
     "questionText": "What is the 'nós' (we) form of 'fazer' (to do/make) in the simple past?",
-    "options": ["fiz", "fizeste", "fez", "fizemos"],
+    "options": [
+      "fiz",
+      "fizeste",
+      "fez",
+      "fizemos"
+    ],
     "correctAnswer": "fizemos",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -518,7 +733,12 @@
   {
     "id": "gram_irregular_past_005",
     "questionText": "What is the 'eles' (they) form of 'ser/ir' (to be/to go) in the simple past?",
-    "options": ["fui", "foste", "foi", "foram"],
+    "options": [
+      "fui",
+      "foste",
+      "foi",
+      "foram"
+    ],
     "correctAnswer": "foram",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -530,7 +750,12 @@
   {
     "id": "gram_irregular_past_006",
     "questionText": "What is the 'eu' form of 'fazer' (to do/make) in the simple past?",
-    "options": ["faz", "fazes", "fiz", "fez"],
+    "options": [
+      "faz",
+      "fazes",
+      "fiz",
+      "fez"
+    ],
     "correctAnswer": "fiz",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -542,7 +767,12 @@
   {
     "id": "gram_irregular_past_007",
     "questionText": "What is the 'nós' form of 'ser/ir' in the simple past?",
-    "options": ["fomos", "fomos", "foram", "somos"],
+    "options": [
+      "fomos",
+      "fomos",
+      "foram",
+      "somos"
+    ],
     "correctAnswer": "fomos",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -554,7 +784,12 @@
   {
     "id": "gram_irregular_past_008",
     "questionText": "What is the 'eles' (they) form of 'estar' (to be - temporary) in the simple past?",
-    "options": ["esteve", "estiveram", "estiveram", "estivemos"],
+    "options": [
+      "esteve",
+      "estiveram",
+      "estiveram",
+      "estivemos"
+    ],
     "correctAnswer": "estiveram",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -566,7 +801,12 @@
   {
     "id": "gram_irregular_past_009",
     "questionText": "What is the 'eles' (they) form of 'ter' (to have) in the simple past?",
-    "options": ["teve", "tiveram", "tiveram", "tivemos"],
+    "options": [
+      "teve",
+      "tiveram",
+      "tiveram",
+      "tivemos"
+    ],
     "correctAnswer": "tiveram",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -578,7 +818,12 @@
   {
     "id": "gram_irregular_past_010",
     "questionText": "In the simple past, which two verbs share the exact same conjugations?",
-    "options": ["ter and fazer", "ser and ir", "estar and ter", "fazer and ir"],
+    "options": [
+      "ter and fazer",
+      "ser and ir",
+      "estar and ter",
+      "fazer and ir"
+    ],
     "correctAnswer": "ser and ir",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -590,7 +835,12 @@
   {
     "id": "gram_mixed_001",
     "questionText": "'Faz sol' means:",
-    "options": ["It's cold", "It's sunny", "It's raining", "It's windy"],
+    "options": [
+      "It's cold",
+      "It's sunny",
+      "It's raining",
+      "It's windy"
+    ],
     "correctAnswer": "It's sunny",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -602,7 +852,12 @@
   {
     "id": "gram_mixed_002",
     "questionText": "'Faz dois anos que moro aqui' means:",
-    "options": ["It's two years since I lived here", "It's been two years that I live here", "I moved here two years ago", "I will live here for two years"],
+    "options": [
+      "It's two years since I lived here",
+      "It's been two years that I live here",
+      "I moved here two years ago",
+      "I will live here for two years"
+    ],
     "correctAnswer": "It's been two years that I live here",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -614,7 +869,12 @@
   {
     "id": "gram_mixed_003",
     "questionText": "What does 'O jantar foi excelente' use 'foi' for?",
-    "options": ["He went to dinner", "The dinner was excellent", "He is going to dinner", "The dinner will be excellent"],
+    "options": [
+      "He went to dinner",
+      "The dinner was excellent",
+      "He is going to dinner",
+      "The dinner will be excellent"
+    ],
     "correctAnswer": "The dinner was excellent",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -626,7 +886,12 @@
   {
     "id": "gram_mixed_004",
     "questionText": "What is the contraction 'à' made from?",
-    "options": ["de + a", "em + a", "a + a", "por + a"],
+    "options": [
+      "de + a",
+      "em + a",
+      "a + a",
+      "por + a"
+    ],
     "correctAnswer": "a + a",
     "type": "multipleChoice",
     "category": "preposition_contractions",
@@ -638,7 +903,12 @@
   {
     "id": "gram_mixed_005",
     "questionText": "'Como te chamas?' uses proclisis because of:",
-    "options": ["A negative word", "A question word", "An adverb", "A conjunction"],
+    "options": [
+      "A negative word",
+      "A question word",
+      "An adverb",
+      "A conjunction"
+    ],
     "correctAnswer": "A question word",
     "type": "multipleChoice",
     "category": "pronoun_placement",
@@ -650,7 +920,12 @@
   {
     "id": "gram_mixed_006",
     "questionText": "What is the 'tu' form of 'ir' (to go) in present tense?",
-    "options": ["vou", "vais", "vai", "vamos"],
+    "options": [
+      "vou",
+      "vais",
+      "vai",
+      "vamos"
+    ],
     "correctAnswer": "vais",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -662,7 +937,12 @@
   {
     "id": "gram_mixed_007",
     "questionText": "What is the 'ele/ela' form of 'estar' (to be - temporary) in present tense?",
-    "options": ["estou", "estás", "está", "estão"],
+    "options": [
+      "estou",
+      "estás",
+      "está",
+      "estão"
+    ],
     "correctAnswer": "está",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -674,7 +954,12 @@
   {
     "id": "gram_mixed_008",
     "questionText": "What is the 'nós' form of 'estarm' (to be - temporary) in present tense?",
-    "options": ["estamos", "estamos", "estamos", "estamos"],
+    "options": [
+      "estamos",
+      "estamos",
+      "estamos",
+      "estamos"
+    ],
     "correctAnswer": "estamos",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -686,7 +971,12 @@
   {
     "id": "gram_mixed_009",
     "questionText": "What is the 'nós' form of 'ter' (to have) in present tense?",
-    "options": ["tenho", "tens", "tem", "temos"],
+    "options": [
+      "tenho",
+      "tens",
+      "tem",
+      "temos"
+    ],
     "correctAnswer": "temos",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -698,7 +988,12 @@
   {
     "id": "gram_mixed_010",
     "questionText": "What is the 'nós' form of 'ir' (to go) in present tense?",
-    "options": ["vamos", "vamos", "vão", "vais"],
+    "options": [
+      "vamos",
+      "vamos",
+      "vão",
+      "vais"
+    ],
     "correctAnswer": "vamos",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -710,7 +1005,12 @@
   {
     "id": "gram_mixed_011",
     "questionText": "What is the 'nós' form of 'fazer' (to do/make) in present tense?",
-    "options": ["faço", "fazemos", "faz", "fazem"],
+    "options": [
+      "faço",
+      "fazemos",
+      "faz",
+      "fazem"
+    ],
     "correctAnswer": "fazemos",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -722,7 +1022,12 @@
   {
     "id": "gram_mixed_012",
     "questionText": "What is the 'nós' form of 'estar' (to be - temporary) in present tense?",
-    "options": ["estamos", "estamos", "estamos", "estamos"],
+    "options": [
+      "estamos",
+      "estamos",
+      "estamos",
+      "estamos"
+    ],
     "correctAnswer": "estamos",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -734,7 +1039,12 @@
   {
     "id": "gram_mixed_013",
     "questionText": "What is the 'eles' form of 'fazer' (to do/make) in present tense?",
-    "options": ["faço", "fazem", "fazem", "fazem"],
+    "options": [
+      "faço",
+      "fazem",
+      "fazem",
+      "fazem"
+    ],
     "correctAnswer": "fazem",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -746,7 +1056,12 @@
   {
     "id": "gram_mixed_014",
     "questionText": "What is the 'eles' form of 'ir' (to go) in present tense?",
-    "options": ["vamos", "vão", "vão", "vão"],
+    "options": [
+      "vamos",
+      "vão",
+      "vão",
+      "vão"
+    ],
     "correctAnswer": "vão",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -758,7 +1073,12 @@
   {
     "id": "gram_mixed_015",
     "questionText": "What is the 'eles' form of 'estar' (to be - temporary) in present tense?",
-    "options": ["estamos", "estão", "estão", "estão"],
+    "options": [
+      "estamos",
+      "estão",
+      "estão",
+      "estão"
+    ],
     "correctAnswer": "estão",
     "type": "multipleChoice",
     "category": "irregular_present",
@@ -770,7 +1090,12 @@
   {
     "id": "gram_mixed_016",
     "questionText": "What is the 'nós' form of 'ter' (to have) in the simple past?",
-    "options": ["tive", "tivemos", "tivemos", "tiveram"],
+    "options": [
+      "tive",
+      "tivemos",
+      "tivemos",
+      "tiveram"
+    ],
     "correctAnswer": "tivemos",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -782,7 +1107,12 @@
   {
     "id": "gram_mixed_017",
     "questionText": "What is the 'nós' form of 'estar' (to be - temporary) in the simple past?",
-    "options": ["estive", "estivemos", "estivemos", "estiveram"],
+    "options": [
+      "estive",
+      "estivemos",
+      "estivemos",
+      "estiveram"
+    ],
     "correctAnswer": "estivemos",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -794,7 +1124,12 @@
   {
     "id": "gram_mixed_018",
     "questionText": "What is the 'nós' form of 'fazer' (to do/make) in the simple past?",
-    "options": ["fiz", "fizemos", "fez", "fizemos"],
+    "options": [
+      "fiz",
+      "fizemos",
+      "fez",
+      "fizemos"
+    ],
     "correctAnswer": "fizemos",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -806,7 +1141,12 @@
   {
     "id": "gram_mixed_019",
     "questionText": "What is the 'tu' form of 'ter' (to have) in the simple past?",
-    "options": ["tive", "tiveste", "teve", "tivemos"],
+    "options": [
+      "tive",
+      "tiveste",
+      "teve",
+      "tivemos"
+    ],
     "correctAnswer": "tiveste",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -818,7 +1158,12 @@
   {
     "id": "gram_mixed_020",
     "questionText": "What is the 'tu' form of 'fazer' (to do/make) in the simple past?",
-    "options": ["fiz", "fizeste", "fez", "fizemos"],
+    "options": [
+      "fiz",
+      "fizeste",
+      "fez",
+      "fizemos"
+    ],
     "correctAnswer": "fizeste",
     "type": "multipleChoice",
     "category": "irregular_past",
@@ -1199,6 +1544,142 @@
     "sourceItem": {
       "portuguese": "Toda a gente pode ir noutro dia.",
       "english": "Everyone can go on another day."
+    }
+  },
+  {
+    "id": "gram_verb_prep_001",
+    "questionText": "Which preposition correctly completes 'Candidatei-me ____ lugar de diretor' (I applied for the director position)?",
+    "options": [
+      "ao (a + o)",
+      "do (de + o)",
+      "pelo (por + o)",
+      "no (em + o)"
+    ],
+    "correctAnswer": "ao (a + o)",
+    "type": "multipleChoice",
+    "category": "preposition_contractions",
+    "sourceItem": {
+      "portuguese": "Candidatei-me ao lugar de diretor.",
+      "english": "I applied for the director position."
+    }
+  },
+  {
+    "id": "gram_verb_prep_002",
+    "questionText": "How does 'arrepender-se' work in 'Não te vais arrepender ____ comprar esta casa'?",
+    "options": [
+      "Always reflexive + preposition 'de' (arrepender-se de)",
+      "Non-reflexive + preposition 'com' (arrepender com)",
+      "Reflexive + preposition 'para' (arrepender-se para)",
+      "Reflexive + preposition 'a' (arrepender-se a)"
+    ],
+    "correctAnswer": "Always reflexive + preposition 'de' (arrepender-se de)",
+    "type": "multipleChoice",
+    "category": "pronoun_placement",
+    "sourceItem": {
+      "portuguese": "Não te vais arrepender de comprar esta casa.",
+      "english": "You are not going to regret buying this house."
+    }
+  },
+  {
+    "id": "gram_verb_prep_003",
+    "questionText": "What is the difference between 'despedir-se do emprego' and 'despedir-se dos amigos'?",
+    "options": [
+      "Same reflexive verb + 'de': resign from a job vs. say goodbye to friends",
+      "'Do emprego' uses 'despedir' without '-se', while 'dos amigos' is reflexive",
+      "Only 'despedir-se dos amigos' takes the preposition 'de'",
+      "'Despedir-se do emprego' means to be fired by a boss"
+    ],
+    "correctAnswer": "Same reflexive verb + 'de': resign from a job vs. say goodbye to friends",
+    "type": "multipleChoice",
+    "category": "preposition_contractions",
+    "sourceItem": {
+      "portuguese": "Ele despediu-se do emprego e despediu-se dos amigos.",
+      "english": "He resigned from his job and said goodbye to his friends."
+    }
+  },
+  {
+    "id": "gram_verb_prep_004",
+    "questionText": "Why do we say 'Vocês veem' (no accent) for 'ver', but 'Vocês vêm' (circumflex) for 'vir'?",
+    "options": [
+      "Under AO90, 'ver' takes double 'ee' without accent (veem), while 'vir' uses '^' in plural (vêm) to distinguish from singular 'vem'",
+      "Both 'ver' and 'vir' take a circumflex in the 3rd-person plural",
+      "'Veem' is singular and 'vêm' is plural of the same verb",
+      "'Vocês veem' means 'they come' and 'vocês vêm' means 'they see'"
+    ],
+    "correctAnswer": "Under AO90, 'ver' takes double 'ee' without accent (veem), while 'vir' uses '^' in plural (vêm) to distinguish from singular 'vem'",
+    "type": "multipleChoice",
+    "category": "irregular_present",
+    "sourceItem": {
+      "portuguese": "Vocês veem o mar daqui? Vocês vêm jantar connosco?",
+      "english": "Do you (plural) see the sea from here? Are you (plural) coming to dinner with us?"
+    }
+  },
+  {
+    "id": "gram_verb_prep_005",
+    "questionText": "Which verb pair correctly matches 'to taste food' vs. 'to attempt to speak Portuguese'?",
+    "options": [
+      "provar (taste/try on) vs. tentar (try/attempt to do)",
+      "tentar (taste food) vs. provar (attempt to do)",
+      "Both 'provar' and 'tentar' are identical in all contexts",
+      "chumbar (taste) vs. resultar (attempt)"
+    ],
+    "correctAnswer": "provar (taste/try on) vs. tentar (try/attempt to do)",
+    "type": "multipleChoice",
+    "category": "regular_verbs",
+    "sourceItem": {
+      "portuguese": "Quero provar esta sopa, mas nem tento fazer a receita sozinho.",
+      "english": "I want to taste this soup, but I don't even try to make the recipe alone."
+    }
+  },
+  {
+    "id": "gram_verb_prep_006",
+    "questionText": "How do 'nem... nem' and negation work in 'Não quero nem uma coisa nem outra'?",
+    "options": [
+      "Portuguese keeps 'não' before the verb when 'nem... nem' follows it",
+      "Portuguese drops 'não' whenever 'nem... nem' appears in the sentence",
+      "'Nem... nem' can only link verbs, never nouns",
+      "'Nem... nem' means 'either... or' in affirmative sentences"
+    ],
+    "correctAnswer": "Portuguese keeps 'não' before the verb when 'nem... nem' follows it",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "Não quero nem uma coisa nem outra.",
+      "english": "I want neither one thing nor the other."
+    }
+  },
+  {
+    "id": "gram_verb_prep_007",
+    "questionText": "Which preposition pairs with 'esperar' for 'to wait for' vs. 'to hope that'?",
+    "options": [
+      "esperar por (wait for) vs. espero que + subjunctive (hope that)",
+      "esperar com (wait for) vs. esperar de (hope that)",
+      "esperar a (wait for) vs. esperar para (hope that)",
+      "esperar sem (wait for) vs. esperar em (hope that)"
+    ],
+    "correctAnswer": "esperar por (wait for) vs. espero que + subjunctive (hope that)",
+    "type": "multipleChoice",
+    "category": "subjunctive_and_wishes",
+    "sourceItem": {
+      "portuguese": "Estou a esperar pelo comboio e espero que chegue a horas.",
+      "english": "I am waiting for the train and I hope it arrives on time."
+    }
+  },
+  {
+    "id": "gram_verb_prep_008",
+    "questionText": "In European Portuguese, which verb means 'to fail an exam' vs. 'to miss a meeting' vs. 'to lose a match'?",
+    "options": [
+      "chumbar (fail an exam), faltar a (miss a meeting/class), perder (lose a match)",
+      "perder (fail an exam), chumbar (miss a meeting), faltar (lose a match)",
+      "faltar (fail an exam), perder (miss a meeting), chumbar (lose a match)",
+      "acabar (fail an exam), piorar (miss a meeting), descer (lose a match)"
+    ],
+    "correctAnswer": "chumbar (fail an exam), faltar a (miss a meeting/class), perder (lose a match)",
+    "type": "multipleChoice",
+    "category": "regular_verbs",
+    "sourceItem": {
+      "portuguese": "Tenho medo de chumbar no exame; o Sr. Santos faltou à reunião.",
+      "english": "I am afraid of failing the exam; Mr. Santos missed the meeting."
     }
   }
 ]
