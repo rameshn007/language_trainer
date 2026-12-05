@@ -126,6 +126,30 @@ void main() {
       validateExerciseFile('assets/data/exercises/unit_traditions_and_neighborhoods.json');
     });
 
+    test('unit_verbs_prepositions_expressions.json adheres to exercise invariants and spoiler-free hints', () {
+      const unitPath = 'assets/data/exercises/unit_verbs_prepositions_expressions.json';
+      validateExerciseFile(unitPath);
+      final List<dynamic> items = jsonDecode(File(unitPath).readAsStringSync());
+      expect(items, hasLength(22));
+      final seenPortuguese = <String>{};
+      for (final q in items) {
+        final id = q['id'] as String;
+        final source = q['sourceItem'] as Map<String, dynamic>;
+        final pt = (source['portuguese'] as String).trim();
+        final en = (source['english'] as String).trim();
+        expect(seenPortuguese.add(pt), isTrue,
+            reason: '$id reuses target sentence "$pt"');
+        expect(en.contains('('), isFalse,
+            reason: '$id sourceItem.english "$en" must not contain grammar parentheticals');
+        expect(en.contains('->'), isFalse,
+            reason: '$id sourceItem.english "$en" must not contain rule arrows');
+        for (final opt in List<String>.from(q['options'])) {
+          expect(opt.length, lessThanOrEqualTo(50),
+              reason: '$id option "$opt" must stay compact');
+        }
+      }
+    });
+
     test('unit_imperative_requests.json adheres to exercise invariants, has spoiler-free unique sentences, and feeds Lucky quiz', () async {
       TestWidgetsFlutterBinding.ensureInitialized();
       const unitPath = 'assets/data/exercises/unit_imperative_requests.json';
@@ -707,6 +731,7 @@ void main() {
       expect(unitPaths.contains('assets/data/exercises/unit_traditions_and_neighborhoods.json'), isTrue);
       expect(unitPaths.contains('assets/data/exercises/unit_imperative_requests.json'), isTrue);
       expect(unitPaths.contains('assets/data/exercises/unit_quantifiers_and_intensifiers.json'), isTrue);
+      expect(unitPaths.contains('assets/data/exercises/unit_verbs_prepositions_expressions.json'), isTrue);
     });
 
     test('CategorySelectionScreen covers all categories present in questions.json', () {
@@ -775,7 +800,7 @@ void main() {
         }
       }
 
-      for (int targetId = 1036; targetId <= 1067; targetId++) {
+      for (int targetId = 1036; targetId <= 1122; targetId++) {
         final entry = vocabList.firstWhere(
           (e) => e['id'] == targetId,
           orElse: () => null,

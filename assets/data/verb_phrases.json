@@ -1043,5 +1043,90 @@
     "verb": "trazer",
     "portuguese": "Pode trazer-me outro copo de água e outra colher, por favor?",
     "english": "Could you bring me another glass of water and another spoon, please?"
+  },
+  {
+    "verb": "contar",
+    "portuguese": "Podes contar comigo sempre que precisares de apoio.",
+    "english": "You can count on me whenever you need support."
+  },
+  {
+    "verb": "ganhar",
+    "portuguese": "Ela ganhou coragem e candidatou-se ao novo lugar.",
+    "english": "She gathered courage and applied for the new position."
+  },
+  {
+    "verb": "surpreender",
+    "portuguese": "A Ana surpreendeu-me com uma prenda maravilhosa no meu aniversário.",
+    "english": "Ana surprised me with a wonderful gift on my birthday."
+  },
+  {
+    "verb": "piorar",
+    "portuguese": "O trânsito piorou muito depois de começar a chover.",
+    "english": "Traffic got much worse after it started raining."
+  },
+  {
+    "verb": "resultar",
+    "portuguese": "Se trabalharmos juntos, o nosso plano vai resultar.",
+    "english": "If we work together, our plan will work out."
+  },
+  {
+    "verb": "despedir",
+    "portuguese": "Antes de partir, despedi-me de todos os meus amigos.",
+    "english": "Before leaving, I said goodbye to all my friends."
+  },
+  {
+    "verb": "candidatar",
+    "portuguese": "Muitos jovens candidataram-se àquela vaga de emprego.",
+    "english": "Many young people applied for that job opening."
+  },
+  {
+    "verb": "arrepender",
+    "portuguese": "Nunca me arrependi de aprender português.",
+    "english": "I have never regretted learning Portuguese."
+  },
+  {
+    "verb": "chumbar",
+    "portuguese": "Se não estudares a gramática, vais chumbar no teste.",
+    "english": "If you don't study the grammar, you are going to fail the test."
+  },
+  {
+    "verb": "faltar",
+    "portuguese": "Não posso faltar à reunião de amanhã de manhã.",
+    "english": "I cannot miss tomorrow morning's meeting."
+  },
+  {
+    "verb": "perder",
+    "portuguese": "Se sair atrasado, perco o comboio das oito horas.",
+    "english": "If I leave late, I miss the eight o'clock train."
+  },
+  {
+    "verb": "descer",
+    "portuguese": "Eu desço sempre pelas escadas para fazer exercício.",
+    "english": "I always go down the stairs to get exercise."
+  },
+  {
+    "verb": "provar",
+    "portuguese": "Posso provar este casaco no tamanho médio?",
+    "english": "Can I try on this coat in a medium size?"
+  },
+  {
+    "verb": "desligar",
+    "portuguese": "Desligue as luzes quando sair do escritório, por favor.",
+    "english": "Please turn off the lights when you leave the office."
+  },
+  {
+    "verb": "destacar",
+    "portuguese": "Ela destaca-se sempre pela sua coragem e calma.",
+    "english": "She always stands out for her courage and calmness."
+  },
+  {
+    "verb": "servir",
+    "portuguese": "Estes exercícios servem para praticar as preposições.",
+    "english": "These exercises are used to practice prepositions."
+  },
+  {
+    "verb": "esperar",
+    "portuguese": "Estou a esperar por ti à entrada da estação.",
+    "english": "I am waiting for you at the station entrance."
   }
 ]

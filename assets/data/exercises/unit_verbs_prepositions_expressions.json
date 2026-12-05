@@ -1,0 +1,420 @@
+[
+  {
+    "id": "vpe_q1",
+    "questionText": "Se precisares de ajuda para a mudança, podes contar ____!",
+    "options": [
+      "comigo",
+      "contigo",
+      "de mim",
+      "para mim"
+    ],
+    "correctAnswer": "comigo",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_1",
+      "portuguese": "Se precisares de ajuda para a mudança, podes contar comigo!",
+      "english": "If you need help with the move, you can count on me!",
+      "notes": "contar com + mim -> contar comigo"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q2",
+    "questionText": "Na semana passada, candidatei-me ____ lugar de diretor financeiro.",
+    "options": [
+      "ao",
+      "do",
+      "no",
+      "pelo"
+    ],
+    "correctAnswer": "ao",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_2",
+      "portuguese": "Na semana passada, candidatei-me ao lugar de diretor financeiro.",
+      "english": "Last week, I applied for the position of financial director.",
+      "notes": "candidatar-se a + o -> ao"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q3",
+    "questionText": "Confia em mim: não te vais arrepender ____ comprar esta casa nos arredores.",
+    "options": [
+      "de",
+      "com",
+      "para",
+      "por"
+    ],
+    "correctAnswer": "de",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_3",
+      "portuguese": "Confia em mim: não te vais arrepender de comprar esta casa nos arredores.",
+      "english": "Trust me: you are not going to regret buying this house in the outskirts.",
+      "notes": "arrepender-se de + infinitivo"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q4",
+    "questionText": "Antes de viajar para o estrangeiro, a Inês despediu-se ____ emprego e dos colegas.",
+    "options": [
+      "do",
+      "ao",
+      "no",
+      "pelo"
+    ],
+    "correctAnswer": "do",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_4",
+      "portuguese": "Antes de viajar para o estrangeiro, a Inês despediu-se do emprego e dos colegas.",
+      "english": "Before traveling abroad, Inês resigned from her job and said goodbye to her colleagues.",
+      "notes": "despedir-se de (resign from / say goodbye to)"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q5",
+    "questionText": "O Sr. Santos ____ à reunião com o diretor porque teve um imprevisto.",
+    "options": [
+      "faltou",
+      "chumbou",
+      "perdeu",
+      "piorou"
+    ],
+    "correctAnswer": "faltou",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_5",
+      "portuguese": "O Sr. Santos faltou à reunião com o diretor porque teve um imprevisto.",
+      "english": "Mr. Santos missed the meeting with the director because something unexpected came up.",
+      "notes": "faltar a + reunião/aula (Pretérito Perfeito: faltou)"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q6",
+    "questionText": "Estudei a gramática toda porque tenho medo de ____ no exame.",
+    "options": [
+      "chumbar",
+      "faltar",
+      "provar",
+      "acabar"
+    ],
+    "correctAnswer": "chumbar",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_6",
+      "portuguese": "Estudei a gramática toda porque tenho medo de chumbar no exame.",
+      "english": "I studied the whole grammar book because I am afraid of failing the exam.",
+      "notes": "chumbar no exame = to fail the exam (EP)"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q7",
+    "questionText": "Não quero ____ uma coisa ____ outra; prefiro ficar em casa.",
+    "options": [
+      "nem ... nem",
+      "ou ... ou",
+      "tão ... como",
+      "sem ... com"
+    ],
+    "correctAnswer": "nem ... nem",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_7",
+      "portuguese": "Não quero nem uma coisa nem outra; prefiro ficar em casa.",
+      "english": "I want neither one thing nor the other; I prefer to stay home.",
+      "notes": "não + verbo + nem ... nem (correlative negation)"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q8",
+    "questionText": "Vocês ____ o mar daquela janela do terceiro andar?",
+    "options": [
+      "veem",
+      "vêm",
+      "vem",
+      "vê"
+    ],
+    "correctAnswer": "veem",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_8",
+      "portuguese": "Vocês veem o mar daquela janela do terceiro andar?",
+      "english": "Do you all see the sea from that third-floor window?",
+      "notes": "ver (vocês/eles) -> veem (sem acento no AO90)"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q9",
+    "questionText": "Vocês ____ jantar à nossa casa na semana que vem?",
+    "options": [
+      "vêm",
+      "veem",
+      "vem",
+      "vão"
+    ],
+    "correctAnswer": "vêm",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_9",
+      "portuguese": "Vocês vêm jantar à nossa casa na semana que vem?",
+      "english": "Are you all coming to dinner at our house next week?",
+      "notes": "vir (vocês/eles) -> vêm (com acento circunflexo)"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q10",
+    "questionText": "O comboio expresso do Porto já ____ aí na linha dois.",
+    "options": [
+      "vem",
+      "vêm",
+      "veem",
+      "põe"
+    ],
+    "correctAnswer": "vem",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_10",
+      "portuguese": "O comboio expresso do Porto já vem aí na linha dois.",
+      "english": "The express train from Porto is already coming on platform two.",
+      "notes": "vir (3.ª pessoa singular) -> vem"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q11",
+    "questionText": "Acho que o vosso plano não vai ____ sem o apoio da equipa.",
+    "options": [
+      "resultar",
+      "piorar",
+      "provar",
+      "descer"
+    ],
+    "correctAnswer": "resultar",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_11",
+      "portuguese": "Acho que o vosso plano não vai resultar sem o apoio da equipa.",
+      "english": "I think your plan is not going to work without the team's support.",
+      "notes": "resultar = to work out / succeed"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q12",
+    "questionText": "O tempo ____ muito com a chegada da chuva e do vento forte.",
+    "options": [
+      "piorou",
+      "resultou",
+      "destacou",
+      "serviu"
+    ],
+    "correctAnswer": "piorou",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_12",
+      "portuguese": "O tempo piorou muito com a chegada da chuva e do vento forte.",
+      "english": "The weather got much worse with the arrival of the rain and strong wind.",
+      "notes": "piorar (Pretérito Perfeito: piorou)"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q13",
+    "questionText": "Estou farto ____ esperar pelo elevador; vou descer pelas escadas.",
+    "options": [
+      "de",
+      "com",
+      "em",
+      "por"
+    ],
+    "correctAnswer": "de",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_13",
+      "portuguese": "Estou farto de esperar pelo elevador; vou descer pelas escadas.",
+      "english": "I am fed up with waiting for the elevator; I am going down the stairs.",
+      "notes": "estar farto de + infinitivo / nome"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q14",
+    "questionText": "Estou a caminho ____ casa; chego daqui a quinze minutos.",
+    "options": [
+      "de",
+      "em",
+      "com",
+      "por"
+    ],
+    "correctAnswer": "de",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_14",
+      "portuguese": "Estou a caminho de casa; chego daqui a quinze minutos.",
+      "english": "I am on the way home; I will arrive in fifteen minutes.",
+      "notes": "a caminho de casa / no caminho para casa"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q15",
+    "questionText": "O Marco decidiu mudar ____ carreira para trabalhar como escritor.",
+    "options": [
+      "de",
+      "a",
+      "em",
+      "com"
+    ],
+    "correctAnswer": "de",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_15",
+      "portuguese": "O Marco decidiu mudar de carreira para trabalhar como escritor.",
+      "english": "Marco decided to change careers to work as a writer.",
+      "notes": "mudar de emprego / mudar de carreira / mudar de casa"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q16",
+    "questionText": "Queres ____ este bolo de amêndoa que fiz para o lanche?",
+    "options": [
+      "provar",
+      "tentar",
+      "chumbar",
+      "faltar"
+    ],
+    "correctAnswer": "provar",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_16",
+      "portuguese": "Queres provar este bolo de amêndoa que fiz para o lanche?",
+      "english": "Do you want to taste this almond cake I made for the afternoon snack?",
+      "notes": "provar = to taste/try on; tentar = to attempt to do"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q17",
+    "questionText": "Se não sair com pressa agora, ____ o autocarro das sete e meia.",
+    "options": [
+      "perco",
+      "perdo",
+      "chumbo",
+      "falto"
+    ],
+    "correctAnswer": "perco",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_17",
+      "portuguese": "Se não sair com pressa agora, perco o autocarro das sete e meia.",
+      "english": "If I don't leave in a hurry now, I will miss the seven-thirty bus.",
+      "notes": "perder (eu) -> perco (forma irregular)"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q18",
+    "questionText": "Por favor, ____ o telemóvel antes de começar a apresentação.",
+    "options": [
+      "desligue",
+      "desliga",
+      "desligar",
+      "desligou"
+    ],
+    "correctAnswer": "desligue",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_18",
+      "portuguese": "Por favor, desligue o telemóvel antes de começar a apresentação.",
+      "english": "Please turn off your mobile phone before the presentation begins.",
+      "notes": "Imperativo formal (você) de -ar -> -e (desligar -> desligue)"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q19",
+    "questionText": "____ direto até à praça e depois vire à esquerda, por favor.",
+    "options": [
+      "Vá",
+      "Vai",
+      "Vou",
+      "Vem"
+    ],
+    "correctAnswer": "Vá",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_19",
+      "portuguese": "Vá direto até à praça e depois vire à esquerda, por favor.",
+      "english": "Go straight ahead to the square and then turn left, please.",
+      "notes": "Imperativo formal (você) irregular de ir -> vá"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q20",
+    "questionText": "Para que ____ estes documentos que deixaste em cima da secretária?",
+    "options": [
+      "servem",
+      "destacam",
+      "acabam",
+      "põem"
+    ],
+    "correctAnswer": "servem",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_20",
+      "portuguese": "Para que servem estes documentos que deixaste em cima da secretária?",
+      "english": "What are these documents that you left on the desk used for?",
+      "notes": "servir para = to be used for"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q21",
+    "questionText": "Estou a esperar ____ ti à entrada da livraria há dez minutos.",
+    "options": [
+      "por",
+      "de",
+      "em",
+      "com"
+    ],
+    "correctAnswer": "por",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_21",
+      "portuguese": "Estou a esperar por ti à entrada da livraria há dez minutos.",
+      "english": "I have been waiting for you at the bookstore entrance for ten minutes.",
+      "notes": "esperar por (wait for) vs. espero que (hope that)"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  },
+  {
+    "id": "vpe_q22",
+    "questionText": "Fiquei com pena de saber que estás constipado. ____!",
+    "options": [
+      "As melhoras",
+      "Com pressa",
+      "O troco",
+      "O primeiro passo"
+    ],
+    "correctAnswer": "As melhoras",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "vpe_src_22",
+      "portuguese": "Fiquei com pena de saber que estás constipado. As melhoras!",
+      "english": "I was sorry to hear you have a cold. Get well soon!",
+      "notes": "As melhoras! = Get well soon! (EP)"
+    },
+    "category": "A2 Verbs, Prepositions & Expressions"
+  }
+]

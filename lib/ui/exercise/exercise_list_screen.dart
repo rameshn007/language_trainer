@@ -174,6 +174,12 @@ class ExerciseListScreen extends StatelessWidget {
       'path': 'assets/data/exercises/unit_quantifiers_and_intensifiers.json',
       'icon': 'school',
     },
+    {
+      'title': 'Unit 25: A2 Verbs, Prepositions & Expressions',
+      'subtitle': 'Contar com, candidatar-se a, arrepender-se de, despedir-se de, nem... nem & veem/vêm',
+      'path': 'assets/data/exercises/unit_verbs_prepositions_expressions.json',
+      'icon': 'chat',
+    },
   ];
 
   @override

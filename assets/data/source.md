@@ -2762,3 +2762,95 @@
 | Este inverno não choveu tantas vezes como no ano passado | This winter it didn't rain as many times as last year | Time - Expanded |
 | Tenho tantas coisas para arrumar na cozinha antes do jantar! | I have so many things to tidy up in the kitchen before dinner! | Household Items - Expanded |
 | Tu pões sempre tanto açúcar no teu café? | Do you always put so much sugar in your coffee? | Food & Drink - Expanded |
+
+### A2 Verbs, Prepositions & Everyday Expressions (Dec 2026)
+
+| Portugues | English | Notes |
+| :--- | :--- | :--- |
+| O Ricardo vai fazer a mudança na semana que vem. | Ricardo is going to move house next week. | House & Rooms - Base |
+| A Ana surpreendeu-me com a prenda que me deu. | Ana surprised me with the gift she gave me. | Family - Base |
+| O tempo piorou com a chegada da chuva. | The weather got worse with the arrival of the rain. | Travel & Directions - Base |
+| Alguém tem de dar o primeiro passo. | Someone has to take the first step. | Intro - Base |
+| Acho que o vosso plano não vai resultar. | I think your plan is not going to work. | Office & Work - Base |
+| Não quero nem uma coisa nem outra. | I want neither one thing nor the other. | Grammar & Verbs - Base |
+| Candidatei-me ao lugar de diretor. | I applied for the director position. | Office & Work - Base |
+| Não te vais arrepender de comprar esta casa. | You are not going to regret buying this house. | House & Rooms - Base |
+| Nesta cidade, sinto-me em casa. | In this city, I feel at home. | Travel & Directions - Base |
+| Tenho medo de chumbar no exame. | I am afraid of failing the exam. | Office & Work - Base |
+| O Marco precisa de mudar de emprego. | Marco needs to change jobs. | Office & Work - Base |
+| A Nádia dá aulas para adultos. | Nadia teaches classes for adults. | Office & Work - Base |
+| O Sr. Santos faltou à reunião com o diretor. | Mr. Santos missed the meeting with the director. | Office & Work - Base |
+| Eu desço sempre pelas escadas. Nunca uso o elevador. | I always go down the stairs. I never use the elevator. | House & Rooms - Base |
+| Eu nem tento falar português. | I don't even try to speak Portuguese. | Intro - Base |
+| O teu apoio foi fundamental durante este ano difícil. | Your support was essential during this difficult year. | Family - Expanded |
+| Achas que podemos contar com o apoio da família? | Do you think we can count on the family's support? | Family - Expanded |
+| Os meus tios vivem nos arredores de Coimbra. | My aunt and uncle live on the outskirts of Coimbra. | Travel & Directions - Expanded |
+| Há muitos restaurantes bons nos arredores da cidade? | Are there many good restaurants on the outskirts of the city? | Food & Drink - Expanded |
+| Não tive coragem de lhe dizer a verdade ontem. | I didn't have the courage to tell him the truth yesterday. | Family - Expanded |
+| Como é que ganhaste coragem para falar em público? | How did you gather the courage to speak in public? | Office & Work - Expanded |
+| Este livro policial é um verdadeiro mistério do início ao fim. | This detective book is a real mystery from start to finish. | Hobbies & Leisure - Expanded |
+| Temos uma excelente relação com os nossos vizinhos. | We have an excellent relationship with our neighbors. | House & Rooms - Expanded |
+| A mudança para o novo apartamento correu muito bem. | The move to the new apartment went very well. | House & Rooms - Expanded |
+| Qual é a razão pela qual não vens à festa? | What is the reason why you are not coming to the party? | Family - Expanded |
+| Podes contar comigo sempre que tiveres algum problema. | You can count on me whenever you have any problem. | Family - Expanded |
+| Eu conto contigo para me ajudares a organizar o escritório. | I am counting on you to help me organize the office. | Office & Work - Expanded |
+| Na semana que vem vou começar um curso de português A2. | Next week I am going to start an A2 Portuguese course. | Time - Expanded |
+| Vais estar em Lisboa na próxima semana? | Are you going to be in Lisbon next week? | Time - Expanded |
+| No ano que vem queremos viajar até à Madeira. | Next year we want to travel to Madeira. | Time - Expanded |
+| A minha irmã surpreendeu toda a família com a visita inesperada. | My sister surprised the whole family with the unexpected visit. | Family - Expanded |
+| A dor de costas piorou depois de carregar tantas malas. | The back pain got worse after carrying so many suitcases. | Body & Health - Expanded |
+| Felizmente, o novo tratamento resultou e já me sinto melhor. | Fortunately, the new treatment worked and I already feel better. | Body & Health - Expanded |
+| Achas que esta estratégia vai resultar na reunião de amanhã? | Do you think this strategy will work in tomorrow's meeting? | Office & Work - Expanded |
+| Não consigo falar agora porque estou com muita pressa. | I can't talk right now because I am in a big hurry. | Time - Expanded |
+| Não tens de comer com pressa; ainda temos meia hora. | You don't have to eat in a hurry; we still have half an hour. | Food & Drink - Expanded |
+| Estou farta deste trânsito todas as manhãs! | I am fed up with this traffic every morning! | Travel & Directions - Expanded |
+| Não estás farto de trabalhar até tão tarde todos os dias? | Aren't you fed up with working so late every day? | Office & Work - Expanded |
+| Estou a caminho de casa, queres que compre leite? | I am on the way home, do you want me to buy milk? | Food & Drink - Expanded |
+| No caminho para casa encontrei o meu antigo professor. | On the way home I ran into my former teacher. | Travel & Directions - Expanded |
+| O Pedro despediu-se do emprego antigo para aceitar uma proposta melhor. | Pedro resigned from his old job to accept a better offer. | Office & Work - Expanded |
+| Antes de apanhar o avião, despedi-me dos meus amigos com um abraço. | Before catching the plane, I said goodbye to my friends with a hug. | Travel & Directions - Expanded |
+| Com quantos anos aprendeste a andar de bicicleta? | How old were you when you learned to ride a bicycle? | Hobbies & Leisure - Expanded |
+| Não tenho tempo nem para descansar nem para ler hoje. | I have time neither to rest nor to read today. | Time - Expanded |
+| Ela não bebe nem vinho tinto nem cerveja. | She drinks neither red wine nor beer. | Food & Drink - Expanded |
+| A geração dos meus avós vivia sem internet nem telemóveis. | My grandparents' generation lived without the internet or mobile phones. | Family - Expanded |
+| O relatório analisa a situação da geração nem-nem na Europa. | The report analyzes the situation of the NEET generation in Europe. | Office & Work - Expanded |
+| Precisamos de acabar com este barulho antes das dez da noite. | We need to put an end to this noise before ten at night. | House & Rooms - Expanded |
+| Ele acabou com a namorada depois de três anos juntos. | He broke up with his girlfriend after three years together. | Family - Expanded |
+| O que é que desejas para o teu aniversário este ano? | What do you wish for your birthday this year? | Family - Expanded |
+| Já te candidataste àquela bolsa de estudo em Lisboa? | Have you already applied for that scholarship in Lisbon? | Office & Work - Expanded |
+| Muitos candidatos candidataram-se ao lugar de engenheiro. | Many candidates applied for the engineer position. | Office & Work - Expanded |
+| Quem te ensinou a falar português tão bem? | Who taught you to speak Portuguese so well? | Intro - Expanded |
+| Ele ensina inglês a crianças numa escola do bairro. | He teaches English to children at a neighborhood school. | Office & Work - Expanded |
+| Arrependi-me de não ter levado o guarda-chuva hoje. | I regretted not having taken the umbrella today. | Everyday Items - Expanded |
+| Nunca me arrependo de passar o fim de semana no campo. | I never regret spending the weekend in the countryside. | Hobbies & Leisure - Expanded |
+| Os convidados sentiram-se logo em casa na nossa sala. | The guests immediately felt at home in our living room. | House & Rooms - Expanded |
+| Tens medo de viajar de avião sozinho? | Are you afraid of traveling by plane alone? | Travel & Directions - Expanded |
+| Infelizmente, o João chumbou no exame de matemática. | Unfortunately, João failed the math exam. | Office & Work - Expanded |
+| Estudei todos os dias e consegui passar no exame com boa nota. | I studied every day and managed to pass the exam with a good grade. | Office & Work - Expanded |
+| Preciso de marcar consulta no dentista para chumbar um dente. | I need to book a dentist appointment to get a tooth filled. | Body & Health - Expanded |
+| A nossa equipa perdeu o jogo de futebol por dois a um. | Our team lost the football match two to one. | Hobbies & Leisure - Expanded |
+| Se não sairmos agora, perco o último autocarro para casa. | If we don't leave now, I'll miss the last bus home. | Travel & Directions - Expanded |
+| Aos quarenta anos, ela mudou de carreira e tornou-se escritora. | At forty, she changed careers and became a writer. | Office & Work - Expanded |
+| A minha mãe dá aulas de música há vinte anos. | My mother has been teaching music classes for twenty years. | Hobbies & Leisure - Expanded |
+| Porque é que faltaste à aula de português ontem? | Why did you miss Portuguese class yesterday? | Time - Expanded |
+| Vocês veem aquele edifício branco ao fundo da rua? | Do you (plural) see that white building at the end of the street? | Travel & Directions - Expanded |
+| Eles veem sempre o telejornal depois do jantar. | They always watch the evening news after dinner. | Household Items - Expanded |
+| Vocês vêm connosco à praia no domingo? | Are you (plural) coming with us to the beach on Sunday? | Hobbies & Leisure - Expanded |
+| Os meus amigos vêm de comboio desde o Porto. | My friends are coming by train from Porto. | Travel & Directions - Expanded |
+| O autocarro para o centro já vem aí! | The bus to downtown is coming right now! | Travel & Directions - Expanded |
+| Desculpe, não tenho moedas para lhe dar o troco. | Excuse me, I don't have coins to give you the change. | Everyday Items - Expanded |
+| Esqueci-me das chaves lá em baixo; vou descer já. | I forgot the keys downstairs; I'll go down right away. | House & Rooms - Expanded |
+| Onde é que puseste as malas depois da viagem? | Where did you put the suitcases after the trip? | Travel & Directions - Expanded |
+| Esta gramática tem muitos exercícios práticos sobre preposições. | This grammar book has many practical exercises on prepositions. | Grammar & Verbs - Expanded |
+| Já provaste o queijo da Serra da Estrela? | Have you already tasted Serra da Estrela cheese? | Food & Drink - Expanded |
+| Não desistas; tenta falar português um pouco todos os dias! | Don't give up; try to speak Portuguese a little every day! | Intro - Expanded |
+| Tenho um compromisso médico às quatro da tarde. | I have a medical appointment at four in the afternoon. | Body & Health - Expanded |
+| Ele põe sempre a mesa antes de o jantar ficar pronto. | He always sets the table before dinner is ready. | Household Items - Expanded |
+| Desligue o computador antes de sair do escritório, por favor. | Please turn off the computer before leaving the office. | Office & Work - Expanded |
+| Vá em frente e vire à direita no próximo semáforo. | Go straight ahead and turn right at the next traffic light. | Travel & Directions - Expanded |
+| O meu escritor favorito vai apresentar um livro novo amanhã. | My favorite writer is going to launch a new book tomorrow. | Hobbies & Leisure - Expanded |
+| A professora destacou os erros mais comuns nos testes. | The teacher highlighted the most common mistakes in the tests. | Grammar & Verbs - Expanded |
+| Estes comprimidos servem para aliviar a dor de cabeça. | These pills are used to relieve headaches. | Body & Health - Expanded |
+| Desejo-te as melhoras rápidas; descansa bastante! | I wish you a speedy recovery; get plenty of rest! | Body & Health - Expanded |
+| Espero que gostes da prenda que escolhi para ti. | I hope you like the gift I chose for you. | Family - Expanded |
+| Há quanto tempo estás a esperar por mim à porta? | How long have you been waiting for me at the door? | Time - Expanded |
