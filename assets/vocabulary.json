@@ -22157,35 +22157,18 @@
     "portuguese": "servir para",
     "english": "to be used for",
     "pronunciation": "sehr-VEER PAH-rah",
-    "word_type": "verb",
+    "word_type": "phrase",
     "cefr_level": "A2",
     "topic_category": "Everyday Items",
-    "irregular": true,
-    "verb_class": "-ir",
-    "present_tense": {
-      "eu": "sirvo",
-      "tu": "serves",
-      "ele_ela_voce": "serve",
-      "nos": "servimos",
-      "voces_eles": "servem"
-    },
-    "past_tense": {
-      "eu": "servi",
-      "tu": "serviste",
-      "ele_ela_voce": "serviu",
-      "nos": "servimos",
-      "voces_eles": "serviram"
-    },
+    "irregular": false,
+    "verb_class": null,
+    "present_tense": null,
+    "past_tense": null,
     "gender": null,
     "plural": null,
     "example_sentence_pt": "Para que servem estas chaves antigas?",
     "example_sentence_en": "What are these old keys used for?",
-    "source_file": "Dec_2026_A2_Verbs_Prepositions_Expressions",
-    "present_eu": "sirvo",
-    "present_tu": "serves",
-    "present_ele": "serve",
-    "present_nos": "servimos",
-    "present_voces": "servem"
+    "source_file": "Dec_2026_A2_Verbs_Prepositions_Expressions"
   },
   {
     "id": 1094,

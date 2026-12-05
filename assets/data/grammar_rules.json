@@ -1601,12 +1601,12 @@
     "id": "gram_verb_prep_004",
     "questionText": "Why do we say 'Vocês veem' (no accent) for 'ver', but 'Vocês vêm' (circumflex) for 'vir'?",
     "options": [
-      "Under AO90, 'ver' takes double 'ee' without accent (veem), while 'vir' uses '^' in plural (vêm) to distinguish from singular 'vem'",
+      "3pl \"veem\" (ver) takes double \"ee\" with no accent, while 3pl \"vêm\" (vir) takes \"^\" to distinguish it from 3sg \"vem\" (vir) and 3pl \"veem\" (ver)",
       "Both 'ver' and 'vir' take a circumflex in the 3rd-person plural",
       "'Veem' is singular and 'vêm' is plural of the same verb",
       "'Vocês veem' means 'they come' and 'vocês vêm' means 'they see'"
     ],
-    "correctAnswer": "Under AO90, 'ver' takes double 'ee' without accent (veem), while 'vir' uses '^' in plural (vêm) to distinguish from singular 'vem'",
+    "correctAnswer": "3pl \"veem\" (ver) takes double \"ee\" with no accent, while 3pl \"vêm\" (vir) takes \"^\" to distinguish it from 3sg \"vem\" (vir) and 3pl \"veem\" (ver)",
     "type": "multipleChoice",
     "category": "irregular_present",
     "sourceItem": {
