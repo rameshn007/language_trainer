@@ -2854,3 +2854,86 @@
 | Desejo-te as melhoras rápidas; descansa bastante! | I wish you a speedy recovery; get plenty of rest! | Body & Health - Expanded |
 | Espero que gostes da prenda que escolhi para ti. | I hope you like the gift I chose for you. | Family - Expanded |
 | Há quanto tempo estás a esperar por mim à porta? | How long have you been waiting for me at the door? | Time - Expanded |
+
+### A2 Indefinites, Classroom, Neighbors & Time Expressions (Dec 2026)
+
+| Portugues | English | Notes |
+| :--- | :--- | :--- |
+| Os vizinhos do 3.º andar são tão barulhentos. | The neighbors on the 3rd floor are so noisy. | House & Rooms - Base |
+| Hoje, não está nenhum aluno na escola. | Today, there isn't a single student at school. | Office & Work - Base |
+| O professor esclarece todas as dúvidas que os alunos colocam. | The teacher clarifies all the questions that the students raise. | Office & Work - Base |
+| Está alguém na entrada do prédio? | Is anyone at the entrance of the building? | House & Rooms - Base |
+| Nenhum rapaz está sentado. | No boy is sitting down. | Grammar & Verbs - Base |
+| Os avós da Teresa viajam para Portugal em dezembro. | Teresa's grandparents travel to Portugal in December. | Family - Base |
+| Não é nada. | It is nothing. | Intro - Base |
+| Não está ninguém em casa. | There is no one at home. | House & Rooms - Base |
+| Sublinhe a frase correta no caderno. | Underline the correct sentence in the notebook. | Grammar & Verbs - Base |
+| Tudo claro até agora? | Is everything clear so far? | Intro - Base |
+| Ela é muito vaidosa e passa uma hora em frente ao espelho. | She is very vain and spends an hour in front of the mirror. | Everyday Items - Expanded |
+| A vaidade excessiva nunca traz felicidade. | Excessive vanity never brings happiness. | Family - Expanded |
+| É preciso ter paciência para aprender uma língua nova. | You need to have patience to learn a new language. | Intro - Expanded |
+| A minha professora é muito paciente quando tenho dúvidas. | My teacher is very patient when I have doubts. | Office & Work - Expanded |
+| Não consigo dormir porque a rua é demasiado barulhenta. | I can't sleep because the street is too noisy. | House & Rooms - Expanded |
+| Prefiro viver num bairro silencioso longe do trânsito. | I prefer living in a quiet neighborhood far from traffic. | Travel & Directions - Expanded |
+| A nossa turma de português tem doze alunos simpáticos. | Our Portuguese class has twelve friendly students. | Office & Work - Expanded |
+| O professor vai dar uma aula especial sobre o fado amanhã. | The teacher is going to give a special lesson about fado tomorrow. | Hobbies & Leisure - Expanded |
+| As crianças estão muito irrequietas hoje por causa da chuva. | The children are very restless today because of the rain. | Family - Expanded |
+| O gato está calmo e sossegado a dormir no sofá. | The cat is calm and peaceful sleeping on the sofa. | House & Rooms - Expanded |
+| Queres que te ensine a fazer arroz de pato? | Do you want me to teach you how to make duck rice? | Food & Drink - Expanded |
+| Alguém deixou este guarda-chuva na sala de reuniões. | Someone left this umbrella in the meeting room. | Everyday Items - Expanded |
+| Não conheço ninguém nesta festa, e tu? | I don't know anyone at this party, what about you? | Family - Expanded |
+| Fiz tudo o que me pediste antes do almoço. | I did everything you asked me before lunch. | Time - Expanded |
+| Não comi nada desde o pequeno-almoço. | I haven't eaten anything since breakfast. | Food & Drink - Expanded |
+| Sublinhem todas as palavras que não compreendem no texto. | Underline all the words you don't understand in the text. | Grammar & Verbs - Expanded |
+| Escrevi uma frase simples para praticar o pretérito perfeito. | I wrote a simple sentence to practice the simple past. | Grammar & Verbs - Expanded |
+| Não tenho nenhum livro em francês na minha estante. | I don't have any book in French on my bookshelf. | Household Items - Expanded |
+| Não há nenhuma farmácia aberta nesta rua à noite. | There isn't any pharmacy open on this street at night. | Body & Health - Expanded |
+| Comprei algumas frutas frescas no mercado esta manhã. | I bought some fresh fruit at the market this morning. | Food & Drink - Expanded |
+| Tens alguns minutos livres depois da reunião? | Do you have a few free minutes after the meeting? | Office & Work - Expanded |
+| Os convidados chegaram cedo para o jantar de aniversário. | The guests arrived early for the birthday dinner. | Family - Expanded |
+| Recebeste o convite para o casamento do João? | Did you receive the invitation to João's wedding? | Family - Expanded |
+| Vou convidar todos os colegas da turma para um café. | I am going to invite all the classmates for a coffee. | Food & Drink - Expanded |
+| Podes colocar os pratos limpos no armário da cozinha? | Can you put the clean plates in the kitchen cabinet? | Household Items - Expanded |
+| Se tiveres alguma dúvida, pergunta sem hesitar. | If you have any doubt, ask without hesitating. | Intro - Expanded |
+| A funcionária esclareceu todas as nossas questões sobre o bilhete. | The employee clarified all our questions about the ticket. | Travel & Directions - Expanded |
+| Desculpe, estou perdida; pode indicar-me o caminho para o metro? | Excuse me, I am lost; can you show me the way to the metro? | Travel & Directions - Expanded |
+| Há muitas pessoas à espera na paragem de autocarro. | There are many people waiting at the bus stop. | Travel & Directions - Expanded |
+| Fiquei de pé no comboio porque não havia lugares livres. | I stood on the train because there were no free seats. | Travel & Directions - Expanded |
+| A Maria prefere estudar sozinha na biblioteca. | Maria prefers to study alone in the library. | Office & Work - Expanded |
+| Não gosto de jantar sozinho quando viajo em trabalho. | I don't like having dinner alone when I travel for work. | Food & Drink - Expanded |
+| Os meus pais fizeram um cruzeiro pelo rio Douro no verão. | My parents went on a cruise along the Douro River in the summer. | Travel & Directions - Expanded |
+| Há uma cruz antiga de pedra no topo da colina. | There is an old stone cross at the top of the hill. | Travel & Directions - Expanded |
+| Em fevereiro costuma fazer muito frio no norte de Portugal. | In February it is usually very cold in the north of Portugal. | Time - Expanded |
+| No mês de fevereiro celebramos o Carnaval com muita música. | In the month of February we celebrate Carnival with lots of music. | Time - Expanded |
+| Aos fins de semana gostamos de caminhar junto ao mar. | On weekends we like to walk by the sea. | Hobbies & Leisure - Expanded |
+| Ao fim de semana costumo cozinhar para toda a família. | At the weekend I usually cook for the whole family. | Time - Expanded |
+| Neste fim de semana vamos visitar os nossos primos no Porto. | This weekend we are going to visit our cousins in Porto. | Family - Expanded |
+| Lava sempre as mãos antes de comer. | Always wash your hands before eating. | Body & Health - Expanded |
+| Depois de sair do trabalho, vou direto ao ginásio. | After leaving work, I go straight to the gym. | Body & Health - Expanded |
+| Liga-me quando chegares ao aeroporto. | Call me when you arrive at the airport. | Travel & Directions - Expanded |
+| Enquanto eu preparo o jantar, tu podes pôr a mesa. | While I prepare dinner, you can set the table. | Household Items - Expanded |
+| O hotel oferece o pequeno-almoço a todos os hóspedes. | The hotel offers breakfast to all guests. | Food & Drink - Expanded |
+| Ele oferece sempre flores à mãe no Dia da Mãe. | He always gives flowers to his mother on Mother's Day. | Family - Expanded |
+| A fadista canta com tanta emoção na casa de fados em Alfama. | The fado singer sings with so much emotion at the fado house in Alfama. | Hobbies & Leisure - Expanded |
+| O meu avô adorava ouvir fado ao domingo à tarde. | My grandfather loved listening to fado on Sunday afternoons. | Hobbies & Leisure - Expanded |
+| A sala fica vazia logo depois das cinco da tarde. | The room stays empty right after five in the afternoon. | Office & Work - Expanded |
+| A garrafa de água está vazia; podes encher outra? | The water bottle is empty; can you fill another one? | Everyday Items - Expanded |
+| O restaurante estava cheio, por isso tivemos de esperar. | The restaurant was full, so we had to wait. | Food & Drink - Expanded |
+
+### A2 Marcadores Temporais: antes de, depois de, quando, enquanto (Dec 2026)
+| Portugues | English | Notes |
+| :--- | :--- | :--- |
+| Depois da aula de Português, eu faço os exercícios. | After the Portuguese class, I do the exercises. | Office & Work - Expanded |
+| A minha mãe termina o relatório enquanto o meu pai cozinha. | My mother finishes the report while my father cooks. | Family - Expanded |
+| Quando a fadista Mariza canta, o público aplaude. | When the fado singer Mariza sings, the audience applauds. | Hobbies & Leisure - Expanded |
+| Eu compro todos os presentes antes do Natal. | I buy all the gifts before Christmas. | Family - Expanded |
+| A Teresa fica em casa dos avós quando viaja para Cabo Verde. | Teresa stays at her grandparents' house when she travels to Cape Verde. | Travel & Directions - Expanded |
+| A biblioteca fica vazia depois das 20:00. | The library stays empty after 8:00 PM. | Time - Expanded |
+| Antes da noite de São João, vamos comprar sardinhas para assar. | Before Saint John's night, we are going to buy sardines to grill. | Food & Drink - Expanded |
+| Tu arrumas a mala no armário depois da viagem. | You put the suitcase away in the closet after the trip. | House & Rooms - Expanded |
+| A Carolina e o irmão vão para o Parque da Cidade quando está bom tempo. | Carolina and her brother go to City Park when the weather is nice. | Hobbies & Leisure - Expanded |
+| Enquanto tu preparas o jantar, eu ponho a mesa. | While you prepare dinner, I set the table. | Household Items - Expanded |
+| Antes das férias de verão, temos de entregar o relatório final. | Before the summer holidays, we have to submit the final report. | Office & Work - Expanded |
+| Depois do almoço, costumamos beber um café na esplanada. | After lunch, we usually have a coffee on the terrace. | Food & Drink - Expanded |
+| Quando chove muito no inverno, fico em casa a ler um livro. | When it rains a lot in winter, I stay home reading a book. | House & Rooms - Expanded |
+| Enquanto espero pelo comboio, ouço música portuguesa. | While I wait for the train, I listen to Portuguese music. | Travel & Directions - Expanded |

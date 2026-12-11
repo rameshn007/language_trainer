@@ -1,0 +1,610 @@
+[
+  {
+    "id": "ict_q01",
+    "questionText": "Os vizinhos do ____ andar são tão barulhentos.",
+    "options": [
+      "3.º",
+      "3.ª",
+      "3.0",
+      "três"
+    ],
+    "correctAnswer": "3.º",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_01",
+      "portuguese": "Os vizinhos do 3.º andar são tão barulhentos.",
+      "english": "The neighbors on the 3rd floor are so noisy.",
+      "notes": "Masculine ordinal uses º (3.º andar)"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q02",
+    "questionText": "Ela é muito ____ e passa uma hora em frente ao espelho.",
+    "options": [
+      "vaidosa",
+      "vaidade",
+      "vaidoso",
+      "vazia"
+    ],
+    "correctAnswer": "vaidosa",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_02",
+      "portuguese": "Ela é muito vaidosa e passa uma hora em frente ao espelho.",
+      "english": "She is very vain and spends an hour in front of the mirror.",
+      "notes": "vaidosa = vain (feminine adjective), not vaidade (vanity)"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q03",
+    "questionText": "É preciso ____ paciência para aprender uma língua nova.",
+    "options": [
+      "ter",
+      "ser",
+      "estar",
+      "ficar"
+    ],
+    "correctAnswer": "ter",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_03",
+      "portuguese": "É preciso ter paciência para aprender uma língua nova.",
+      "english": "You need to have patience to learn a new language.",
+      "notes": "ter paciência vs. ser paciente"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q04",
+    "questionText": "A minha professora é muito ____ quando tenho dúvidas.",
+    "options": [
+      "paciente",
+      "paciência",
+      "barulhenta",
+      "irrequieta"
+    ],
+    "correctAnswer": "paciente",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_04",
+      "portuguese": "A minha professora é muito paciente quando tenho dúvidas.",
+      "english": "My teacher is very patient when I have doubts.",
+      "notes": "ser paciente = to be patient"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q05",
+    "questionText": "A nossa ____ de português tem doze alunos simpáticos.",
+    "options": [
+      "turma",
+      "aula",
+      "frase",
+      "cruz"
+    ],
+    "correctAnswer": "turma",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_05",
+      "portuguese": "A nossa turma de português tem doze alunos simpáticos.",
+      "english": "Our Portuguese class has twelve friendly students.",
+      "notes": "a turma = class cohort; a aula = lesson"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q06",
+    "questionText": "As crianças estão muito ____ hoje porque não podem brincar lá fora.",
+    "options": [
+      "irrequietas",
+      "vazias",
+      "sentadas",
+      "silenciosas"
+    ],
+    "correctAnswer": "irrequietas",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_06",
+      "portuguese": "As crianças estão muito irrequietas hoje porque não podem brincar lá fora.",
+      "english": "The children are very restless today because they cannot play outside.",
+      "notes": "irrequieto/irrequieta = restless"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q07",
+    "questionText": "Está ____ na entrada do prédio?",
+    "options": [
+      "alguém",
+      "ninguém",
+      "nenhum",
+      "nada"
+    ],
+    "correctAnswer": "alguém",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_07",
+      "portuguese": "Está alguém na entrada do prédio?",
+      "english": "Is anyone at the entrance of the building?",
+      "notes": "alguém = someone / anyone"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q08",
+    "questionText": "Bati à porta, mas não está ____ em casa.",
+    "options": [
+      "ninguém",
+      "alguém",
+      "tudo",
+      "algumas"
+    ],
+    "correctAnswer": "ninguém",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_08",
+      "portuguese": "Bati à porta, mas não está ninguém em casa.",
+      "english": "I knocked on the door, but there is no one at home.",
+      "notes": "não + verb + ninguém (double negative)"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q09",
+    "questionText": "Hoje, não está ____ aluno na escola.",
+    "options": [
+      "nenhum",
+      "ninguém",
+      "nada",
+      "nenhuma"
+    ],
+    "correctAnswer": "nenhum",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_09",
+      "portuguese": "Hoje, não está nenhum aluno na escola.",
+      "english": "Today, there is not a single student at school.",
+      "notes": "nenhum agrees with masculine singular aluno"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q10",
+    "questionText": "____ rapaz está sentado na sala de espera.",
+    "options": [
+      "Nenhum",
+      "Não nenhum",
+      "Nenhuma",
+      "Nada"
+    ],
+    "correctAnswer": "Nenhum",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_10",
+      "portuguese": "Nenhum rapaz está sentado na sala de espera.",
+      "english": "No boy is sitting down in the waiting room.",
+      "notes": "No não when nenhum precedes the verb"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q11",
+    "questionText": "____ a frase correta no seu caderno, por favor.",
+    "options": [
+      "Sublinhe",
+      "Sublinhas",
+      "Sublinhou",
+      "Sublinhar"
+    ],
+    "correctAnswer": "Sublinhe",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_11",
+      "portuguese": "Sublinhe a frase correta no seu caderno, por favor.",
+      "english": "Please underline the correct sentence in your notebook.",
+      "notes": "Formal imperative (você) of sublinhar"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q12",
+    "questionText": "O professor ____ todas as dúvidas que os alunos colocam.",
+    "options": [
+      "esclarece",
+      "oferece",
+      "convida",
+      "sublinha"
+    ],
+    "correctAnswer": "esclarece",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_12",
+      "portuguese": "O professor esclarece todas as dúvidas que os alunos colocam.",
+      "english": "The teacher clarifies all the questions that the students raise.",
+      "notes": "esclarecer dúvidas / colocar dúvidas"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q13",
+    "questionText": "Comprei ____ flores frescas para oferecer à minha mãe.",
+    "options": [
+      "algumas",
+      "alguns",
+      "nenhum",
+      "tudo"
+    ],
+    "correctAnswer": "algumas",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_13",
+      "portuguese": "Comprei algumas flores frescas para oferecer à minha mãe.",
+      "english": "I bought some fresh flowers to give to my mother.",
+      "notes": "algumas agrees with feminine plural flores"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q14",
+    "questionText": "Já enviámos o ____ para todos os convidados da festa.",
+    "options": [
+      "convite",
+      "convidado",
+      "cruzeiro",
+      "prédio"
+    ],
+    "correctAnswer": "convite",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_14",
+      "portuguese": "Já enviámos o convite para todos os convidados da festa.",
+      "english": "We already sent the invitation to all the party guests.",
+      "notes": "o convite = invitation; os convidados = guests"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q15",
+    "questionText": "A Maria prefere viajar ____ porque gosta de liberdade.",
+    "options": [
+      "sozinha",
+      "sozinho",
+      "sentado",
+      "perdido"
+    ],
+    "correctAnswer": "sozinha",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_15",
+      "portuguese": "A Maria prefere viajar sozinha porque gosta de liberdade.",
+      "english": "Maria prefers to travel alone because she likes freedom.",
+      "notes": "sozinha agrees with feminine subject Maria"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q16",
+    "questionText": "Os avós da Teresa viajam para Portugal ____ dezembro.",
+    "options": [
+      "em",
+      "no",
+      "na",
+      "ao"
+    ],
+    "correctAnswer": "em",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_16",
+      "portuguese": "Os avós da Teresa viajam para Portugal em dezembro.",
+      "english": "Teresa's grandparents travel to Portugal in December.",
+      "notes": "Bare months take em with no article"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q17",
+    "questionText": "____ mês de fevereiro celebramos o Carnaval em todo o país.",
+    "options": [
+      "No",
+      "Em",
+      "Na",
+      "Ao"
+    ],
+    "correctAnswer": "No",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_17",
+      "portuguese": "No mês de fevereiro celebramos o Carnaval em todo o país.",
+      "english": "In the month of February we celebrate Carnival across the country.",
+      "notes": "em + o mês = no mês"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q18",
+    "questionText": "____ fins de semana gostamos de caminhar junto ao mar.",
+    "options": [
+      "Aos",
+      "Nos",
+      "Nestes",
+      "Em"
+    ],
+    "correctAnswer": "Aos",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_18",
+      "portuguese": "Aos fins de semana gostamos de caminhar junto ao mar.",
+      "english": "On weekends we like to walk by the sea.",
+      "notes": "aos fins de semana = every weekend / on weekends"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q19",
+    "questionText": "____ eu preparo o jantar, tu podes pôr a mesa.",
+    "options": [
+      "Enquanto",
+      "Antes de",
+      "Depois de",
+      "Nenhum"
+    ],
+    "correctAnswer": "Enquanto",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_19",
+      "portuguese": "Enquanto eu preparo o jantar, tu podes pôr a mesa.",
+      "english": "While I prepare dinner, you can set the table.",
+      "notes": "enquanto = while (simultaneous actions)"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q20",
+    "questionText": "A sala ____ vazia logo depois das cinco da tarde.",
+    "options": [
+      "fica",
+      "oferece",
+      "canta",
+      "ensina"
+    ],
+    "correctAnswer": "fica",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_20",
+      "portuguese": "A sala fica vazia logo depois das cinco da tarde.",
+      "english": "The room stays empty right after five in the afternoon.",
+      "notes": "ficar vazia = stays / becomes empty"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q21",
+    "questionText": "____ aula de Português, eu faço sempre os exercícios.",
+    "options": [
+      "Depois da",
+      "Depois de",
+      "Depois do",
+      "Enquanto"
+    ],
+    "correctAnswer": "Depois da",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_21",
+      "portuguese": "Depois da aula de Português, eu faço sempre os exercícios.",
+      "english": "After the Portuguese class, I always do the exercises.",
+      "notes": "depois de + a aula = depois da aula"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q22",
+    "questionText": "A minha mãe termina o relatório ____ o meu pai cozinha.",
+    "options": [
+      "enquanto",
+      "antes do",
+      "depois da",
+      "antes de"
+    ],
+    "correctAnswer": "enquanto",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_22",
+      "portuguese": "A minha mãe termina o relatório enquanto o meu pai cozinha.",
+      "english": "My mother finishes the report while my father cooks.",
+      "notes": "enquanto links two simultaneous ongoing actions"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q23",
+    "questionText": "____ a fadista Mariza canta, o público aplaude com entusiasmo.",
+    "options": [
+      "Quando",
+      "Antes da",
+      "Depois da",
+      "Antes de"
+    ],
+    "correctAnswer": "Quando",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_23",
+      "portuguese": "Quando a fadista Mariza canta, o público aplaude com entusiasmo.",
+      "english": "When the fado singer Mariza sings, the audience applauds enthusiastically.",
+      "notes": "quando + conjugated verb introduces a moment or reaction"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q24",
+    "questionText": "Eu compro todos os presentes ____ Natal para evitar filas.",
+    "options": [
+      "antes do",
+      "antes da",
+      "antes de",
+      "enquanto"
+    ],
+    "correctAnswer": "antes do",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_24",
+      "portuguese": "Eu compro todos os presentes antes do Natal para evitar filas.",
+      "english": "I buy all the gifts before Christmas to avoid lines.",
+      "notes": "antes de + o Natal = antes do Natal"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q25",
+    "questionText": "A Teresa fica em casa dos avós ____ viaja para Cabo Verde.",
+    "options": [
+      "quando",
+      "antes de",
+      "depois do",
+      "antes da"
+    ],
+    "correctAnswer": "quando",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_25",
+      "portuguese": "A Teresa fica em casa dos avós quando viaja para Cabo Verde.",
+      "english": "Teresa stays at her grandparents' house when she travels to Cape Verde.",
+      "notes": "quando + conjugated verb = whenever / when"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q26",
+    "questionText": "A biblioteca municipal fica vazia ____ 20:00.",
+    "options": [
+      "depois das",
+      "depois de",
+      "depois da",
+      "quando"
+    ],
+    "correctAnswer": "depois das",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_26",
+      "portuguese": "A biblioteca municipal fica vazia depois das 20:00.",
+      "english": "The municipal library becomes empty after 8:00 PM.",
+      "notes": "depois de + as 20:00 = depois das 20:00"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q27",
+    "questionText": "____ noite de São João, vamos comprar sardinhas para assar.",
+    "options": [
+      "Antes da",
+      "Antes do",
+      "Antes de",
+      "Enquanto"
+    ],
+    "correctAnswer": "Antes da",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_27",
+      "portuguese": "Antes da noite de São João, vamos comprar sardinhas para assar.",
+      "english": "Before Saint John's night, we are going to buy sardines to grill.",
+      "notes": "antes de + a noite = antes da noite"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q28",
+    "questionText": "Tu arrumas a mala no armário ____ viagem.",
+    "options": [
+      "depois da",
+      "depois do",
+      "depois de",
+      "quando"
+    ],
+    "correctAnswer": "depois da",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_28",
+      "portuguese": "Tu arrumas a mala no armário depois da viagem.",
+      "english": "You put the suitcase away in the closet after the trip.",
+      "notes": "depois de + a viagem = depois da viagem"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q29",
+    "questionText": "A Carolina e o irmão vão para o Parque da Cidade ____ está bom tempo.",
+    "options": [
+      "quando",
+      "depois das",
+      "antes do",
+      "antes de"
+    ],
+    "correctAnswer": "quando",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_29",
+      "portuguese": "A Carolina e o irmão vão para o Parque da Cidade quando está bom tempo.",
+      "english": "Carolina and her brother go to City Park when the weather is nice.",
+      "notes": "quando + está bom tempo = when the weather is nice"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q30",
+    "questionText": "Temos de chegar ao aeroporto ____ 9:00 para fazer o check-in.",
+    "options": [
+      "antes das",
+      "antes de",
+      "antes do",
+      "enquanto"
+    ],
+    "correctAnswer": "antes das",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_30",
+      "portuguese": "Temos de chegar ao aeroporto antes das 9:00 para fazer o check-in.",
+      "english": "We have to arrive at the airport before 9:00 to check in.",
+      "notes": "antes de + as 9:00 = antes das 9:00"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q31",
+    "questionText": "____ almoço, costumamos beber um café na esplanada.",
+    "options": [
+      "Depois do",
+      "Depois da",
+      "Depois de",
+      "Quando"
+    ],
+    "correctAnswer": "Depois do",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_31",
+      "portuguese": "Depois do almoço, costumamos beber um café na esplanada.",
+      "english": "After lunch, we usually have a coffee on the terrace.",
+      "notes": "depois de + o almoço = depois do almoço"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  },
+  {
+    "id": "ict_q32",
+    "questionText": "Os alunos estudam na biblioteca ____ os professores corrigem os testes.",
+    "options": [
+      "enquanto",
+      "depois do",
+      "antes da",
+      "depois de"
+    ],
+    "correctAnswer": "enquanto",
+    "type": "cloze",
+    "sourceItem": {
+      "id": "ict_src_32",
+      "portuguese": "Os alunos estudam na biblioteca enquanto os professores corrigem os testes.",
+      "english": "The students study in the library while the teachers grade the tests.",
+      "notes": "enquanto = while (parallel simultaneous actions)"
+    },
+    "category": "A2 Indefinites, Classroom & Time Expressions"
+  }
+]
