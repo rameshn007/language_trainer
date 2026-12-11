@@ -665,13 +665,13 @@ void main() {
     );
 
     test(
-      'grammar_flashcards.json includes G1 through G20 with concise emoji-free explanations',
+      'grammar_flashcards.json includes G1 through G25 with concise emoji-free explanations',
       () {
         final List<dynamic> cards = jsonDecode(
           File('assets/data/grammar_flashcards.json').readAsStringSync(),
         );
         final ids = cards.map((c) => c['id']).toSet();
-        for (int i = 1; i <= 20; i++) {
+        for (int i = 1; i <= 25; i++) {
           expect(
             ids.contains('G$i'),
             isTrue,
@@ -693,7 +693,7 @@ void main() {
             reason: 'Card ${card['id']} explanation must not contain emoji',
           );
         }
-        for (int i = 13; i <= 20; i++) {
+        for (final i in [13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 25]) {
           final card = cards.firstWhere((c) => c['id'] == 'G$i');
           expect(
             (card['explanation'] as String).length,
@@ -702,7 +702,7 @@ void main() {
                 'G$i explanation should remain concise for spoken auto-advance',
           );
         }
-        for (int i = 19; i <= 20; i++) {
+        for (final i in [19, 20, 23, 24, 25]) {
           final card = cards.firstWhere((c) => c['id'] == 'G$i');
           expect(
             (card['explanation'] as String).contains('/'),
@@ -873,6 +873,16 @@ void main() {
         expect(verbSet, contains('surpreender'));
         expect(verbSet, contains('desfilar'));
         expect(verbSet, contains('existir'));
+        expect(verbSet, contains('sublinhar'));
+        expect(verbSet, contains('esclarecer'));
+        expect(verbSet, contains('colocar'));
+        expect(verbSet, contains('convidar'));
+        expect(verbSet, contains('oferecer'));
+        expect(verbSet, contains('incomodar'));
+        expect(verbSet, contains('ensinar'));
+        expect(verbSet, contains('cantar'));
+        expect(verbSet, contains('viajar'));
+        expect(verbSet, contains('ficar'));
       },
     );
 
@@ -906,6 +916,10 @@ void main() {
           'desfilar',
           'existir',
           'encontrar',
+          'sublinhar',
+          'esclarecer',
+          'incomodar',
+          'aplaudir',
         ]) {
           final verbLine = lines.firstWhere(
             (l) => l.startsWith('$verb,'),

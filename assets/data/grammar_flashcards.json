@@ -250,7 +250,7 @@
     "pronunciation": "eeng-deh-fee-NEE-doosh eeng-vah-ree-AH-vaysh neh-NYOONG",
     "cefr_level": "A2",
     "word_type": "grammar",
-    "explanation": "Key A2 indefinite pronouns and double-negative rules:\n\n• People (invariant): alguém (someone/anyone) ↔ ninguém (no one/nobody)\n• Things without a noun (invariant): tudo (everything) ↔ nada (nothing)\n• Before a noun (variable): algum/alguma/alguns/algumas ↔ nenhum/nenhuma\n• Double negative when AFTER the verb: Não está ninguém. / Não é nada. / Hoje não está nenhum aluno na escola.\n• NO \"não\" when BEFORE the verb: Nenhum rapaz está sentado. / Ninguém sabe."
+    "explanation": "A2 indefinites and double negatives:\n• People: alguém (someone) vs. ninguém (no one).\n• Things (no noun): tudo (everything) vs. nada (nothing).\n• Before a noun: algum, alguma vs. nenhum, nenhuma.\n• After the verb, add não: Não está ninguém. Não está nenhum aluno.\n• Before the verb, drop não: Nenhum rapaz está sentado."
   },
   {
     "id": "G24",
@@ -261,7 +261,7 @@
     "pronunciation": "MEH-zesh feengsh deh seh-MAH-nah koo-nek-TOH-resh",
     "cefr_level": "A2",
     "word_type": "grammar",
-    "explanation": "Essential A2 time expressions and contrasts in European Portuguese:\n\n• Bare month (no article): em fevereiro, em dezembro\n• With \"mês\" (em + o = no): no mês de fevereiro\n• Habitual weekends: ao fim de semana / aos fins de semana (on weekends)\n• Specific upcoming weekend: neste fim de semana (this weekend)\n• Time connectors: antes de (before), depois de (after), quando (when), enquanto (while)\n• Classroom & adjective traps: a turma (class group) ≠ a aula (lesson); vaidoso/vaidosa (vain, adj.) ≠ a vaidade (vanity, noun)"
+    "explanation": "A2 time expressions and common contrasts:\n• Bare month: em fevereiro, em dezembro.\n• With mês (em + o): no mês de fevereiro.\n• Habitual weekends: ao fim de semana, aos fins de semana.\n• This weekend: neste fim de semana.\n• A turma (class group) vs. a aula (lesson); vaidoso (vain) vs. a vaidade (vanity)."
   },
   {
     "id": "G25",
@@ -272,6 +272,6 @@
     "pronunciation": "mahr-kah-DOH-resh tayng-poo-RYSH AHN-tesh deh deh-POYSH deh",
     "cefr_level": "A2",
     "word_type": "grammar",
-    "explanation": "How to choose and contract A2 time markers in European Portuguese:\n\n• antes de / depois de + infinitive (no contraction): antes de comer, depois de sair\n• antes de / depois de + noun or clock time MUST contract de with o, a, os, as:\n  - antes do Natal, depois do almoço (de + o = do)\n  - antes da noite de São João, depois da aula, depois da viagem (de + a = da)\n  - antes das 9:00, depois das 20:00 (de + as = das)\n• quando + conjugated verb (moment, habit, or condition): Quando a fadista canta, o público aplaude.\n• enquanto + conjugated verb (two simultaneous ongoing actions): Enquanto tu preparas o jantar, eu ponho a mesa."
+    "explanation": "A2 time markers in European Portuguese:\n• Before an infinitive: antes de comer, depois de sair.\n• Before a noun or clock time, contract de: antes do Natal, depois da aula, depois das 20:00.\n• Quando (when) marks a moment or habit: Quando a fadista canta, o público aplaude.\n• Enquanto (while) links simultaneous actions."
   }
 ]
