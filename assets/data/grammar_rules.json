@@ -1681,5 +1681,149 @@
       "portuguese": "Tenho medo de chumbar no exame; o Sr. Santos faltou à reunião.",
       "english": "I am afraid of failing the exam; Mr. Santos missed the meeting."
     }
+  },
+  {
+    "id": "gram_indef_time_001",
+    "questionText": "When \"ninguém\" or \"nenhum + noun\" comes AFTER the verb in Portuguese, what is required before the verb?",
+    "options": [
+      "\"não\" (double negative): Não está ninguém. / Não está nenhum aluno.",
+      "No negation before the verb: Está ninguém. / Está nenhum aluno.",
+      "\"nada\" before the verb: Nada está ninguém.",
+      "\"sem\" before the verb: Sem está ninguém."
+    ],
+    "correctAnswer": "\"não\" (double negative): Não está ninguém. / Não está nenhum aluno.",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "Hoje, não está nenhum aluno na escola.",
+      "english": "Today, there is not a single student at school.",
+      "notes": "Double negative required when negative indefinite follows the verb"
+    }
+  },
+  {
+    "id": "gram_indef_time_002",
+    "questionText": "When \"nenhum\" or \"ninguém\" comes BEFORE the verb as the subject, should you also add \"não\"?",
+    "options": [
+      "No — drop \"não\": Nenhum rapaz está sentado.",
+      "Yes — always keep \"não\": Nenhum rapaz não está sentado.",
+      "Only in the plural: Nenhuns rapazes não estão sentados.",
+      "Only in questions: Nenhum rapaz não está sentado?"
+    ],
+    "correctAnswer": "No — drop \"não\": Nenhum rapaz está sentado.",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "Nenhum rapaz está sentado.",
+      "english": "No boy is sitting down.",
+      "notes": "Pre-verbal negative indefinite replaces não"
+    }
+  },
+  {
+    "id": "gram_indef_time_003",
+    "questionText": "Why do we say \"em fevereiro\" (no article) but \"no mês de fevereiro\"?",
+    "options": [
+      "Bare months take \"em\" with no article, while \"o mês\" is masculine so em + o = \"no\".",
+      "Months are feminine, so \"na + em\" contracts to \"no\".",
+      "\"no\" is only used for winter months like fevereiro and dezembro.",
+      "\"em\" is informal and \"no\" is formal for all months."
+    ],
+    "correctAnswer": "Bare months take \"em\" with no article, while \"o mês\" is masculine so em + o = \"no\".",
+    "type": "multipleChoice",
+    "category": "preposition_contractions",
+    "sourceItem": {
+      "portuguese": "Em fevereiro chove muito, mas no mês de julho faz calor.",
+      "english": "In February it rains a lot, but in the month of July it is hot.",
+      "notes": "em + month vs. no (em + o) mês de + month"
+    }
+  },
+  {
+    "id": "gram_indef_time_004",
+    "questionText": "In European Portuguese, what is the difference between \"aos fins de semana\" and \"neste fim de semana\"?",
+    "options": [
+      "\"aos fins de semana\" = on weekends (habitual); \"neste fim de semana\" = this specific weekend.",
+      "\"aos fins de semana\" = this weekend; \"neste fim de semana\" = every weekend.",
+      "Both mean \"last weekend\" in European Portuguese.",
+      "\"aos fins de semana\" is only used in the past tense."
+    ],
+    "correctAnswer": "\"aos fins de semana\" = on weekends (habitual); \"neste fim de semana\" = this specific weekend.",
+    "type": "multipleChoice",
+    "category": "preposition_contractions",
+    "sourceItem": {
+      "portuguese": "Aos fins de semana descansamos, mas neste fim de semana viajamos.",
+      "english": "On weekends we rest, but this weekend we are traveling.",
+      "notes": "Habitual ao(s) fim(ns) de semana vs. specific neste fim de semana"
+    }
+  },
+  {
+    "id": "gram_indef_time_005",
+    "questionText": "Which Portuguese sentence correctly uses \"tudo\" (invariant) vs. \"todas\" (variable)?",
+    "options": [
+      "Está tudo claro; o professor esclarece todas as dúvidas.",
+      "Está todas claro; o professor esclarece tudo as dúvidas.",
+      "Está tudo claro; o professor esclarece tudo as dúvidas.",
+      "Está todo claro; o professor esclarece todos as dúvidas."
+    ],
+    "correctAnswer": "Está tudo claro; o professor esclarece todas as dúvidas.",
+    "type": "multipleChoice",
+    "category": "indefinites",
+    "sourceItem": {
+      "portuguese": "O professor esclarece todas as dúvidas que os alunos colocam.",
+      "english": "The teacher clarifies all the questions that the students raise.",
+      "notes": "tudo never precedes a noun; todo/toda/todos/todas agree with the noun"
+    }
+  },
+  {
+    "id": "gram_indef_time_006",
+    "questionText": "Which pair correctly distinguishes the adjective \"vain\" from the noun \"vanity\" in Portuguese?",
+    "options": [
+      "vaidoso / vaidosa (vain, adjective) vs. a vaidade (vanity, noun)",
+      "vaidosa (vanity, noun) vs. a vaidade (vain, adjective)",
+      "vaidoso (vanity, noun) vs. vaidade (vain, adjective)",
+      "paciente (vanity, noun) vs. paciência (vain, adjective)"
+    ],
+    "correctAnswer": "vaidoso / vaidosa (vain, adjective) vs. a vaidade (vanity, noun)",
+    "type": "multipleChoice",
+    "category": "gender_plural",
+    "sourceItem": {
+      "portuguese": "Ela é muito vaidosa, mas a vaidade não traz felicidade.",
+      "english": "She is very vain, but vanity does not bring happiness.",
+      "notes": "vaidoso/vaidosa = vain (adj.); a vaidade = vanity (noun)"
+    }
+  },
+  {
+    "id": "gram_indef_time_007",
+    "questionText": "When \"antes de\" or \"depois de\" precedes a noun with a definite article (o, a, os, as) or clock time, what happens to \"de\"?",
+    "options": [
+      "It contracts with the article: antes do Natal, depois da aula, depois das 20:00.",
+      "It stays uncontracted: antes de o Natal, depois de a aula, depois de as 20:00.",
+      "Drop \"de\" completely: antes o Natal, depois a aula.",
+      "Replace \"de\" with \"em\": antes no Natal, depois na aula."
+    ],
+    "correctAnswer": "It contracts with the article: antes do Natal, depois da aula, depois das 20:00.",
+    "type": "multipleChoice",
+    "category": "preposition_contractions",
+    "sourceItem": {
+      "portuguese": "Depois da aula de Português, faço os exercícios antes das 20:00.",
+      "english": "After the Portuguese class, I do the exercises before 8:00 PM.",
+      "notes": "antes/depois de contracts with o/a/os/as -> do/da/dos/das"
+    }
+  },
+  {
+    "id": "gram_indef_time_008",
+    "questionText": "When should you choose \"enquanto\" instead of \"quando\" in European Portuguese?",
+    "options": [
+      "Use \"enquanto\" for two simultaneous ongoing actions (while); use \"quando\" for a moment, habit, or condition (when).",
+      "Use \"enquanto\" before nouns and \"quando\" before infinitives.",
+      "Use \"enquanto\" only in the past tense and \"quando\" only in the future.",
+      "They are interchangeable with \"antes de\" and \"depois de\"."
+    ],
+    "correctAnswer": "Use \"enquanto\" for two simultaneous ongoing actions (while); use \"quando\" for a moment, habit, or condition (when).",
+    "type": "multipleChoice",
+    "category": "regular_verbs",
+    "sourceItem": {
+      "portuguese": "Enquanto tu preparas o jantar, eu ponho a mesa.",
+      "english": "While you prepare dinner, I set the table.",
+      "notes": "enquanto = while (parallel actions); quando = when (trigger/condition)"
+    }
   }
 ]

@@ -180,6 +180,12 @@ class ExerciseListScreen extends StatelessWidget {
       'path': 'assets/data/exercises/unit_verbs_prepositions_expressions.json',
       'icon': 'chat',
     },
+    {
+      'title': 'Unit 26: A2 Indefinites, Classroom & Time',
+      'subtitle': 'Alguém/ninguém, nenhum, antes/depois do/da/das, quando & enquanto',
+      'path': 'assets/data/exercises/unit_indefinites_classroom_time.json',
+      'icon': 'school',
+    },
   ];
 
   @override

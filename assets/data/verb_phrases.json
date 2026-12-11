@@ -1128,5 +1128,55 @@
     "verb": "esperar",
     "portuguese": "Estou a esperar por ti à entrada da estação.",
     "english": "I am waiting for you at the station entrance."
+  },
+  {
+    "verb": "sublinhar",
+    "portuguese": "Sublinhe todas as palavras novas neste parágrafo.",
+    "english": "Underline all the new words in this paragraph."
+  },
+  {
+    "verb": "esclarecer",
+    "portuguese": "O professor esclarece sempre todas as dúvidas dos alunos.",
+    "english": "The teacher always clarifies all the students' doubts."
+  },
+  {
+    "verb": "colocar",
+    "portuguese": "Podes colocar uma dúvida no final da apresentação.",
+    "english": "You can raise a question at the end of the presentation."
+  },
+  {
+    "verb": "convidar",
+    "portuguese": "Vou convidar os meus vizinhos para um café no sábado.",
+    "english": "I am going to invite my neighbors for a coffee on Saturday."
+  },
+  {
+    "verb": "oferecer",
+    "portuguese": "Ela oferece sempre um livro aos amigos no aniversário.",
+    "english": "She always gives a book to her friends on their birthday."
+  },
+  {
+    "verb": "incomodar",
+    "portuguese": "Desculpe incomodar, sabe onde fica a estação de metro?",
+    "english": "Sorry to bother you, do you know where the metro station is?"
+  },
+  {
+    "verb": "ensinar",
+    "portuguese": "O meu avô ensinou-me a jogar xadrez quando era criança.",
+    "english": "My grandfather taught me to play chess when I was a child."
+  },
+  {
+    "verb": "cantar",
+    "portuguese": "A fadista canta com voz suave todas as noites em Alfama.",
+    "english": "The fado singer sings with a soft voice every night in Alfama."
+  },
+  {
+    "verb": "viajar",
+    "portuguese": "Os avós da Teresa viajam para Portugal todos os anos em dezembro.",
+    "english": "Teresa's grandparents travel to Portugal every year in December."
+  },
+  {
+    "verb": "ficar",
+    "portuguese": "A sala de aula fica vazia logo depois das cinco horas.",
+    "english": "The classroom stays empty right after five o'clock."
   }
 ]

@@ -240,5 +240,38 @@
     "cefr_level": "A2",
     "word_type": "grammar",
     "explanation": "High-frequency A2 contrasts:\n\n• 7 core prepositions: em (in/on), a (to/at), de (of/from), para (for/to), por (by/through/for), sem (without), com (with)\n• nem... nem (neither... nor): Não quero nem uma coisa nem outra. (geração nem-nem)\n• ver vs. vir: vocês/eles veem (see) ≠ vocês/eles vêm (come) ≠ ele/ela vem (comes)\n• provar (taste, try on, prove) ≠ tentar (try/attempt to do)\n• chumbar (fail an exam) ≠ faltar a (miss a class/meeting) ≠ perder (lose a game / miss a bus)"
+  },
+  {
+    "id": "G23",
+    "card_number": "#G23",
+    "category": "EXPLANATION",
+    "portuguese": "Indefinidos Invariáveis, Nenhum e Dupla Negação",
+    "english": "Invariant Indefinites, Nenhum, and Double Negatives",
+    "pronunciation": "eeng-deh-fee-NEE-doosh eeng-vah-ree-AH-vaysh neh-NYOONG",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Key A2 indefinite pronouns and double-negative rules:\n\n• People (invariant): alguém (someone/anyone) ↔ ninguém (no one/nobody)\n• Things without a noun (invariant): tudo (everything) ↔ nada (nothing)\n• Before a noun (variable): algum/alguma/alguns/algumas ↔ nenhum/nenhuma\n• Double negative when AFTER the verb: Não está ninguém. / Não é nada. / Hoje não está nenhum aluno na escola.\n• NO \"não\" when BEFORE the verb: Nenhum rapaz está sentado. / Ninguém sabe."
+  },
+  {
+    "id": "G24",
+    "card_number": "#G24",
+    "category": "EXPLANATION",
+    "portuguese": "Meses, Fins de Semana e Conectores Temporais",
+    "english": "Months, Weekends, and Time Connectors",
+    "pronunciation": "MEH-zesh feengsh deh seh-MAH-nah koo-nek-TOH-resh",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "Essential A2 time expressions and contrasts in European Portuguese:\n\n• Bare month (no article): em fevereiro, em dezembro\n• With \"mês\" (em + o = no): no mês de fevereiro\n• Habitual weekends: ao fim de semana / aos fins de semana (on weekends)\n• Specific upcoming weekend: neste fim de semana (this weekend)\n• Time connectors: antes de (before), depois de (after), quando (when), enquanto (while)\n• Classroom & adjective traps: a turma (class group) ≠ a aula (lesson); vaidoso/vaidosa (vain, adj.) ≠ a vaidade (vanity, noun)"
+  },
+  {
+    "id": "G25",
+    "card_number": "#G25",
+    "category": "EXPLANATION",
+    "portuguese": "Marcadores Temporais: Antes de, Depois de, Quando e Enquanto",
+    "english": "Time Markers: Before, After, When, and While",
+    "pronunciation": "mahr-kah-DOH-resh tayng-poo-RYSH AHN-tesh deh deh-POYSH deh",
+    "cefr_level": "A2",
+    "word_type": "grammar",
+    "explanation": "How to choose and contract A2 time markers in European Portuguese:\n\n• antes de / depois de + infinitive (no contraction): antes de comer, depois de sair\n• antes de / depois de + noun or clock time MUST contract de with o, a, os, as:\n  - antes do Natal, depois do almoço (de + o = do)\n  - antes da noite de São João, depois da aula, depois da viagem (de + a = da)\n  - antes das 9:00, depois das 20:00 (de + as = das)\n• quando + conjugated verb (moment, habit, or condition): Quando a fadista canta, o público aplaude.\n• enquanto + conjugated verb (two simultaneous ongoing actions): Enquanto tu preparas o jantar, eu ponho a mesa."
   }
 ]

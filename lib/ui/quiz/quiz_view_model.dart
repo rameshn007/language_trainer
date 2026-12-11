@@ -383,6 +383,12 @@ class QuizViewModel extends Notifier<QuizState> {
           items,
         ),
       );
+      exercisePool.addAll(
+        await _loader.loadQuestions(
+          'assets/data/exercises/unit_indefinites_classroom_time.json',
+          items,
+        ),
+      );
       interrogPool.addAll(
         await _engine.generateInterrogativeQuiz(
           count: poolSize,
